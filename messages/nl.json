@@ -1,0 +1,245 @@
+{
+  "Nav": {
+    "home": "Home",
+    "story": "Mijn verhaal",
+    "initiative": "Het initiatief",
+    "faq": "Veelgestelde vragen",
+    "submit": "Mijn aanvraag indienen",
+    "presentation": "Presentatie",
+    "how": "Werking",
+    "form": "Formulier"
+  },
+  "Countries": {
+    "fr": "Frankrijk",
+    "de": "Duitsland",
+    "it": "Italië",
+    "fi": "Finland",
+    "hr": "Kroatië",
+    "es": "Spanje",
+    "sv": "Zweden",
+    "pt": "Portugal",
+    "nl": "Nederland",
+    "pl": "Polen"
+  },
+  "Hero": {
+    "title": "Een helpende hand, een toekomst om te bouwen.",
+    "subtitle": "Een initiatief geboren uit een belofte: helpen wie het het hardst nodig heeft.",
+    "storyBtn": "Ontdek mijn verhaal",
+    "initiativeBtn": "Ontdek het initiatief"
+  },
+  "Transition": {
+    "title": "Elk initiatief draagt een verhaal.",
+    "text": "Achter elk gebaar van vrijgevigheid schuilt een verhaal, waarden en een belofte. Sta mij toe het mijne te vertellen.",
+    "link": "Lees mijn verhaal"
+  },
+  "Story": {
+    "p1": "Toen ik nog studente was, ontmoette ik degene die mijn echtgenoot zou worden. Samen maakten we van onze ambities concrete projecten, tot de oprichting van Kaory’s, ons bedrijf in juwelen, kettingen en luxeartikelen.",
+    "p2": "Het overlijden van mijn echtgenoot heeft mijn leven diep op zijn kop gezet. Toch blijven bepaalde waarden bestaan, en ik koos ervoor ze te laten voortleven door solidaire acties voor ziekenhuizen, weeshuizen en humanitaire organisaties.",
+    "p3": "Vandaag hou ik de belofte die ik mijn echtgenoot deed: dat ons succes ook mag dienen om andere mensen te helpen.",
+    "link": "Lees mijn volledige verhaal"
+  },
+  "StoryPage": {
+    "title": "Mijn verhaal",
+    "subtitle": "Een verhaal van leven, liefde en doorgeven",
+    "back": "Terug naar home",
+    "intro": [
+      "Ik heet Elisabeth Grimm. Mijn verhaal is vooral dat van een ontmoeting, van een samen opgebouwd leven en van een engagement dat mijn pad nog altijd betekenis geeft.",
+      "Toen ik nog studente was, ontmoette ik degene die mijn echtgenoot zou worden. Toen lag er een heel leven voor ons om op te bouwen, met ambities om waar te maken en vele dromen om te delen.",
+      "Na verloop van tijd groeide onze relatie rond gedeelde waarden: werk, vastberadenheid, respect en de wil om steeds verder te gaan. Mijn echtgenoot zette zijn weg voort tot hij een groot advocaat werd. Samen leerden we onze ambities om te zetten in concrete projecten."
+    ],
+    "s1": {
+      "title": "Iets opbouwen dat bij ons past",
+      "p": [
+        "In die dynamiek ontstond Kaory’s, ons bedrijf gespecialiseerd in juwelen, kettingen en luxeartikelen.",
+        "Dit avontuur was veel meer dan een beroepsactiviteit. Het stond voor jaren van werk, offers, beslissingen en wederzijds vertrouwen. We bouwden dit bedrijf samen op, met de wil om iets duurzaams te creëren.",
+        "Maar het leven volgt niet altijd het pad dat we ons voorstellen."
+      ]
+    },
+    "s2": {
+      "title": "Een afwezigheid, maar waarden die blijven",
+      "p": [
+        "Het overlijden van mijn echtgenoot heeft mijn leven diep geraakt. De persoon verliezen met wie je zoveel projecten en levensjaren hebt gedeeld, laat een leegte na die moeilijk te beschrijven is.",
+        "Toch blijven bepaalde waarden. Sommige verbintenissen blijven ons begeleiden, ook wanneer degenen met wie we ze deelden niet meer aan onze zijde staan.",
+        "In de loop der jaren koos ik ervoor deze wil tot solidariteit te laten leven via verschillende acties. Zo steunde ik onder meer ngo’s en humanitaire organisaties, ziekenhuizen en weeshuizen. Ik droeg ook bij aan initiatieven rond bloeddonatie.",
+        "Deze ervaringen herinnerden me eraan dat een gebaar een enorme impact kan hebben op het leven van een persoon, een gezin of een gemeenschap."
+      ]
+    },
+    "s3": {
+      "title": "Een belofte die ik wil houden",
+      "p": [
+        "Vandaag wil ik dit engagement een nieuwe dimensie geven door een schenkingsinitiatief te dragen dat bedoeld is om een natuurlijke persoon of rechtspersoon te steunen die een echt levensproject heeft en de wil om het waar te maken.",
+        "Dit initiatief is persoonlijk. Het is ontstaan uit mijn levensloop, mijn overtuigingen en wat ik met mijn echtgenoot heb gedeeld.",
+        "Voor zijn heengaan gaf hij me een diepe wens mee: dat ons succes ook zou mogen dienen om andere mensen te helpen. Die wens staat in mij gegrift.",
+        "Daarom beschouw ik dit initiatief als veel meer dan een schenking. Het is een manier om zijn waarden te laten leven, voort te zetten wat we samen hebben opgebouwd en vooral om een belofte te houden die me dierbaar is."
+      ]
+    },
+    "closing": "Vandaag hou ik met dit initiatief deze belofte aan mijn echtgenoot. En ik hoop dat dit gebaar het beginpunt mag worden van een mooi verhaal voor iemand anders.",
+    "btnInitiative": "Ontdek het initiatief",
+    "btnActions": "Ontdek mijn solidaire acties"
+  },
+  "Actions": {
+    "title": "De solidaire acties",
+    "intro": "Concrete gebaren, dicht bij wie ze nodig heeft.",
+    "more": "Ontdek de actie",
+    "hopitaux": {
+      "title": "Ziekenhuizen",
+      "text": "Steun aan ziekenhuizen, om patiënten en de teams die hen verzorgen te begeleiden."
+    },
+    "orphelinats": {
+      "title": "Weeshuizen",
+      "text": "Een engagement voor weeshuizen, om de kinderen en wie voor hen zorgt te begeleiden."
+    },
+    "sociales": {
+      "title": "Sociale acties in de regio",
+      "text": "Acties in de regio, dicht bij gezinnen en gemeenschappen."
+    }
+  },
+  "Initiative": {
+    "kicker": "Het initiatief",
+    "transition": "Een concreet initiatief, bedoeld om een echt levensproject te steunen.",
+    "title": "Ontdek het initiatief",
+    "more": "Meer lezen",
+    "back": "Terug naar home",
+    "presentation": {
+      "title": "Presentatie",
+      "subtitle": "Het initiatief van Elisabeth Grimm begrijpen",
+      "excerpt": "Een persoonlijk schenkingsinitiatief, geboren uit een belofte en bedoeld om een echt levensproject te steunen.",
+      "lead": "Ik wil mijn engagement een nieuwe dimensie geven door een schenkingsinitiatief te dragen dat bedoeld is om een natuurlijke persoon of rechtspersoon te steunen die een echt levensproject heeft en de wil om het waar te maken.",
+      "points": [
+        { "title": "Een persoonlijk initiatief", "text": "Het is ontstaan uit mijn levensloop, mijn overtuigingen en wat ik met mijn echtgenoot heb gedeeld." },
+        { "title": "Voor wie?", "text": "Voor een natuurlijke persoon of rechtspersoon met een echt levensproject en de wil om het waar te maken." },
+        { "title": "Waarom?", "text": "Om de waarden van mijn echtgenoot te laten leven en een belofte te houden die me dierbaar is." }
+      ]
+    },
+    "how": {
+      "title": "Werking",
+      "subtitle": "Van aanvraag tot selectie, stap voor stap",
+      "excerpt": "De stappen die u volgt, van het indienen van uw aanvraag tot de selectie.",
+      "steps": [
+        { "title": "Ik dien mijn aanvraag in", "text": "Ik stel mijn project voor in het formulier. Mijn aanvraag wordt voorbereid en daarna via WhatsApp verstuurd." },
+        { "title": "Beoordeling van de aanvraag", "text": "Elke aanvraag wordt aandachtig gelezen." },
+        { "title": "Selectie", "text": "De gekozen projecten tonen een echt levensproject en de wil om het waar te maken." },
+        { "title": "Na de selectie", "text": "[À compléter : modalités du don et suivi.]" }
+      ],
+      "noteTitle": "Goed om te weten",
+      "note": "[À compléter : informations de transparence.]"
+    },
+    "form": {
+      "title": "Formulier",
+      "subtitle": "Mijn aanvraag indienen",
+      "excerpt": "Stel uw project voor in enkele regels: uw aanvraag wordt via WhatsApp verstuurd."
+    }
+  },
+  "Form": {
+    "intro": "Stel uw project voor in enkele regels. Uw aanvraag wordt hier voorbereid en daarna verstuurt u ze zelf via WhatsApp.",
+    "type": "U bent",
+    "typePerson": "Een natuurlijke persoon",
+    "typeOrg": "Een rechtspersoon (bedrijf, vereniging)",
+    "name": "Voor- en achternaam (of naam van de organisatie)",
+    "country": "Land",
+    "contact": "Telefoon of e-mail",
+    "project": "Uw levensproject en wat u wilt waarmaken",
+    "consent": "Ik ga ermee akkoord dat deze gegevens via WhatsApp worden doorgegeven voor de beoordeling van mijn aanvraag.",
+    "submit": "Mijn aanvraag via WhatsApp versturen",
+    "sent": "WhatsApp is geopend met uw bericht. U hoeft het alleen nog te versturen.",
+    "privacy": "Op deze website wordt niets opgeslagen: het bericht wordt hier voorbereid en daarna door uzelf verstuurd. Stuur in dit eerste bericht nooit een identiteitsbewijs of bankgegevens.",
+    "wa": { "intro": "Goedendag, ik dien mijn aanvraag in voor het initiatief van Elisabeth Grimm." }
+  },
+  "Faq": {
+    "title": "Veelgestelde vragen",
+    "subtitle": "Het belangrijkste om het initiatief te begrijpen en uw aanvraag voor te bereiden",
+    "back": "Terug naar home",
+    "ctaTitle": "Uw antwoord niet gevonden?",
+    "ctaText": "Bekijk de werking van het initiatief of dien direct uw aanvraag in.",
+    "ctaHow": "Bekijk de werking",
+    "ctaForm": "Mijn aanvraag indienen",
+    "items": [
+      {
+        "cat": "Over Elisabeth Grimm",
+        "q": "Wie is Elisabeth Grimm?",
+        "a": "Elisabeth Grimm is de initiatiefneemster van dit initiatief. Haar verhaal is dat van een ontmoeting, een samen opgebouwd leven en de oprichting van Kaory’s, een bedrijf in juwelen, kettingen en luxeartikelen. Ze vertelt het uitgebreid op de pagina Mijn verhaal."
+      },
+      {
+        "cat": "Uw gegevens",
+        "q": "Worden mijn gegevens vertrouwelijk behandeld?",
+        "a": "De gegevens die u in het formulier invult, worden niet op deze website opgeslagen: het bericht wordt op uw apparaat voorbereid en daarna verstuurt u het zelf via WhatsApp, waarvan de gesprekken end-to-end versleuteld zijn. Ze dienen uitsluitend om uw aanvraag te beoordelen. Stuur voor de zekerheid in dit eerste bericht nooit een identiteitsbewijs of bankgegevens. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+      },
+      {
+        "cat": "Voorwaarden voor aanvragers",
+        "q": "Wie kan een aanvraag indienen?",
+        "a": "Elke natuurlijke persoon of rechtspersoon (bedrijf, vereniging) met een echt levensproject en de wil om het waar te maken. [À compléter : conditions éventuelles.]"
+      },
+      {
+        "cat": "Selectieproces",
+        "q": "Hoe dien ik mijn aanvraag in?",
+        "a": "Ga naar de pagina Formulier, vul de velden in en bevestig. WhatsApp opent met uw kant-en-klare bericht: u hoeft het alleen nog te versturen. Op deze website wordt niets opgeslagen."
+      },
+      {
+        "cat": "Na de selectie",
+        "q": "Hoe word ik op de hoogte gebracht van het resultaat?",
+        "a": "[À compléter : mode de réponse et délai.]"
+      }
+    ]
+  },
+  "Footer": {
+    "discover": "Ontdekken",
+    "initiative": "Het initiatief",
+    "info": "Informatie",
+    "legalNotice": "Juridische informatie",
+    "privacy": "Privacy",
+    "rights": "Alle rechten voorbehouden."
+  },
+  "Legal": {
+    "title": "Juridische informatie",
+    "subtitle": "Wie achter het initiatief en de website staat",
+    "back": "Terug naar home",
+    "sections": [
+      {
+        "title": "Het initiatief",
+        "p": ["Deze website presenteert het persoonlijke schenkingsinitiatief van Elisabeth Grimm."]
+      },
+      {
+        "title": "Coördinatie van het initiatief",
+        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+      },
+      {
+        "title": "Verantwoordelijke voor de website",
+        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+      },
+      {
+        "title": "Hosting",
+        "p": ["De website wordt gehost door Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Privacy",
+    "subtitle": "De veiligheid van uw gegevens",
+    "back": "Terug naar home",
+    "sections": [
+      {
+        "title": "Uw aanvraag",
+        "p": ["De gegevens die u in het formulier invult, worden niet op deze website opgeslagen. Het bericht wordt op uw apparaat voorbereid en daarna verstuurt u het zelf via WhatsApp."]
+      },
+      {
+        "title": "Veiligheid van de communicatie",
+        "p": [
+          "WhatsApp-gesprekken zijn end-to-end versleuteld: alleen u en uw gesprekspartner kunnen ze lezen.",
+          "Stuur voor de zekerheid in dit eerste bericht nooit een identiteitsbewijs of bankgegevens."
+        ]
+      },
+      {
+        "title": "Cookies en technische gegevens",
+        "p": ["De website gebruikt alleen een technische cookie die de gekozen taal onthoudt. Er worden geen advertentiecookies of trackingtools geplaatst. Zoals elke website kan de hostingprovider uit veiligheidsoverwegingen technische logbestanden bewaren (IP-adres, bezoekdatum)."]
+      },
+      {
+        "title": "Gebruik en bewaring",
+        "p": ["De doorgegeven gegevens dienen uitsluitend om uw aanvraag te beoordelen. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+      },
+      {
+        "title": "Uw rechten",
+        "p": ["U kunt toegang, rectificatie of verwijdering vragen van de gegevens die u hebt doorgegeven door te schrijven naar [À compléter : adresse e-mail de contact]."]
+      }
+    ]
+  }
+}

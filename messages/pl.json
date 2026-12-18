@@ -1,0 +1,245 @@
+{
+  "Nav": {
+    "home": "Strona główna",
+    "story": "Moja historia",
+    "initiative": "Inicjatywa",
+    "faq": "Najczęstsze pytania",
+    "submit": "Złóż mój wniosek",
+    "presentation": "Prezentacja",
+    "how": "Jak to działa",
+    "form": "Formularz"
+  },
+  "Countries": {
+    "fr": "Francja",
+    "de": "Niemcy",
+    "it": "Włochy",
+    "fi": "Finlandia",
+    "hr": "Chorwacja",
+    "es": "Hiszpania",
+    "sv": "Szwecja",
+    "pt": "Portugalia",
+    "nl": "Holandia",
+    "pl": "Polska"
+  },
+  "Hero": {
+    "title": "Wyciągnięta dłoń, przyszłość do zbudowania.",
+    "subtitle": "Inicjatywa zrodzona z obietnicy: pomagać tym, którzy najbardziej tego potrzebują.",
+    "storyBtn": "Poznaj moją historię",
+    "initiativeBtn": "Poznaj inicjatywę"
+  },
+  "Transition": {
+    "title": "Każda inicjatywa niesie historię.",
+    "text": "Za każdym gestem hojności kryje się historia, wartości i obietnica. Pozwólcie, że opowiem wam swoją.",
+    "link": "Przeczytaj moją historię"
+  },
+  "Story": {
+    "p1": "Gdy byłam jeszcze studentką, poznałam mężczyznę, który został moim mężem. Razem zamieniliśmy nasze ambicje w konkretne projekty, aż do powstania Kaory’s, naszej firmy z biżuterią, naszyjnikami i artykułami luksusowymi.",
+    "p2": "Śmierć mojego męża głęboko wstrząsnęła moim życiem. Mimo to pewne wartości pozostają i postanowiłam sprawić, by żyły dzięki działaniom solidarnościowym na rzecz szpitali, domów dziecka i organizacji humanitarnych.",
+    "p3": "Dziś dotrzymuję obietnicy złożonej mężowi: by nasz sukces mógł również służyć pomaganiu innym.",
+    "link": "Przeczytaj całą moją historię"
+  },
+  "StoryPage": {
+    "title": "Moja historia",
+    "subtitle": "Historia życia, miłości i przekazywania wartości",
+    "back": "Powrót do strony głównej",
+    "intro": [
+      "Nazywam się Elisabeth Grimm. Moja historia to przede wszystkim historia spotkania, życia budowanego we dwoje i zaangażowania, które wciąż nadaje sens mojej drodze.",
+      "Gdy byłam jeszcze studentką, poznałam mężczyznę, który został moim mężem. Mieliśmy wtedy przed sobą całe życie do zbudowania, ambicje do spełnienia i wiele marzeń do dzielenia.",
+      "Z czasem nasza relacja budowała się wokół wspólnych wartości: pracy, determinacji, szacunku i chęci, by iść zawsze dalej. Mój mąż kontynuował swoją drogę, aż został wybitnym adwokatem. Razem nauczyliśmy się zamieniać nasze ambicje w konkretne projekty."
+    ],
+    "s1": {
+      "title": "Budować coś, co do nas pasuje",
+      "p": [
+        "Właśnie w tej dynamice narodziła się Kaory’s, nasza firma specjalizująca się w biżuterii, naszyjnikach i artykułach luksusowych.",
+        "Ta przygoda była czymś znacznie więcej niż działalnością zawodową. Symbolizowała lata pracy, poświęceń, decyzji i wzajemnego zaufania. Zbudowaliśmy tę firmę razem, z chęcią stworzenia czegoś trwałego.",
+        "Ale życie nie zawsze podąża drogą, którą sobie wyobrażamy."
+      ]
+    },
+    "s2": {
+      "title": "Nieobecność, ale wartości, które trwają",
+      "p": [
+        "Śmierć mojego męża głęboko wstrząsnęła moim życiem. Utrata osoby, z którą dzieliło się tyle projektów i lat życia, pozostawia pustkę trudną do opisania.",
+        "A jednak pewne wartości pozostają. Niektóre zobowiązania nadal nam towarzyszą, nawet gdy ci, z którymi je dzieliliśmy, nie są już przy nas.",
+        "Z biegiem lat postanowiłam sprawić, by ta wola solidarności żyła dzięki różnym działaniom. Wspierałam między innymi organizacje pozarządowe i humanitarne, szpitale oraz domy dziecka. Przyczyniłam się także do inicjatyw związanych z oddawaniem krwi.",
+        "Te doświadczenia przypomniały mi, że jeden gest może mieć ogromne znaczenie w życiu człowieka, rodziny czy społeczności."
+      ]
+    },
+    "s3": {
+      "title": "Obietnica, której chcę dotrzymać",
+      "p": [
+        "Dziś pragnę nadać temu zaangażowaniu nowy wymiar, podejmując inicjatywę darowizny przeznaczoną na wsparcie osoby fizycznej lub prawnej, która ma prawdziwy projekt życiowy i wolę jego realizacji.",
+        "Ta inicjatywa jest osobista. Zrodziła się z mojej drogi, moich przekonań i tego, co dzieliłam z mężem.",
+        "Przed swoim odejściem przekazał mi głębokie pragnienie: aby nasz sukces mógł także służyć pomaganiu innym. To pragnienie pozostało we mnie wyryte.",
+        "Dlatego uważam tę inicjatywę za coś znacznie więcej niż darowiznę. To sposób, by wartości mojego męża żyły dalej, by kontynuować to, co razem zbudowaliśmy, i przede wszystkim by dotrzymać obietnicy, która jest mi droga."
+      ]
+    },
+    "closing": "Dziś, poprzez tę inicjatywę, dotrzymuję tej obietnicy wobec mojego męża. I mam nadzieję, że ten gest stanie się początkiem pięknej historii dla kogoś innego.",
+    "btnInitiative": "Poznaj inicjatywę",
+    "btnActions": "Poznaj moje działania solidarnościowe"
+  },
+  "Actions": {
+    "title": "Działania solidarnościowe",
+    "intro": "Konkretne gesty, blisko tych, którzy ich potrzebują.",
+    "more": "Poznaj działanie",
+    "hopitaux": {
+      "title": "Szpitale",
+      "text": "Wsparcie dla szpitali, by towarzyszyć pacjentom i zespołom, które się nimi opiekują."
+    },
+    "orphelinats": {
+      "title": "Domy dziecka",
+      "text": "Zaangażowanie na rzecz domów dziecka, by wspierać dzieci i osoby, które się nimi opiekują."
+    },
+    "sociales": {
+      "title": "Działania społeczne w regionie",
+      "text": "Działania prowadzone w regionie, blisko rodzin i lokalnych społeczności."
+    }
+  },
+  "Initiative": {
+    "kicker": "Inicjatywa",
+    "transition": "Konkretna inicjatywa, stworzona, by wspierać prawdziwy projekt życiowy.",
+    "title": "Poznaj inicjatywę",
+    "more": "Zobacz więcej",
+    "back": "Powrót do strony głównej",
+    "presentation": {
+      "title": "Prezentacja",
+      "subtitle": "Zrozumieć inicjatywę Elisabeth Grimm",
+      "excerpt": "Osobista inicjatywa darowizny, zrodzona z obietnicy i przeznaczona na wsparcie prawdziwego projektu życiowego.",
+      "lead": "Pragnę nadać swojemu zaangażowaniu nowy wymiar, podejmując inicjatywę darowizny przeznaczoną na wsparcie osoby fizycznej lub prawnej, która ma prawdziwy projekt życiowy i wolę jego realizacji.",
+      "points": [
+        { "title": "Osobista inicjatywa", "text": "Zrodziła się z mojej drogi, moich przekonań i tego, co dzieliłam z mężem." },
+        { "title": "Dla kogo?", "text": "Dla osoby fizycznej lub prawnej, która realizuje prawdziwy projekt życiowy i ma wolę jego urzeczywistnienia." },
+        { "title": "Dlaczego?", "text": "Aby wartości przekazane przez mojego męża żyły dalej i by dotrzymać obietnicy, która jest mi droga." }
+      ]
+    },
+    "how": {
+      "title": "Jak to działa",
+      "subtitle": "Od wniosku do wyboru, krok po kroku",
+      "excerpt": "Kroki, które należy wykonać, od złożenia wniosku do wyboru.",
+      "steps": [
+        { "title": "Składam wniosek", "text": "Przedstawiam swój projekt w formularzu. Mój wniosek jest przygotowywany, a następnie wysyłany przez WhatsApp." },
+        { "title": "Rozpatrzenie wniosku", "text": "Każdy wniosek jest czytany z uwagą." },
+        { "title": "Wybór", "text": "Wybrane projekty pokazują prawdziwy projekt życiowy i wolę jego realizacji." },
+        { "title": "Po wyborze", "text": "[À compléter : modalités du don et suivi.]" }
+      ],
+      "noteTitle": "Warto wiedzieć",
+      "note": "[À compléter : informations de transparence.]"
+    },
+    "form": {
+      "title": "Formularz",
+      "subtitle": "Złóż mój wniosek",
+      "excerpt": "Przedstaw swój projekt w kilku linijkach: wniosek zostanie wysłany przez WhatsApp."
+    }
+  },
+  "Form": {
+    "intro": "Przedstaw swój projekt w kilku linijkach. Wniosek jest przygotowywany tutaj, a następnie to Ty wysyłasz go przez WhatsApp.",
+    "type": "Jesteś",
+    "typePerson": "Osobą fizyczną",
+    "typeOrg": "Osobą prawną (firma, stowarzyszenie)",
+    "name": "Imię i nazwisko (lub nazwa organizacji)",
+    "country": "Kraj",
+    "contact": "Telefon lub e-mail",
+    "project": "Twój projekt życiowy i to, co chcesz zrealizować",
+    "consent": "Wyrażam zgodę na przekazanie tych informacji przez WhatsApp w celu rozpatrzenia mojego wniosku.",
+    "submit": "Wyślij mój wniosek przez WhatsApp",
+    "sent": "WhatsApp otworzył się z Twoją wiadomością. Zostało tylko ją wysłać.",
+    "privacy": "Na tej stronie nic nie jest zapisywane: wiadomość jest przygotowywana tutaj, a następnie wysyłana przez Ciebie. Nigdy nie wysyłaj dokumentu tożsamości ani danych bankowych w tej pierwszej wiadomości.",
+    "wa": { "intro": "Dzień dobry, składam wniosek w ramach inicjatywy Elisabeth Grimm." }
+  },
+  "Faq": {
+    "title": "Najczęstsze pytania",
+    "subtitle": "Najważniejsze informacje, by zrozumieć inicjatywę i przygotować wniosek",
+    "back": "Powrót do strony głównej",
+    "ctaTitle": "Nie widzisz swojej odpowiedzi?",
+    "ctaText": "Sprawdź, jak działa inicjatywa, lub od razu złóż wniosek.",
+    "ctaHow": "Zobacz, jak to działa",
+    "ctaForm": "Złóż mój wniosek",
+    "items": [
+      {
+        "cat": "O Elisabeth Grimm",
+        "q": "Kim jest Elisabeth Grimm?",
+        "a": "Elisabeth Grimm jest inicjatorką tej inicjatywy. Jej historia to historia spotkania, życia budowanego we dwoje i założenia Kaory’s, firmy z biżuterią, naszyjnikami i artykułami luksusowymi. Szczegółowo opowiada ją na stronie Moja historia."
+      },
+      {
+        "cat": "Twoje dane",
+        "q": "Czy moje dane będą poufne?",
+        "a": "Informacje wpisane w formularzu nie są zapisywane na tej stronie: wiadomość jest przygotowywana na Twoim urządzeniu, a następnie to Ty wysyłasz ją przez WhatsApp, którego rozmowy są szyfrowane end-to-end. Służą wyłącznie do rozpatrzenia Twojego wniosku. Dla ostrożności nigdy nie wysyłaj dokumentu tożsamości ani danych bankowych w tej pierwszej wiadomości. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+      },
+      {
+        "cat": "Warunki składania wniosków",
+        "q": "Kto może złożyć wniosek?",
+        "a": "Każda osoba fizyczna lub prawna (firma, stowarzyszenie), która ma prawdziwy projekt życiowy i wolę jego realizacji. [À compléter : conditions éventuelles.]"
+      },
+      {
+        "cat": "Proces wyboru",
+        "q": "Jak złożyć wniosek?",
+        "a": "Przejdź do strony Formularz, wypełnij pola i zatwierdź. WhatsApp otworzy się z gotową wiadomością: wystarczy ją wysłać. Na tej stronie nic nie jest zapisywane."
+      },
+      {
+        "cat": "Po wyborze",
+        "q": "Jak dowiem się o wyniku?",
+        "a": "[À compléter : mode de réponse et délai.]"
+      }
+    ]
+  },
+  "Footer": {
+    "discover": "Odkryj",
+    "initiative": "Inicjatywa",
+    "info": "Informacje",
+    "legalNotice": "Informacje prawne",
+    "privacy": "Prywatność",
+    "rights": "Wszelkie prawa zastrzeżone."
+  },
+  "Legal": {
+    "title": "Informacje prawne",
+    "subtitle": "Kto stoi za inicjatywą i stroną",
+    "back": "Powrót do strony głównej",
+    "sections": [
+      {
+        "title": "Inicjatywa",
+        "p": ["Ta strona przedstawia osobistą inicjatywę darowizny prowadzoną przez Elisabeth Grimm."]
+      },
+      {
+        "title": "Koordynacja inicjatywy",
+        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+      },
+      {
+        "title": "Odpowiedzialny za stronę",
+        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+      },
+      {
+        "title": "Hosting",
+        "p": ["Strona jest hostowana przez Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Prywatność",
+    "subtitle": "Bezpieczeństwo Twoich danych",
+    "back": "Powrót do strony głównej",
+    "sections": [
+      {
+        "title": "Twój wniosek",
+        "p": ["Informacje wpisane w formularzu nie są zapisywane na tej stronie. Wiadomość jest przygotowywana na Twoim urządzeniu, a następnie to Ty wysyłasz ją przez WhatsApp."]
+      },
+      {
+        "title": "Bezpieczeństwo komunikacji",
+        "p": [
+          "Rozmowy w WhatsApp są szyfrowane end-to-end: tylko Ty i Twój rozmówca możecie je odczytać.",
+          "Dla ostrożności nigdy nie wysyłaj dokumentu tożsamości ani danych bankowych w tej pierwszej wiadomości."
+        ]
+      },
+      {
+        "title": "Pliki cookie i dane techniczne",
+        "p": ["Strona używa wyłącznie technicznego pliku cookie, który zapamiętuje wybrany język. Nie umieszcza reklamowych plików cookie ani narzędzi śledzących. Jak każda strona, jej dostawca hostingu może z przyczyn bezpieczeństwa przechowywać dzienniki techniczne (adres IP, data wizyty)."]
+      },
+      {
+        "title": "Wykorzystanie i przechowywanie",
+        "p": ["Przekazane informacje służą wyłącznie do rozpatrzenia Twojego wniosku. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+      },
+      {
+        "title": "Twoje prawa",
+        "p": ["Możesz zażądać dostępu do przekazanych informacji, ich sprostowania lub usunięcia, pisząc na adres [À compléter : adresse e-mail de contact]."]
+      }
+    ]
+  }
+}

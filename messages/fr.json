@@ -1,0 +1,247 @@
+{
+  "Nav": {
+    "home": "Accueil",
+    "story": "Mon histoire",
+    "initiative": "L’initiative",
+    "faq": "FAQ",
+    "submit": "Soumettre ma demande",
+    "presentation": "Présentation",
+    "how": "Fonctionnement",
+    "form": "Formulaire",
+    "whatsappMsg": "Bonjour, je souhaite soumettre ma demande pour l’initiative d’Elisabeth Grimm."
+  },
+  "Countries": {
+    "fr": "France",
+    "de": "Allemagne",
+    "it": "Italie",
+    "fi": "Finlande",
+    "hr": "Croatie",
+    "es": "Espagne",
+    "sv": "Suède",
+    "pt": "Portugal",
+    "nl": "Pays-Bas",
+    "pl": "Pologne"
+  },
+  "Hero": {
+    "title": "Une main tendue, un avenir à construire.",
+    "subtitle": "Une initiative née d’une promesse : aider ceux qui en ont le plus besoin.",
+    "back": "Retour à l’accueil",
+    "storyBtn": "Découvrir mon histoire",
+    "initiativeBtn": "Découvrir l’initiative"
+  },
+  "Transition": {
+    "title": "Toute initiative porte une histoire.",
+    "text": "Derrière chaque geste de générosité se cache une histoire, des valeurs et une promesse. Permettez-moi de vous raconter la mienne.",
+    "link": "Lire mon histoire"
+  },
+  "Story": {
+    "p1": "Alors que j’étais encore étudiante, j’ai rencontré celui qui allait devenir mon époux. Ensemble, nous avons transformé nos ambitions en projets concrets, jusqu’à la naissance de Kaory’s, notre entreprise de bijoux, de colliers et d’articles de luxe.",
+    "p2": "La disparition de mon époux a profondément bouleversé mon existence. Pourtant, certaines valeurs restent, et j’ai choisi de les faire vivre à travers des actions de solidarité auprès d’hôpitaux, d’orphelinats et d’organisations humanitaires.",
+    "p3": "Aujourd’hui, je tiens la promesse faite à mon époux : que notre réussite puisse également servir à aider d’autres personnes.",
+    "link": "Lire mon histoire complète"
+  },
+  "StoryPage": {
+    "title": "Mon histoire",
+    "subtitle": "Une histoire de vie, d’amour et de transmission",
+     "back": "Retour à l’accueil",
+    "intro": [
+      "Je m’appelle Elisabeth Grimm. Mon histoire est avant tout celle d’une rencontre, d’une vie construite à deux et d’un engagement qui continue de donner du sens à mon parcours.",
+      "Alors que j’étais encore étudiante, j’ai rencontré celui qui allait devenir mon époux. À cette époque, nous avions devant nous toute une vie à construire, des ambitions à réaliser et de nombreux rêves à partager.",
+      "Au fil du temps, notre relation s’est construite autour de valeurs communes : le travail, la détermination, le respect et la volonté d’aller toujours plus loin. Mon époux a poursuivi son parcours jusqu’à devenir un grand avocat. Ensemble, nous avons appris à transformer nos ambitions en projets concrets."
+    ],
+    "s1": {
+      "title": "Construire quelque chose qui nous ressemble",
+      "p": [
+        "C’est dans cette dynamique qu’est née Kaory’s, notre entreprise spécialisée dans les bijoux, les colliers et les articles de luxe.",
+        "Cette aventure représentait bien plus qu’une activité professionnelle. Elle symbolisait des années de travail, de sacrifices, de décisions et de confiance mutuelle. Nous avons construit cette entreprise ensemble, avec la volonté de bâtir quelque chose de durable.",
+        "Mais la vie ne suit pas toujours le chemin que l’on imagine."
+      ]
+    },
+    "s2": {
+      "title": "Une absence, mais des valeurs qui demeurent",
+      "p": [
+        "La disparition de mon époux a profondément bouleversé mon existence. Perdre la personne avec laquelle on a partagé tant de projets et d’années de vie laisse une absence difficile à décrire.",
+        "Pourtant, certaines valeurs restent. Certains engagements continuent de nous accompagner, même lorsque ceux avec qui nous les avons partagés ne sont plus à nos côtés.",
+        "Au fil des années, j’ai choisi de faire vivre cette volonté de solidarité à travers différentes actions. J’ai notamment apporté mon soutien à des ONG et à des organisations humanitaires, à des hôpitaux et à des orphelinats. J’ai également contribué à des initiatives autour du don de sang.",
+        "Ces expériences m’ont rappelé qu’un geste peut avoir une portée considérable dans la vie d’une personne, d’une famille ou d’une communauté."
+      ]
+    },
+    "s3": {
+      "title": "Une promesse que je veux tenir",
+      "p": [
+        "Aujourd’hui, je souhaite donner une nouvelle dimension à cet engagement en portant une initiative de don destinée à soutenir une personne physique ou morale ayant un véritable projet de vie et la volonté de le concrétiser.",
+        "Cette initiative est personnelle. Elle est née de mon parcours, de mes convictions et de ce que j’ai partagé avec mon époux.",
+        "Avant son départ, il m’avait transmis une volonté profonde : que notre réussite puisse également servir à aider d’autres personnes. Cette volonté est restée gravée en moi.",
+        "C’est pourquoi je considère cette initiative comme bien plus qu’un don. C’est une manière de faire vivre ses valeurs, de prolonger ce que nous avons construit ensemble et, surtout, de respecter une promesse qui m’est chère."
+      ]
+    },
+    "closing": "Aujourd’hui, à travers cette initiative, je tiens cette promesse envers mon époux. Et j’espère que ce geste pourra devenir le point de départ d’une belle histoire pour quelqu’un d’autre.",
+    "btnInitiative": "Découvrir l’initiative",
+    "btnActions": "Découvrir mes actions solidaires"
+  },
+    "Actions": {
+    "title": "Les actions solidaires",
+    "intro": "Des gestes concrets, au plus près de ceux qui en ont besoin.",
+    "more": "Découvrir l’action",
+    "hopitaux": {
+      "title": "Hôpitaux",
+      "text": "Un soutien apporté aux hôpitaux, pour accompagner les patients et les équipes qui les soignent."
+    },
+    "orphelinats": {
+      "title": "Orphelinats",
+      "text": "Un engagement auprès des orphelinats, pour accompagner les enfants et ceux qui prennent soin d’eux."
+    },
+    "sociales": {
+      "title": "Actions sociales en région",
+      "text": "Des actions menées en région, au plus près des familles et des communautés."
+    }
+  },
+    "Initiative": {
+    "kicker": "L’initiative",
+    "transition": "Une initiative concrète, pensée pour soutenir un véritable projet de vie.",
+    "title": "Découvrir l’initiative",
+    "more": "Voir plus",
+    "back": "Retour à l’accueil",
+    "presentation": {
+      "title": "Présentation",
+      "subtitle": "Comprendre l’initiative d’Elisabeth Grimm",
+      "excerpt": "Une initiative de don personnelle, née d’une promesse et destinée à soutenir un véritable projet de vie.",
+      "lead": "Je souhaite donner une nouvelle dimension à mon engagement en portant une initiative de don destinée à soutenir une personne physique ou morale ayant un véritable projet de vie et la volonté de le concrétiser.",
+      "points": [
+        { "title": "Une initiative personnelle", "text": "Elle est née de mon parcours, de mes convictions et de ce que j’ai partagé avec mon époux." },
+        { "title": "Pour qui ?", "text": "Une personne physique ou morale qui porte un véritable projet de vie et la volonté de le concrétiser." },
+        { "title": "Pourquoi ?", "text": "Pour faire vivre les valeurs transmises par mon époux et respecter une promesse qui m’est chère." }
+      ]
+    },
+    "how": {
+      "title": "Fonctionnement",
+      "subtitle": "De la demande à la sélection, étape par étape",
+      "excerpt": "Les étapes à suivre, de la soumission de votre demande jusqu’à la sélection.",
+      "steps": [
+        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est préparée puis envoyée par WhatsApp." },
+        { "title": "Étude de la demande", "text": "Chaque demande est lue avec attention." },
+        { "title": "Sélection", "text": "Les projets retenus montrent un véritable projet de vie et la volonté de le concrétiser." },
+        { "title": "Après la sélection", "text": "Modalités du don et suivi." }
+      ],
+      "noteTitle": "À savoir",
+      "note": "Vos informations et données sont garder confidentielles."
+    },
+    "form": {
+      "title": "Formulaire",
+      "subtitle": "Soumettre ma demande",
+      "excerpt": "Présentez votre projet en quelques lignes : votre demande est envoyée par WhatsApp."
+    }
+  },
+  "Form": {
+    "intro": "Présentez votre projet en quelques lignes. Votre demande est préparée ici, puis c’est vous qui l’envoyez sur WhatsApp.",
+    "type": "Vous êtes",
+    "typePerson": "Une personne physique",
+    "typeOrg": "Une personne morale (entreprise, association)",
+    "name": "Nom et prénom (ou nom de la structure)",
+    "country": "Pays",
+    "contact": "Téléphone ou e-mail",
+    "project": "Votre projet de vie et ce que vous souhaitez concrétiser",
+    "consent": "J’accepte que ces informations soient transmises par WhatsApp pour l’étude de ma demande.",
+    "submit": "Envoyer ma demande sur WhatsApp",
+    "sent": "WhatsApp s’est ouvert avec votre message. Il vous reste à l’envoyer.",
+    "privacy": "Rien n’est enregistré sur ce site : le message est préparé ici, puis envoyé par vous. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message.",
+    "wa": { "intro": "Bonjour, je soumets ma demande pour l’initiative d’Elisabeth Grimm." }
+  },
+    "Faq": {
+    "title": "Questions fréquentes",
+    "subtitle": "L’essentiel pour comprendre l’initiative et préparer votre demande",
+    "back": "Retour à l’accueil",
+    "ctaTitle": "Vous n’avez pas trouvé votre réponse ?",
+    "ctaText": "Consultez le fonctionnement de l’initiative, ou soumettez directement votre demande.",
+    "ctaHow": "Voir le fonctionnement",
+    "ctaForm": "Soumettre ma demande",
+    "items": [
+      {
+        "cat": "À propos d’Elisabeth Grimm",
+        "q": "Qui est Elisabeth Grimm ?",
+        "a": "Elisabeth Grimm est la porteuse de cette initiative. Son histoire est celle d’une rencontre, d’une vie construite à deux et de la création de Kaory’s, une entreprise de bijoux, de colliers et d’articles de luxe. Elle la raconte en détail sur la page Mon histoire."
+      },
+      {
+        "cat": "Vos données",
+        "q": "Mes données seront-elles confidentielles ?",
+        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : le message est préparé sur votre appareil, puis c’est vous qui l’envoyez sur WhatsApp, dont les conversations sont chiffrées de bout en bout. Elles servent uniquement à étudier votre demande."
+      },
+      {
+        "cat": "Conditions de candidature",
+        "q": "Qui peut candidater ?",
+        "a": "Toute personne physique ou morale (entreprise, association) qui porte un véritable projet de vie et la volonté de le concrétiser."
+      },
+      {
+        "cat": "Processus de sélection",
+        "q": "Comment soumettre ma demande ?",
+        "a": "Rendez-vous sur la page Formulaire, remplissez les champs et validez. WhatsApp s’ouvre avec votre message déjà prêt : il vous suffit de l’envoyer. Rien n’est enregistré sur ce site."
+      },
+      {
+        "cat": "Après la sélection",
+        "q": "Comment serai-je informé(e) du résultat ?",
+        "a": "Par Whatsapp ou votre E-mail !"
+      }
+    ]
+  },
+    "Footer": {
+    "discover": "Découvrir",
+    "initiative": "L’initiative",
+    "info": "Informations",
+    "legalNotice": "Mentions légales",
+    "privacy": "Confidentialité",
+    "rights": "Tous droits réservés."
+  },
+    "Legal": {
+    "title": "Mentions légales",
+    "subtitle": "Qui est derrière l’initiative et le site",
+    "back": "Retour à l’accueil",
+    "sections": [
+      {
+        "title": "L’initiative",
+        "p": ["Ce site présente l’initiative de don personnelle portée par Elisabeth Grimm."]
+      },
+      {
+        "title": "Coordination de l’initiative",
+        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+      },
+      {
+        "title": "Responsable du site",
+        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+      },
+      {
+        "title": "Hébergement",
+        "p": ["Le site est hébergé par Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Confidentialité",
+    "subtitle": "La sécurité de vos données",
+    "back": "Retour à l’accueil",
+    "sections": [
+      {
+        "title": "Votre demande",
+        "p": ["Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site. Le message est préparé sur votre appareil, puis c’est vous qui l’envoyez sur WhatsApp."]
+      },
+      {
+        "title": "Sécurité des échanges",
+        "p": [
+          "Les conversations WhatsApp sont chiffrées de bout en bout : seuls vous et votre interlocuteur peuvent les lire.",
+          "Par prudence, n’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message."
+        ]
+      },
+      {
+        "title": "Cookies et données techniques",
+        "p": ["Le site utilise uniquement un cookie technique qui mémorise la langue choisie. Il ne dépose ni cookie publicitaire ni outil de suivi. Comme tout site, son hébergeur peut conserver des journaux techniques (adresse IP, date de visite) à des fins de sécurité."]
+      },
+      {
+        "title": "Utilisation et conservation",
+        "p": ["Les informations transmises servent uniquement à étudier votre demande. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+      },
+      {
+        "title": "Vos droits",
+        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à [À compléter : adresse e-mail de contact]."]
+      }
+    ]
+  }
+}

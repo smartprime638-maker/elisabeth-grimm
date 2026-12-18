@@ -1,0 +1,245 @@
+{
+  "Nav": {
+    "home": "Hem",
+    "story": "Min historia",
+    "initiative": "Initiativet",
+    "faq": "Vanliga frågor",
+    "submit": "Skicka in min ansökan",
+    "presentation": "Presentation",
+    "how": "Så fungerar det",
+    "form": "Formulär"
+  },
+  "Countries": {
+    "fr": "Frankrike",
+    "de": "Tyskland",
+    "it": "Italien",
+    "fi": "Finland",
+    "hr": "Kroatien",
+    "es": "Spanien",
+    "sv": "Sverige",
+    "pt": "Portugal",
+    "nl": "Nederländerna",
+    "pl": "Polen"
+  },
+  "Hero": {
+    "title": "En hjälpande hand, en framtid att bygga.",
+    "subtitle": "Ett initiativ som föddes ur ett löfte: att hjälpa dem som behöver det mest.",
+    "storyBtn": "Upptäck min historia",
+    "initiativeBtn": "Upptäck initiativet"
+  },
+  "Transition": {
+    "title": "Varje initiativ bär på en historia.",
+    "text": "Bakom varje generös gest finns en historia, värderingar och ett löfte. Låt mig berätta min.",
+    "link": "Läs min historia"
+  },
+  "Story": {
+    "p1": "Medan jag fortfarande var student träffade jag mannen som skulle bli min make. Tillsammans förvandlade vi våra ambitioner till konkreta projekt, ända till Kaory’s tillkomst, vårt företag för smycken, halsband och lyxartiklar.",
+    "p2": "Min mans bortgång skakade mitt liv i grunden. Ändå finns vissa värderingar kvar, och jag valde att låta dem leva genom solidariska insatser för sjukhus, barnhem och humanitära organisationer.",
+    "p3": "Idag håller jag det löfte jag gav min make: att vår framgång också ska få hjälpa andra människor.",
+    "link": "Läs hela min historia"
+  },
+  "StoryPage": {
+    "title": "Min historia",
+    "subtitle": "En berättelse om liv, kärlek och att föra något vidare",
+    "back": "Tillbaka till startsidan",
+    "intro": [
+      "Jag heter Elisabeth Grimm. Min historia är framför allt berättelsen om ett möte, om ett liv byggt tillsammans och om ett engagemang som fortsätter ge min väg mening.",
+      "Medan jag fortfarande var student träffade jag mannen som skulle bli min make. På den tiden hade vi ett helt liv framför oss att bygga, ambitioner att förverkliga och många drömmar att dela.",
+      "Med tiden byggdes vårt förhållande kring gemensamma värderingar: arbete, målmedvetenhet, respekt och viljan att alltid gå längre. Min make fortsatte sin väg tills han blev en framstående advokat. Tillsammans lärde vi oss att förvandla våra ambitioner till konkreta projekt."
+    ],
+    "s1": {
+      "title": "Att bygga något som liknar oss",
+      "p": [
+        "I den andan föddes Kaory’s, vårt företag specialiserat på smycken, halsband och lyxartiklar.",
+        "Det här äventyret var mycket mer än en yrkesverksamhet. Det symboliserade år av arbete, uppoffringar, beslut och ömsesidigt förtroende. Vi byggde företaget tillsammans, med viljan att skapa något hållbart.",
+        "Men livet följer inte alltid den väg man föreställer sig."
+      ]
+    },
+    "s2": {
+      "title": "En saknad, men värderingar som består",
+      "p": [
+        "Min mans bortgång skakade mitt liv i grunden. Att förlora den person man delat så många projekt och levnadsår med lämnar en saknad som är svår att beskriva.",
+        "Ändå finns vissa värderingar kvar. Vissa åtaganden fortsätter att följa oss, även när de vi delade dem med inte längre finns vid vår sida.",
+        "Under årens lopp har jag valt att låta denna vilja till solidaritet leva genom olika insatser. Jag har bland annat stött ideella organisationer och humanitära organisationer, sjukhus och barnhem. Jag har också bidragit till initiativ kring blodgivning.",
+        "Dessa erfarenheter påminde mig om att en gest kan ha stor betydelse i en människas, en familjs eller ett samhälles liv."
+      ]
+    },
+    "s3": {
+      "title": "Ett löfte jag vill hålla",
+      "p": [
+        "Idag vill jag ge detta engagemang en ny dimension genom att bära ett donationsinitiativ som syftar till att stödja en fysisk eller juridisk person som har ett verkligt livsprojekt och viljan att förverkliga det.",
+        "Detta initiativ är personligt. Det föddes ur min väg, mina övertygelser och det jag delade med min make.",
+        "Innan han gick bort gav han mig en djup önskan: att vår framgång också skulle få hjälpa andra människor. Den önskan har förblivit inristad i mig.",
+        "Därför ser jag detta initiativ som mycket mer än en donation. Det är ett sätt att låta hans värderingar leva, att föra vidare det vi byggde tillsammans och framför allt att hålla ett löfte som är mig kärt."
+      ]
+    },
+    "closing": "Idag håller jag, genom detta initiativ, detta löfte till min make. Och jag hoppas att denna gest kan bli startpunkten för en vacker historia för någon annan.",
+    "btnInitiative": "Upptäck initiativet",
+    "btnActions": "Upptäck mina solidariska insatser"
+  },
+  "Actions": {
+    "title": "De solidariska insatserna",
+    "intro": "Konkreta gester, nära dem som behöver dem.",
+    "more": "Upptäck insatsen",
+    "hopitaux": {
+      "title": "Sjukhus",
+      "text": "Stöd till sjukhus, för att följa patienterna och de team som vårdar dem."
+    },
+    "orphelinats": {
+      "title": "Barnhem",
+      "text": "Ett engagemang för barnhem, för att stötta barnen och de som tar hand om dem."
+    },
+    "sociales": {
+      "title": "Sociala insatser i regionen",
+      "text": "Insatser i regionen, nära familjer och lokalsamhällen."
+    }
+  },
+  "Initiative": {
+    "kicker": "Initiativet",
+    "transition": "Ett konkret initiativ, tänkt att stödja ett verkligt livsprojekt.",
+    "title": "Upptäck initiativet",
+    "more": "Läs mer",
+    "back": "Tillbaka till startsidan",
+    "presentation": {
+      "title": "Presentation",
+      "subtitle": "Förstå Elisabeth Grimms initiativ",
+      "excerpt": "Ett personligt donationsinitiativ, fött ur ett löfte och tänkt att stödja ett verkligt livsprojekt.",
+      "lead": "Jag vill ge mitt engagemang en ny dimension genom att bära ett donationsinitiativ som syftar till att stödja en fysisk eller juridisk person som har ett verkligt livsprojekt och viljan att förverkliga det.",
+      "points": [
+        { "title": "Ett personligt initiativ", "text": "Det föddes ur min väg, mina övertygelser och det jag delade med min make." },
+        { "title": "För vem?", "text": "För en fysisk eller juridisk person som har ett verkligt livsprojekt och viljan att förverkliga det." },
+        { "title": "Varför?", "text": "För att låta de värderingar min make förde vidare leva och hålla ett löfte som är mig kärt." }
+      ]
+    },
+    "how": {
+      "title": "Så fungerar det",
+      "subtitle": "Från ansökan till urval, steg för steg",
+      "excerpt": "Stegen att följa, från att du skickar in din ansökan till urvalet.",
+      "steps": [
+        { "title": "Jag skickar in min ansökan", "text": "Jag presenterar mitt projekt i formuläret. Min ansökan förbereds och skickas sedan via WhatsApp." },
+        { "title": "Granskning av ansökan", "text": "Varje ansökan läses noggrant." },
+        { "title": "Urval", "text": "De projekt som väljs visar ett verkligt livsprojekt och viljan att förverkliga det." },
+        { "title": "Efter urvalet", "text": "[À compléter : modalités du don et suivi.]" }
+      ],
+      "noteTitle": "Bra att veta",
+      "note": "[À compléter : informations de transparence.]"
+    },
+    "form": {
+      "title": "Formulär",
+      "subtitle": "Skicka in min ansökan",
+      "excerpt": "Presentera ditt projekt på några rader: din ansökan skickas via WhatsApp."
+    }
+  },
+  "Form": {
+    "intro": "Presentera ditt projekt på några rader. Din ansökan förbereds här, sedan är det du som skickar den via WhatsApp.",
+    "type": "Du är",
+    "typePerson": "En fysisk person",
+    "typeOrg": "En juridisk person (företag, förening)",
+    "name": "För- och efternamn (eller organisationens namn)",
+    "country": "Land",
+    "contact": "Telefon eller e-post",
+    "project": "Ditt livsprojekt och vad du vill förverkliga",
+    "consent": "Jag godkänner att dessa uppgifter överförs via WhatsApp för att min ansökan ska kunna granskas.",
+    "submit": "Skicka min ansökan via WhatsApp",
+    "sent": "WhatsApp har öppnats med ditt meddelande. Du behöver bara skicka det.",
+    "privacy": "Ingenting sparas på den här webbplatsen: meddelandet förbereds här och skickas sedan av dig. Skicka aldrig en ID-handling eller bankuppgifter i det här första meddelandet.",
+    "wa": { "intro": "Hej, jag skickar in min ansökan till Elisabeth Grimms initiativ." }
+  },
+  "Faq": {
+    "title": "Vanliga frågor",
+    "subtitle": "Det viktigaste för att förstå initiativet och förbereda din ansökan",
+    "back": "Tillbaka till startsidan",
+    "ctaTitle": "Hittade du inte ditt svar?",
+    "ctaText": "Läs hur initiativet fungerar eller skicka in din ansökan direkt.",
+    "ctaHow": "Se hur det fungerar",
+    "ctaForm": "Skicka in min ansökan",
+    "items": [
+      {
+        "cat": "Om Elisabeth Grimm",
+        "q": "Vem är Elisabeth Grimm?",
+        "a": "Elisabeth Grimm är den som driver detta initiativ. Hennes historia är berättelsen om ett möte, ett liv byggt tillsammans och grundandet av Kaory’s, ett företag för smycken, halsband och lyxartiklar. Hon berättar den utförligt på sidan Min historia."
+      },
+      {
+        "cat": "Dina uppgifter",
+        "q": "Är mina uppgifter konfidentiella?",
+        "a": "De uppgifter du fyller i formuläret sparas inte på den här webbplatsen: meddelandet förbereds på din enhet och sedan är det du som skickar det via WhatsApp, vars konversationer är end-to-end-krypterade. De används enbart för att granska din ansökan. Skicka av försiktighet aldrig en ID-handling eller bankuppgifter i det här första meddelandet. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+      },
+      {
+        "cat": "Villkor för ansökan",
+        "q": "Vem kan ansöka?",
+        "a": "Alla fysiska eller juridiska personer (företag, föreningar) som har ett verkligt livsprojekt och viljan att förverkliga det. [À compléter : conditions éventuelles.]"
+      },
+      {
+        "cat": "Urvalsprocess",
+        "q": "Hur skickar jag in min ansökan?",
+        "a": "Gå till sidan Formulär, fyll i fälten och bekräfta. WhatsApp öppnas med ditt färdiga meddelande: du behöver bara skicka det. Ingenting sparas på den här webbplatsen."
+      },
+      {
+        "cat": "Efter urvalet",
+        "q": "Hur får jag veta resultatet?",
+        "a": "[À compléter : mode de réponse et délai.]"
+      }
+    ]
+  },
+  "Footer": {
+    "discover": "Upptäck",
+    "initiative": "Initiativet",
+    "info": "Information",
+    "legalNotice": "Juridisk information",
+    "privacy": "Integritet",
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "Legal": {
+    "title": "Juridisk information",
+    "subtitle": "Vem som står bakom initiativet och webbplatsen",
+    "back": "Tillbaka till startsidan",
+    "sections": [
+      {
+        "title": "Initiativet",
+        "p": ["Den här webbplatsen presenterar det personliga donationsinitiativ som drivs av Elisabeth Grimm."]
+      },
+      {
+        "title": "Samordning av initiativet",
+        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+      },
+      {
+        "title": "Ansvarig för webbplatsen",
+        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+      },
+      {
+        "title": "Webbhotell",
+        "p": ["Webbplatsen hostas av Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Integritet",
+    "subtitle": "Säkerheten för dina uppgifter",
+    "back": "Tillbaka till startsidan",
+    "sections": [
+      {
+        "title": "Din ansökan",
+        "p": ["De uppgifter du fyller i formuläret sparas inte på den här webbplatsen. Meddelandet förbereds på din enhet och sedan är det du som skickar det via WhatsApp."]
+      },
+      {
+        "title": "Säkra kontakter",
+        "p": [
+          "WhatsApp-konversationer är end-to-end-krypterade: bara du och den du skriver med kan läsa dem.",
+          "Skicka av försiktighet aldrig en ID-handling eller bankuppgifter i det här första meddelandet."
+        ]
+      },
+      {
+        "title": "Cookies och tekniska uppgifter",
+        "p": ["Webbplatsen använder bara en teknisk cookie som kommer ihåg det språk du valt. Den placerar varken reklamcookies eller spårningsverktyg. Som alla webbplatser kan dess webbhotell spara tekniska loggar (IP-adress, besöksdatum) av säkerhetsskäl."]
+      },
+      {
+        "title": "Användning och lagring",
+        "p": ["De uppgifter som skickas används enbart för att granska din ansökan. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+      },
+      {
+        "title": "Dina rättigheter",
+        "p": ["Du kan begära tillgång till, rättelse av eller radering av de uppgifter du har skickat genom att skriva till [À compléter : adresse e-mail de contact]."]
+      }
+    ]
+  }
+}
