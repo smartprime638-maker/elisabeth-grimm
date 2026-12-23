@@ -116,7 +116,7 @@
       "subtitle": "Od zahtjeva do odabira, korak po korak",
       "excerpt": "Koraci koje treba slijediti, od slanja zahtjeva do odabira.",
       "steps": [
-        { "title": "Šaljem svoj zahtjev", "text": "Svoj projekt predstavljam u obrascu. Moj se zahtjev priprema, a zatim šalje putem WhatsAppa." },
+        { "title": "Šaljem svoj zahtjev", "text": "Svoj projekt predstavljam u obrascu. Moj se zahtjev priprema, a zatim šalje e-poštom." },
         { "title": "Razmatranje zahtjeva", "text": "Svaki se zahtjev pažljivo čita." },
         { "title": "Odabir", "text": "Odabrani projekti pokazuju istinski životni projekt i volju da se on ostvari." },
         { "title": "Nakon odabira", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Obrazac",
       "subtitle": "Pošalji moj zahtjev",
-      "excerpt": "Predstavite svoj projekt u nekoliko redaka: vaš se zahtjev šalje putem WhatsAppa."
+      "excerpt": "Predstavite svoj projekt u nekoliko redaka: vaš se zahtjev šalje e-poštom."
     }
   },
   "Form": {

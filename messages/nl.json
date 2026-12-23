@@ -94,7 +94,7 @@
       "text": "Acties in de regio, dicht bij gezinnen en gemeenschappen."
     }
   },
-  "Initiative": {
+    "Initiative": {
     "kicker": "Het initiatief",
     "transition": "Een concreet initiatief, bedoeld om een echt levensproject te steunen.",
     "title": "Ontdek het initiatief",
@@ -116,7 +116,7 @@
       "subtitle": "Van aanvraag tot selectie, stap voor stap",
       "excerpt": "De stappen die u volgt, van het indienen van uw aanvraag tot de selectie.",
       "steps": [
-        { "title": "Ik dien mijn aanvraag in", "text": "Ik stel mijn project voor in het formulier. Mijn aanvraag wordt voorbereid en daarna via WhatsApp verstuurd." },
+        { "title": "Ik dien mijn aanvraag in", "text": "Ik stel mijn project voor in het formulier. Mijn aanvraag wordt voorbereid en daarna per e-mail verstuurd." },
         { "title": "Beoordeling van de aanvraag", "text": "Elke aanvraag wordt aandachtig gelezen." },
         { "title": "Selectie", "text": "De gekozen projecten tonen een echt levensproject en de wil om het waar te maken." },
         { "title": "Na de selectie", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Formulier",
       "subtitle": "Mijn aanvraag indienen",
-      "excerpt": "Stel uw project voor in enkele regels: uw aanvraag wordt via WhatsApp verstuurd."
+      "excerpt": "Stel uw project voor in enkele regels: uw aanvraag wordt per e-mail verstuurd."
     }
   },
   "Form": {

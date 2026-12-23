@@ -94,7 +94,7 @@
       "text": "Aktionen in der Region, ganz nah bei Familien und Gemeinschaften."
     }
   },
-  "Initiative": {
+   "Initiative": {
     "kicker": "Die Initiative",
     "transition": "Eine konkrete Initiative, die ein echtes Lebensprojekt unterstützen soll.",
     "title": "Die Initiative entdecken",
@@ -111,12 +111,12 @@
         { "title": "Warum?", "text": "Um die Werte meines Mannes lebendig zu halten und ein Versprechen zu erfüllen, das mir am Herzen liegt." }
       ]
     },
-    "how": {
+  "how": {
       "title": "Ablauf",
       "subtitle": "Vom Antrag bis zur Auswahl, Schritt für Schritt",
       "excerpt": "Die einzelnen Schritte, von der Einreichung Ihres Antrags bis zur Auswahl.",
       "steps": [
-        { "title": "Ich reiche meinen Antrag ein", "text": "Ich stelle mein Projekt im Formular vor. Mein Antrag wird vorbereitet und über WhatsApp gesendet." },
+        { "title": "Ich reiche meinen Antrag ein", "text": "Ich stelle mein Projekt im Formular vor. Mein Antrag wird vorbereitet und dann per E-Mail gesendet." },
         { "title": "Prüfung des Antrags", "text": "Jeder Antrag wird sorgfältig gelesen." },
         { "title": "Auswahl", "text": "Ausgewählt werden Projekte, die ein echtes Lebensprojekt und den Willen zur Verwirklichung zeigen." },
         { "title": "Nach der Auswahl", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Formular",
       "subtitle": "Meinen Antrag einreichen",
-      "excerpt": "Stellen Sie Ihr Projekt in wenigen Zeilen vor: Ihr Antrag wird über WhatsApp gesendet."
+      "excerpt": "Stellen Sie Ihr Projekt in wenigen Zeilen vor: Ihr Antrag wird per E-Mail gesendet."
     }
   },
   "Form": {

@@ -116,7 +116,7 @@
       "subtitle": "Från ansökan till urval, steg för steg",
       "excerpt": "Stegen att följa, från att du skickar in din ansökan till urvalet.",
       "steps": [
-        { "title": "Jag skickar in min ansökan", "text": "Jag presenterar mitt projekt i formuläret. Min ansökan förbereds och skickas sedan via WhatsApp." },
+        { "title": "Jag skickar in min ansökan", "text": "Jag presenterar mitt projekt i formuläret. Min ansökan förbereds och skickas sedan via e-post." },
         { "title": "Granskning av ansökan", "text": "Varje ansökan läses noggrant." },
         { "title": "Urval", "text": "De projekt som väljs visar ett verkligt livsprojekt och viljan att förverkliga det." },
         { "title": "Efter urvalet", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Formulär",
       "subtitle": "Skicka in min ansökan",
-      "excerpt": "Presentera ditt projekt på några rader: din ansökan skickas via WhatsApp."
+      "excerpt": "Presentera ditt projekt på några rader: din ansökan skickas via e-post."
     }
   },
   "Form": {

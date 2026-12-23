@@ -94,7 +94,7 @@
       "text": "Działania prowadzone w regionie, blisko rodzin i lokalnych społeczności."
     }
   },
-  "Initiative": {
+   "Initiative": {
     "kicker": "Inicjatywa",
     "transition": "Konkretna inicjatywa, stworzona, by wspierać prawdziwy projekt życiowy.",
     "title": "Poznaj inicjatywę",
@@ -116,7 +116,7 @@
       "subtitle": "Od wniosku do wyboru, krok po kroku",
       "excerpt": "Kroki, które należy wykonać, od złożenia wniosku do wyboru.",
       "steps": [
-        { "title": "Składam wniosek", "text": "Przedstawiam swój projekt w formularzu. Mój wniosek jest przygotowywany, a następnie wysyłany przez WhatsApp." },
+        { "title": "Składam wniosek", "text": "Przedstawiam swój projekt w formularzu. Mój wniosek jest przygotowywany, a następnie wysyłany e-mailem." },
         { "title": "Rozpatrzenie wniosku", "text": "Każdy wniosek jest czytany z uwagą." },
         { "title": "Wybór", "text": "Wybrane projekty pokazują prawdziwy projekt życiowy i wolę jego realizacji." },
         { "title": "Po wyborze", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Formularz",
       "subtitle": "Złóż mój wniosek",
-      "excerpt": "Przedstaw swój projekt w kilku linijkach: wniosek zostanie wysłany przez WhatsApp."
+      "excerpt": "Przedstaw swój projekt w kilku linijkach: wniosek zostanie wysłany e-mailem."
     }
   },
   "Form": {

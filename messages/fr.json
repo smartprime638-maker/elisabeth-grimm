@@ -118,7 +118,7 @@
       "subtitle": "De la demande à la sélection, étape par étape",
       "excerpt": "Les étapes à suivre, de la soumission de votre demande jusqu’à la sélection.",
       "steps": [
-        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est préparée puis envoyée par WhatsApp." },
+        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est préparée, puis envoyée par e-mail." },
         { "title": "Étude de la demande", "text": "Chaque demande est lue avec attention." },
         { "title": "Sélection", "text": "Les projets retenus montrent un véritable projet de vie et la volonté de le concrétiser." },
         { "title": "Après la sélection", "text": "Modalités du don et suivi." }
@@ -129,11 +129,11 @@
     "form": {
       "title": "Formulaire",
       "subtitle": "Soumettre ma demande",
-      "excerpt": "Présentez votre projet en quelques lignes : votre demande est envoyée par WhatsApp."
+      "excerpt":"Présentez votre projet en quelques lignes : votre demande est envoyée par e-mail."
     }
   },
   "Form": {
-    "intro": "Présentez votre projet en quelques lignes. Votre demande est préparée ici, puis c’est vous qui l’envoyez sur WhatsApp.",
+    "intro": "Présentez votre projet en quelques lignes. Votre demande est préparée ici, puis c’est vous qui l’envoyez depuis votre messagerie.",
     "type": "Vous êtes",
     "typePerson": "Une personne physique",
     "typeOrg": "Une personne morale (entreprise, association)",
@@ -141,11 +141,19 @@
     "country": "Pays",
     "contact": "Téléphone ou e-mail",
     "project": "Votre projet de vie et ce que vous souhaitez concrétiser",
-    "consent": "J’accepte que ces informations soient transmises par WhatsApp pour l’étude de ma demande.",
-    "submit": "Envoyer ma demande sur WhatsApp",
-    "sent": "WhatsApp s’est ouvert avec votre message. Il vous reste à l’envoyer.",
-    "privacy": "Rien n’est enregistré sur ce site : le message est préparé ici, puis envoyé par vous. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message.",
-    "wa": { "intro": "Bonjour, je soumets ma demande pour l’initiative d’Elisabeth Grimm." }
+    "consent": "J’accepte que ces informations soient transmises par e-mail pour l’étude de ma demande.",
+    "submit": "Envoyer ma demande par e-mail",
+    "sent": "Votre messagerie devrait s’être ouverte avec votre message prêt : il vous reste à l’envoyer. Si rien ne s’ouvre, utilisez l’un des liens ci-dessous.",
+    "openMail": "Ouvrir ma messagerie",
+    "openGmail": "Ouvrir Gmail",
+    "copy": "Copier le message",
+    "copied": "Message copié",
+    "to": "Destinataire",
+    "privacy": "Rien n’est enregistré sur ce site : le message est préparé ici, puis envoyé par vous depuis votre messagerie. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message.",
+    "mail": {
+      "subject": "Demande – initiative d’Elisabeth Grimm",
+      "intro": "Bonjour, je soumets ma demande pour l’initiative d’Elisabeth Grimm."
+    }
   },
     "Faq": {
     "title": "Questions fréquentes",
@@ -161,20 +169,20 @@
         "q": "Qui est Elisabeth Grimm ?",
         "a": "Elisabeth Grimm est la porteuse de cette initiative. Son histoire est celle d’une rencontre, d’une vie construite à deux et de la création de Kaory’s, une entreprise de bijoux, de colliers et d’articles de luxe. Elle la raconte en détail sur la page Mon histoire."
       },
-      {
+       {
         "cat": "Vos données",
         "q": "Mes données seront-elles confidentielles ?",
-        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : le message est préparé sur votre appareil, puis c’est vous qui l’envoyez sur WhatsApp, dont les conversations sont chiffrées de bout en bout. Elles servent uniquement à étudier votre demande."
+        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : le message est préparé sur votre appareil, puis c’est vous qui l’envoyez par e-mail depuis votre messagerie. Un e-mail n’est pas chiffré de bout en bout par défaut : n’y mettez donc rien de plus que ce qui est demandé, et n’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message. Les informations servent uniquement à étudier votre demande."
       },
       {
         "cat": "Conditions de candidature",
         "q": "Qui peut candidater ?",
         "a": "Toute personne physique ou morale (entreprise, association) qui porte un véritable projet de vie et la volonté de le concrétiser."
       },
-      {
+        {
         "cat": "Processus de sélection",
         "q": "Comment soumettre ma demande ?",
-        "a": "Rendez-vous sur la page Formulaire, remplissez les champs et validez. WhatsApp s’ouvre avec votre message déjà prêt : il vous suffit de l’envoyer. Rien n’est enregistré sur ce site."
+        "a": "Rendez-vous sur la page Formulaire, remplissez les champs et validez. Votre messagerie s’ouvre avec votre message déjà prêt : il vous suffit de l’envoyer. Si rien ne s’ouvre, des liens vous permettent d’utiliser Gmail ou de copier le message. Rien n’est enregistré sur ce site."
       },
       {
         "cat": "Après la sélection",
@@ -202,15 +210,15 @@
       },
       {
         "title": "Coordination de l’initiative",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": ["Alois Paul, Paris rue 770000, France, Appel & Whatsapp : 33757751394 , Email: aloispaul852@gmail.com."]
       },
       {
         "title": "Responsable du site",
-        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+        "p": ["Elisabeth Grimm , Paris , France"]
       },
       {
         "title": "Hébergement",
-        "p": ["Le site est hébergé par Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+        "p": ["Le site est hébergé par Vercel Inc."]
       }
     ]
   },
@@ -225,8 +233,8 @@
       },
       {
         "title": "Sécurité des échanges",
-        "p": [
-          "Les conversations WhatsApp sont chiffrées de bout en bout : seuls vous et votre interlocuteur peuvent les lire.",
+           "p": [
+          "Un e-mail transite par les services de votre fournisseur de messagerie et par ceux du destinataire ; il n’est pas chiffré de bout en bout par défaut.",
           "Par prudence, n’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message."
         ]
       },
@@ -236,11 +244,11 @@
       },
       {
         "title": "Utilisation et conservation",
-        "p": ["Les informations transmises servent uniquement à étudier votre demande. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "p": ["Les informations transmises servent uniquement à étudier votre demande."]
       },
       {
         "title": "Vos droits",
-        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à [À compléter : adresse e-mail de contact]."]
+        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à aloispaul582@gmail.com."]
       }
     ]
   }

@@ -94,7 +94,7 @@
       "text": "Alueella toteutettavia tekoja lähellä perheitä ja yhteisöjä."
     }
   },
-  "Initiative": {
+   "Initiative": {
     "kicker": "Aloite",
     "transition": "Konkreettinen aloite, jonka tarkoituksena on tukea todellista elämänhanketta.",
     "title": "Tutustu aloitteeseen",
@@ -116,7 +116,7 @@
       "subtitle": "Hakemuksesta valintaan, vaihe vaiheelta",
       "excerpt": "Vaiheet hakemuksen lähettämisestä valintaan.",
       "steps": [
-        { "title": "Lähetän hakemukseni", "text": "Esittelen hankkeeni lomakkeessa. Hakemukseni valmistellaan ja lähetetään sitten WhatsAppilla." },
+        { "title": "Lähetän hakemukseni", "text": "Esittelen hankkeeni lomakkeessa. Hakemukseni valmistellaan ja lähetetään sitten sähköpostitse." },
         { "title": "Hakemuksen käsittely", "text": "Jokainen hakemus luetaan huolellisesti." },
         { "title": "Valinta", "text": "Valitut hankkeet osoittavat todellisen elämänhankkeen ja tahdon toteuttaa se." },
         { "title": "Valinnan jälkeen", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Lomake",
       "subtitle": "Lähetä hakemukseni",
-      "excerpt": "Esittele hankkeesi muutamalla rivillä: hakemuksesi lähetetään WhatsAppilla."
+      "excerpt": "Esittele hankkeesi muutamalla rivillä: hakemuksesi lähetetään sähköpostitse."
     }
   },
   "Form": {

@@ -116,7 +116,7 @@
       "subtitle": "Dalla richiesta alla selezione, passo dopo passo",
       "excerpt": "I passaggi da seguire, dall’invio della richiesta fino alla selezione.",
       "steps": [
-        { "title": "Invio la mia richiesta", "text": "Presento il mio progetto nel modulo. La mia richiesta viene preparata e poi inviata tramite WhatsApp." },
+        { "title": "Invio la mia richiesta", "text": "Presento il mio progetto nel modulo. La mia richiesta viene preparata e poi inviata via e-mail." },
         { "title": "Esame della richiesta", "text": "Ogni richiesta viene letta con attenzione." },
         { "title": "Selezione", "text": "I progetti scelti mostrano un vero progetto di vita e la volontà di realizzarlo." },
         { "title": "Dopo la selezione", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Modulo",
       "subtitle": "Invia la mia richiesta",
-      "excerpt": "Presenta il tuo progetto in poche righe: la tua richiesta viene inviata tramite WhatsApp."
+      "excerpt": "Presenta il tuo progetto in poche righe: la tua richiesta viene inviata via e-mail."
     }
   },
   "Form": {

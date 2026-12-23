@@ -94,7 +94,7 @@
       "text": "Acciones realizadas en la región, cerca de las familias y de las comunidades."
     }
   },
-  "Initiative": {
+   "Initiative": {
     "kicker": "La iniciativa",
     "transition": "Una iniciativa concreta, pensada para apoyar un verdadero proyecto de vida.",
     "title": "Descubre la iniciativa",
@@ -116,7 +116,7 @@
       "subtitle": "De la solicitud a la selección, paso a paso",
       "excerpt": "Los pasos a seguir, desde el envío de su solicitud hasta la selección.",
       "steps": [
-        { "title": "Envío mi solicitud", "text": "Presento mi proyecto en el formulario. Mi solicitud se prepara y se envía por WhatsApp." },
+        { "title": "Envío mi solicitud", "text": "Presento mi proyecto en el formulario. Mi solicitud se prepara y luego se envía por correo electrónico." },
         { "title": "Estudio de la solicitud", "text": "Cada solicitud se lee con atención." },
         { "title": "Selección", "text": "Los proyectos elegidos muestran un verdadero proyecto de vida y la voluntad de hacerlo realidad." },
         { "title": "Después de la selección", "text": "[À compléter : modalités du don et suivi.]" }
@@ -127,7 +127,7 @@
     "form": {
       "title": "Formulario",
       "subtitle": "Enviar mi solicitud",
-      "excerpt": "Presente su proyecto en unas pocas líneas: su solicitud se envía por WhatsApp."
+      "excerpt": "Presente su proyecto en unas pocas líneas: su solicitud se envía por correo electrónico."
     }
   },
   "Form": {
