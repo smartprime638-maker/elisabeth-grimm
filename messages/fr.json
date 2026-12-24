@@ -7,8 +7,7 @@
     "submit": "Soumettre ma demande",
     "presentation": "Présentation",
     "how": "Fonctionnement",
-    "form": "Formulaire",
-    "whatsappMsg": "Bonjour, je souhaite soumettre ma demande pour l’initiative d’Elisabeth Grimm."
+    "form": "Formulaire"
   },
   "Countries": {
     "fr": "France",
@@ -25,7 +24,6 @@
   "Hero": {
     "title": "Une main tendue, un avenir à construire.",
     "subtitle": "Une initiative née d’une promesse : aider ceux qui en ont le plus besoin.",
-    "back": "Retour à l’accueil",
     "storyBtn": "Découvrir mon histoire",
     "initiativeBtn": "Découvrir l’initiative"
   },
@@ -43,7 +41,7 @@
   "StoryPage": {
     "title": "Mon histoire",
     "subtitle": "Une histoire de vie, d’amour et de transmission",
-     "back": "Retour à l’accueil",
+    "back": "Retour à l’accueil",
     "intro": [
       "Je m’appelle Elisabeth Grimm. Mon histoire est avant tout celle d’une rencontre, d’une vie construite à deux et d’un engagement qui continue de donner du sens à mon parcours.",
       "Alors que j’étais encore étudiante, j’ai rencontré celui qui allait devenir mon époux. À cette époque, nous avions devant nous toute une vie à construire, des ambitions à réaliser et de nombreux rêves à partager.",
@@ -79,7 +77,7 @@
     "btnInitiative": "Découvrir l’initiative",
     "btnActions": "Découvrir mes actions solidaires"
   },
-    "Actions": {
+  "Actions": {
     "title": "Les actions solidaires",
     "intro": "Des gestes concrets, au plus près de ceux qui en ont besoin.",
     "more": "Découvrir l’action",
@@ -96,7 +94,7 @@
       "text": "Des actions menées en région, au plus près des familles et des communautés."
     }
   },
-    "Initiative": {
+  "Initiative": {
     "kicker": "L’initiative",
     "transition": "Une initiative concrète, pensée pour soutenir un véritable projet de vie.",
     "title": "Découvrir l’initiative",
@@ -118,22 +116,22 @@
       "subtitle": "De la demande à la sélection, étape par étape",
       "excerpt": "Les étapes à suivre, de la soumission de votre demande jusqu’à la sélection.",
       "steps": [
-        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est préparée, puis envoyée par e-mail." },
+        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est envoyée directement par e-mail." },
         { "title": "Étude de la demande", "text": "Chaque demande est lue avec attention." },
         { "title": "Sélection", "text": "Les projets retenus montrent un véritable projet de vie et la volonté de le concrétiser." },
-        { "title": "Après la sélection", "text": "Modalités du don et suivi." }
+        { "title": "Après la sélection", "text": "[À compléter : modalités du don et suivi.]" }
       ],
       "noteTitle": "À savoir",
-      "note": "Vos informations et données sont garder confidentielles."
+      "note": "[À compléter : informations de transparence.]"
     },
     "form": {
       "title": "Formulaire",
       "subtitle": "Soumettre ma demande",
-      "excerpt":"Présentez votre projet en quelques lignes : votre demande est envoyée par e-mail."
+      "excerpt": "Présentez votre projet en quelques lignes : votre demande est envoyée directement par e-mail."
     }
   },
   "Form": {
-    "intro": "Présentez votre projet en quelques lignes. Votre demande est préparée ici, puis c’est vous qui l’envoyez depuis votre messagerie.",
+    "intro": "Présentez votre projet en quelques lignes. Votre demande est envoyée directement par e-mail à l’initiative.",
     "type": "Vous êtes",
     "typePerson": "Une personne physique",
     "typeOrg": "Une personne morale (entreprise, association)",
@@ -141,21 +139,18 @@
     "country": "Pays",
     "contact": "Téléphone ou e-mail",
     "project": "Votre projet de vie et ce que vous souhaitez concrétiser",
-    "consent": "J’accepte que ces informations soient transmises par e-mail pour l’étude de ma demande.",
-    "submit": "Envoyer ma demande par e-mail",
-    "sent": "Votre messagerie devrait s’être ouverte avec votre message prêt : il vous reste à l’envoyer. Si rien ne s’ouvre, utilisez l’un des liens ci-dessous.",
-    "openMail": "Ouvrir ma messagerie",
-    "openGmail": "Ouvrir Gmail",
-    "copy": "Copier le message",
-    "copied": "Message copié",
-    "to": "Destinataire",
-    "privacy": "Rien n’est enregistré sur ce site : le message est préparé ici, puis envoyé par vous depuis votre messagerie. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message.",
+    "consent": "J’accepte que ces informations soient transmises par e-mail, via un service d’envoi de formulaires, pour l’étude de ma demande.",
+    "submit": "Envoyer ma demande",
+    "sending": "Envoi en cours…",
+    "error": "L’envoi n’a pas abouti. Vérifiez votre connexion et réessayez, ou écrivez directement à l’adresse ci-dessous.",
+    "errorMail": "Écrire à",
+    "privacy": "Votre demande est envoyée par e-mail à l’initiative et n’est pas enregistrée sur ce site. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message.",
     "mail": {
       "subject": "Demande – initiative d’Elisabeth Grimm",
       "intro": "Bonjour, je soumets ma demande pour l’initiative d’Elisabeth Grimm."
     }
   },
-    "Faq": {
+  "Faq": {
     "title": "Questions fréquentes",
     "subtitle": "L’essentiel pour comprendre l’initiative et préparer votre demande",
     "back": "Retour à l’accueil",
@@ -169,29 +164,29 @@
         "q": "Qui est Elisabeth Grimm ?",
         "a": "Elisabeth Grimm est la porteuse de cette initiative. Son histoire est celle d’une rencontre, d’une vie construite à deux et de la création de Kaory’s, une entreprise de bijoux, de colliers et d’articles de luxe. Elle la raconte en détail sur la page Mon histoire."
       },
-       {
+      {
         "cat": "Vos données",
         "q": "Mes données seront-elles confidentielles ?",
-        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : le message est préparé sur votre appareil, puis c’est vous qui l’envoyez par e-mail depuis votre messagerie. Un e-mail n’est pas chiffré de bout en bout par défaut : n’y mettez donc rien de plus que ce qui est demandé, et n’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message. Les informations servent uniquement à étudier votre demande."
+        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez, via un service d’envoi de formulaires. Un e-mail n’est pas chiffré de bout en bout par défaut : n’y mettez donc rien de plus que ce qui est demandé, et n’envoyez jamais de pièce d’identité ni de coordonnées bancaires. Les informations servent uniquement à étudier votre demande. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
       },
       {
         "cat": "Conditions de candidature",
         "q": "Qui peut candidater ?",
-        "a": "Toute personne physique ou morale (entreprise, association) qui porte un véritable projet de vie et la volonté de le concrétiser."
+        "a": "Toute personne physique ou morale (entreprise, association) qui porte un véritable projet de vie et la volonté de le concrétiser. [À compléter : conditions éventuelles.]"
       },
-        {
+      {
         "cat": "Processus de sélection",
         "q": "Comment soumettre ma demande ?",
-        "a": "Rendez-vous sur la page Formulaire, remplissez les champs et validez. Votre messagerie s’ouvre avec votre message déjà prêt : il vous suffit de l’envoyer. Si rien ne s’ouvre, des liens vous permettent d’utiliser Gmail ou de copier le message. Rien n’est enregistré sur ce site."
+        "a": "Rendez-vous sur la page Formulaire, remplissez les champs et validez : votre demande est envoyée directement par e-mail et une page vous confirme l’envoi."
       },
       {
         "cat": "Après la sélection",
         "q": "Comment serai-je informé(e) du résultat ?",
-        "a": "Par Whatsapp ou votre E-mail !"
+        "a": "[À compléter : mode de réponse et délai.]"
       }
     ]
   },
-    "Footer": {
+  "Footer": {
     "discover": "Découvrir",
     "initiative": "L’initiative",
     "info": "Informations",
@@ -199,7 +194,7 @@
     "privacy": "Confidentialité",
     "rights": "Tous droits réservés."
   },
-    "Legal": {
+  "Legal": {
     "title": "Mentions légales",
     "subtitle": "Qui est derrière l’initiative et le site",
     "back": "Retour à l’accueil",
@@ -210,15 +205,15 @@
       },
       {
         "title": "Coordination de l’initiative",
-        "p": ["Alois Paul, Paris rue 770000, France, Appel & Whatsapp : 33757751394 , Email: aloispaul852@gmail.com."]
+        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
       },
       {
         "title": "Responsable du site",
-        "p": ["Elisabeth Grimm , Paris , France"]
+        "p": ["[À compléter : nom et pays du responsable.] Contact : smartprime638@gmail.com"]
       },
       {
         "title": "Hébergement",
-        "p": ["Le site est hébergé par Vercel Inc."]
+        "p": ["Le site est hébergé par Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
       }
     ]
   },
@@ -229,13 +224,13 @@
     "sections": [
       {
         "title": "Votre demande",
-        "p": ["Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site. Le message est préparé sur votre appareil, puis c’est vous qui l’envoyez sur WhatsApp."]
+        "p": ["Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez."]
       },
       {
         "title": "Sécurité des échanges",
-           "p": [
-          "Un e-mail transite par les services de votre fournisseur de messagerie et par ceux du destinataire ; il n’est pas chiffré de bout en bout par défaut.",
-          "Par prudence, n’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message."
+        "p": [
+          "Pour acheminer votre demande, le site utilise le service d’envoi de formulaires Web3Forms. La liaison entre votre navigateur et ce service est chiffrée (HTTPS), puis la demande arrive par e-mail dans la boîte de l’initiative.",
+          "Un e-mail n’est pas chiffré de bout en bout par défaut. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message."
         ]
       },
       {
@@ -244,12 +239,19 @@
       },
       {
         "title": "Utilisation et conservation",
-        "p": ["Les informations transmises servent uniquement à étudier votre demande."]
+        "p": ["Les informations transmises servent uniquement à étudier votre demande. Le service d’envoi peut en conserver une copie pendant une durée limitée. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
       },
       {
         "title": "Vos droits",
-        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à aloispaul582@gmail.com."]
+        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à smartprime638@gmail.com."]
       }
     ]
+  },
+  "Thanks": {
+    "title": "Demande envoyée",
+    "subtitle": "Merci pour votre confiance",
+    "text": "Votre demande a bien été envoyée. Elle sera lue avec attention. [À compléter : délai et mode de réponse.]",
+    "home": "Retour à l’accueil",
+    "faq": "Voir les questions fréquentes"
   }
 }

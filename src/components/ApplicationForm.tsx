@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { CONTACT_EMAIL, mailtoLink, gmailLink } from "@/data/site";
+import { CONTACT_EMAIL, WEB3FORMS_KEY, mailtoLink } from "@/data/site";
 
 const label = "block text-sm font-semibold text-anthracite";
 const field =
@@ -12,36 +13,55 @@ const field =
 export default function ApplicationForm() {
   const t = useTranslations("Form");
   const c = useTranslations("Countries");
-  const [mail, setMail] = useState<{ subject: string; body: string } | null>(null);
-  const [copied, setCopied] = useState(false);
+  const locale = useLocale();
+  const router = useRouter();
+  const [sending, setSending] = useState(false);
+  const [fallback, setFallback] = useState<{ subject: string; body: string } | null>(null);
 
-  function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const get = (k: string) => String(f.get(k) ?? "").trim();
+    const contact = get("contact");
 
-    const body = [
-      t("mail.intro"),
-      "",
-      `${t("type")} : ${get("type")}`,
-      `${t("name")} : ${get("name")}`,
-      `${t("country")} : ${get("country")}`,
-      `${t("contact")} : ${get("contact")}`,
-      `${t("project")} : ${get("project")}`,
-    ].join("\n");
-    const subject = t("mail.subject");
+    // Le destinataire lit toujours les libellés en français
+    const fields = {
+      Type: get("type"),
+      Nom: get("name"),
+      Pays: get("country"),
+      Contact: contact,
+      Projet: get("project"),
+      "Langue du visiteur": locale,
+    };
 
-    setMail({ subject, body });
-    window.location.href = mailtoLink(subject, body);
-  }
+    setSending(true);
+    setFallback(null);
 
-  async function copy() {
-    if (!mail) return;
     try {
-      await navigator.clipboard.writeText(`${CONTACT_EMAIL}\n${mail.subject}\n\n${mail.body}`);
-      setCopied(true);
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: "Nouvelle demande – initiative d’Elisabeth Grimm",
+          from_name: "Site Elisabeth Grimm",
+          botcheck: Boolean(f.get("botcheck")),
+          ...(contact.includes("@") ? { email: contact } : {}),
+          ...fields,
+        }),
+      });
+      const data = await res.json();
+      if (res.ok && data.success) {
+        router.push("/initiative/formulaire/merci");
+        return;
+      }
+      throw new Error("send failed");
     } catch {
-      setCopied(false);
+      const body = Object.entries(fields)
+        .map(([k, v]) => `${k} : ${v}`)
+        .join("\n");
+      setFallback({ subject: t("mail.subject"), body });
+      setSending(false);
     }
   }
 
@@ -77,38 +97,27 @@ export default function ApplicationForm() {
 
       <div>
         <label className={label} htmlFor="project">{t("project")}</label>
-        <textarea id="project" name="project" required rows={6} maxLength={1000} className={field} />
+        <textarea id="project" name="project" required rows={6} maxLength={1500} className={field} />
       </div>
+
+      {/* Piège anti-spam : invisible pour les humains */}
+      <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" style={{ display: "none" }} />
 
       <label className="flex items-start gap-3 text-sm text-anthracite/80">
         <input type="checkbox" required className="mt-1 h-4 w-4 accent-[#1E4A38]" />
         <span>{t("consent")}</span>
       </label>
 
-      <button type="submit" className="glass-btn glass-btn--gold w-full">
-        {t("submit")}
+      <button type="submit" disabled={sending} className="glass-btn glass-btn--gold w-full disabled:opacity-60">
+        {sending ? t("sending") : t("submit")}
       </button>
 
-      {mail && (
-        <div className="space-y-3 rounded-xl bg-vert/10 p-4 text-sm text-vert">
-          <p>{t("sent")}</p>
-          <div className="flex flex-wrap gap-x-5 gap-y-2 font-semibold">
-            <a className="underline" href={mailtoLink(mail.subject, mail.body)}>{t("openMail")}</a>
-            <a
-              className="underline"
-              href={gmailLink(mail.subject, mail.body)}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t("openGmail")}
-            </a>
-            <button type="button" className="underline" onClick={copy}>
-              {copied ? t("copied") : t("copy")}
-            </button>
-          </div>
-          <p className="break-all text-anthracite/70">
-            {t("to")} : {CONTACT_EMAIL}
-          </p>
+      {fallback && (
+        <div className="space-y-2 rounded-xl bg-red-50 p-4 text-sm text-red-900">
+          <p>{t("error")}</p>
+          <a className="font-semibold underline" href={mailtoLink(fallback.subject, fallback.body)}>
+            {t("errorMail")} {CONTACT_EMAIL}
+          </a>
         </div>
       )}
 
