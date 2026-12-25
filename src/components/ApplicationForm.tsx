@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
@@ -70,6 +69,11 @@ export default function ApplicationForm() {
       const data = await res.json();
 
       if (res.ok && data.success) {
+        // NOUVEAU : retient pour quel pays la demande a été envoyée
+        try {
+          sessionStorage.setItem("sentLocale", locale);
+        } catch {}
+
         router.push("/initiative/formulaire/merci");
         return;
       }
@@ -90,11 +94,7 @@ export default function ApplicationForm() {
   }
 
   return (
-    <form
-      key={locale}
-      onSubmit={onSubmit}
-      className="space-y-5"
-    >
+    <form key={locale} onSubmit={onSubmit} className="space-y-5">
       <div>
         <label className={label} htmlFor="type">
           {t("type")}
@@ -107,13 +107,8 @@ export default function ApplicationForm() {
           className={field}
           defaultValue={t("typePerson")}
         >
-          <option value={t("typePerson")}>
-            {t("typePerson")}
-          </option>
-
-          <option value={t("typeOrg")}>
-            {t("typeOrg")}
-          </option>
+          <option value={t("typePerson")}>{t("typePerson")}</option>
+          <option value={t("typeOrg")}>{t("typeOrg")}</option>
         </select>
       </div>
 
@@ -122,12 +117,7 @@ export default function ApplicationForm() {
           {t("name")}
         </label>
 
-        <input
-          id="name"
-          name="name"
-          required
-          className={field}
-        />
+        <input id="name" name="name" required className={field} />
       </div>
 
       <div>
@@ -159,12 +149,7 @@ export default function ApplicationForm() {
           {t("contact")}
         </label>
 
-        <input
-          id="contact"
-          name="contact"
-          required
-          className={field}
-        />
+        <input id="contact" name="contact" required className={field} />
       </div>
 
       <div>
