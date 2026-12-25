@@ -1,13 +1,14 @@
+
 {
   "Nav": {
     "home": "Startseite",
     "story": "Meine Geschichte",
     "initiative": "Die Initiative",
     "faq": "FAQ",
-    "submit": "Meinen Antrag einreichen",
+    "submit": "Antrag einreichen",
     "presentation": "Vorstellung",
     "how": "Ablauf",
-    "form": "Formular"
+    "form": "Antragsformular"
   },
   "Countries": {
     "fr": "Frankreich",
@@ -22,162 +23,188 @@
     "pl": "Polen"
   },
   "Hero": {
-    "title": "Eine helfende Hand, eine Zukunft zum Gestalten.",
-    "subtitle": "Eine Initiative, die aus einem Versprechen entstand: denen zu helfen, die es am meisten brauchen.",
+    "title": "Eine ausgestreckte Hand, eine Zukunft voller Möglichkeiten.",
+    "subtitle": "Eine Initiative, die aus einem Versprechen entstanden ist: Menschen zu helfen, die Unterstützung am dringendsten benötigen.",
     "storyBtn": "Meine Geschichte entdecken",
     "initiativeBtn": "Die Initiative entdecken"
   },
   "Transition": {
-    "title": "Jede Initiative trägt eine Geschichte.",
-    "text": "Hinter jeder großzügigen Geste verbergen sich eine Geschichte, Werte und ein Versprechen. Erlauben Sie mir, Ihnen meine zu erzählen.",
+    "title": "Jede Initiative hat ihre eigene Geschichte.",
+    "text": "Hinter jeder großzügigen Geste stehen eine Geschichte, bestimmte Werte und ein Versprechen. Lassen Sie mich Ihnen meine Geschichte erzählen.",
     "link": "Meine Geschichte lesen"
   },
   "Story": {
-    "p1": "Als ich noch Studentin war, lernte ich den Mann kennen, der mein Ehemann werden sollte. Gemeinsam machten wir aus unseren Ambitionen konkrete Projekte – bis hin zur Gründung von Kaory’s, unserem Unternehmen für Schmuck, Halsketten und Luxusartikel.",
-    "p2": "Der Tod meines Mannes hat mein Leben zutiefst erschüttert. Dennoch bleiben bestimmte Werte bestehen, und ich habe mich entschieden, sie durch solidarische Aktionen für Krankenhäuser, Waisenhäuser und humanitäre Organisationen weiterleben zu lassen.",
-    "p3": "Heute halte ich das Versprechen, das ich meinem Mann gegeben habe: dass unser Erfolg auch dazu dienen darf, anderen Menschen zu helfen.",
-    "link": "Meine ganze Geschichte lesen"
+    "p1": "Als ich noch Studentin war, lernte ich den Mann kennen, der später mein Ehemann werden sollte. Gemeinsam verwandelten wir unsere Ziele in konkrete Projekte, bis schließlich Kaory’s entstand, unser Unternehmen für Schmuck, Halsketten und Luxusartikel.",
+    "p2": "Der Verlust meines Ehemannes hat mein Leben tiefgreifend verändert. Doch bestimmte Werte bleiben bestehen. Ich habe mich deshalb entschieden, diese durch solidarische Aktionen zugunsten von Krankenhäusern, Waisenhäusern und humanitären Organisationen weiterleben zu lassen.",
+    "p3": "Heute möchte ich das Versprechen einlösen, das ich meinem Ehemann gegeben habe: Unser gemeinsamer Erfolg soll auch dazu beitragen, anderen Menschen zu helfen.",
+    "link": "Meine vollständige Geschichte lesen"
   },
   "StoryPage": {
     "title": "Meine Geschichte",
     "subtitle": "Eine Geschichte von Leben, Liebe und Weitergabe",
     "back": "Zurück zur Startseite",
     "intro": [
-      "Ich heiße Elisabeth Grimm. Meine Geschichte ist vor allem die einer Begegnung, eines gemeinsam aufgebauten Lebens und eines Engagements, das meinem Weg bis heute Sinn gibt.",
-      "Als ich noch Studentin war, lernte ich den Mann kennen, der mein Ehemann werden sollte. Damals lag ein ganzes Leben vor uns, das es aufzubauen galt, mit Ambitionen, die wir verwirklichen wollten, und vielen Träumen, die wir teilten.",
-      "Mit der Zeit wuchs unsere Beziehung auf gemeinsamen Werten: Arbeit, Entschlossenheit, Respekt und dem Willen, immer weiterzugehen. Mein Mann verfolgte seinen Weg bis hin zu einem bedeutenden Anwalt. Gemeinsam lernten wir, aus unseren Ambitionen konkrete Projekte zu machen."
+      "Mein Name ist Elisabeth Grimm. Meine Geschichte handelt vor allem von einer Begegnung, einem gemeinsam aufgebauten Leben und einem Engagement, das meinem Lebensweg bis heute einen besonderen Sinn gibt.",
+      "Als ich noch Studentin war, lernte ich den Mann kennen, der später mein Ehemann werden sollte. Damals lag ein ganzes Leben vor uns, das wir gemeinsam gestalten wollten, mit Zielen, die wir erreichen, und zahlreichen Träumen, die wir miteinander teilen wollten.",
+      "Im Laufe der Zeit entwickelte sich unsere Beziehung auf der Grundlage gemeinsamer Werte: Arbeit, Entschlossenheit, Respekt und der Wille, immer weiter voranzukommen. Mein Ehemann setzte seinen beruflichen Weg fort und wurde schließlich ein angesehener Rechtsanwalt. Gemeinsam lernten wir, unsere Ziele in konkrete Projekte umzusetzen."
     ],
     "s1": {
-      "title": "Etwas aufbauen, das zu uns passt",
+      "title": "Etwas aufbauen, das uns widerspiegelt",
       "p": [
-        "In dieser Dynamik entstand Kaory’s, unser Unternehmen für Schmuck, Halsketten und Luxusartikel.",
-        "Dieses Abenteuer war weit mehr als eine berufliche Tätigkeit. Es stand für Jahre der Arbeit, des Verzichts, der Entscheidungen und des gegenseitigen Vertrauens. Wir haben dieses Unternehmen gemeinsam aufgebaut, mit dem Willen, etwas Dauerhaftes zu schaffen.",
-        "Doch das Leben folgt nicht immer dem Weg, den man sich vorstellt."
+        "In diesem Zusammenhang entstand Kaory’s, unser Unternehmen, das auf Schmuck, Halsketten und Luxusartikel spezialisiert ist.",
+        "Dieses Vorhaben war weit mehr als eine berufliche Tätigkeit. Es stand für jahrelange Arbeit, Opfer, Entscheidungen und gegenseitiges Vertrauen. Wir haben dieses Unternehmen gemeinsam aufgebaut, mit dem Wunsch, etwas Dauerhaftes zu schaffen.",
+        "Doch das Leben nimmt nicht immer den Weg, den wir uns vorstellen."
       ]
     },
     "s2": {
-      "title": "Eine Abwesenheit, aber Werte, die bleiben",
+      "title": "Ein Verlust, doch die Werte bleiben bestehen",
       "p": [
-        "Der Tod meines Mannes hat mein Leben zutiefst erschüttert. Den Menschen zu verlieren, mit dem man so viele Projekte und Lebensjahre geteilt hat, hinterlässt eine Leere, die schwer zu beschreiben ist.",
-        "Und doch bleiben bestimmte Werte. Manche Verpflichtungen begleiten uns weiter, auch wenn diejenigen, mit denen wir sie geteilt haben, nicht mehr an unserer Seite sind.",
-        "Im Laufe der Jahre habe ich mich entschieden, diesen Willen zur Solidarität durch verschiedene Aktionen zu leben. Ich habe unter anderem NGOs und humanitäre Organisationen, Krankenhäuser und Waisenhäuser unterstützt. Außerdem habe ich mich an Initiativen rund um die Blutspende beteiligt.",
-        "Diese Erfahrungen haben mich daran erinnert, dass eine Geste im Leben eines Menschen, einer Familie oder einer Gemeinschaft eine enorme Wirkung haben kann."
+        "Der Verlust meines Ehemannes hat mein Leben tiefgreifend verändert. Einen Menschen zu verlieren, mit dem man so viele Projekte und Lebensjahre geteilt hat, hinterlässt eine Leere, die schwer zu beschreiben ist.",
+        "Doch bestimmte Werte bleiben bestehen. Manche Verpflichtungen begleiten uns weiterhin, selbst wenn diejenigen, mit denen wir sie geteilt haben, nicht mehr an unserer Seite sind.",
+        "Im Laufe der Jahre habe ich mich entschieden, diesen Wunsch nach Solidarität durch verschiedene Aktionen weiterleben zu lassen. Unter anderem habe ich NGOs und humanitäre Organisationen, Krankenhäuser und Waisenhäuser unterstützt. Außerdem habe ich mich an Initiativen rund um die Blutspende beteiligt.",
+        "Diese Erfahrungen haben mir erneut gezeigt, dass eine einzige Geste im Leben eines Menschen, einer Familie oder einer Gemeinschaft viel bewirken kann."
       ]
     },
     "s3": {
-      "title": "Ein Versprechen, das ich halten will",
+      "title": "Ein Versprechen, das ich einlösen möchte",
       "p": [
-        "Heute möchte ich diesem Engagement eine neue Dimension geben, indem ich eine Spendeninitiative ins Leben rufe, die eine natürliche oder juristische Person unterstützen soll, die ein echtes Lebensprojekt hat und den Willen, es zu verwirklichen.",
-        "Diese Initiative ist persönlich. Sie entstand aus meinem Lebensweg, meinen Überzeugungen und dem, was ich mit meinem Mann geteilt habe.",
-        "Vor seinem Tod hat er mir einen tiefen Wunsch mitgegeben: dass unser Erfolg auch dazu dienen möge, anderen Menschen zu helfen. Dieser Wunsch ist mir unvergesslich geblieben.",
-        "Deshalb sehe ich diese Initiative als weit mehr als eine Spende. Sie ist eine Möglichkeit, seine Werte lebendig zu halten, fortzuführen, was wir gemeinsam aufgebaut haben, und vor allem ein Versprechen zu halten, das mir am Herzen liegt."
+        "Heute möchte ich meinem Engagement eine neue Dimension verleihen. Deshalb trage ich eine Spendeninitiative, die eine natürliche oder juristische Person unterstützen soll, die ein konkretes Lebensprojekt verfolgt und den Willen hat, es zu verwirklichen.",
+        "Diese Initiative ist persönlicher Natur. Sie ist aus meinem Lebensweg, meinen Überzeugungen und dem entstanden, was ich mit meinem Ehemann geteilt habe.",
+        "Vor seinem Tod hat er mir einen tiefen Wunsch mitgegeben: Unser gemeinsamer Erfolg soll auch dazu dienen, anderen Menschen zu helfen. Dieser Wunsch ist mir bis heute in Erinnerung geblieben.",
+        "Deshalb betrachte ich diese Initiative als weit mehr als eine Spende. Sie ist eine Möglichkeit, seine Werte weiterleben zu lassen, das gemeinsam Aufgebaute fortzuführen und vor allem ein Versprechen einzulösen, das mir sehr am Herzen liegt."
       ]
     },
-    "closing": "Heute halte ich durch diese Initiative dieses Versprechen gegenüber meinem Mann. Und ich hoffe, dass diese Geste der Anfang einer schönen Geschichte für jemand anderen werden kann.",
+    "closing": "Heute löse ich mit dieser Initiative mein Versprechen gegenüber meinem Ehemann ein. Ich hoffe, dass diese Geste für einen anderen Menschen zum Beginn einer schönen neuen Geschichte werden kann.",
     "btnInitiative": "Die Initiative entdecken",
-    "btnActions": "Meine Solidaritätsaktionen entdecken"
+    "btnActions": "Meine sozialen Projekte entdecken"
   },
   "Actions": {
-    "title": "Die solidarischen Aktionen",
-    "intro": "Konkrete Gesten, ganz nah bei denen, die sie brauchen.",
-    "more": "Die Aktion entdecken",
+    "title": "Soziales Engagement",
+    "intro": "Konkrete Hilfe, nah bei den Menschen, die sie benötigen.",
+    "more": "Mehr über die Aktion erfahren",
     "hopitaux": {
       "title": "Krankenhäuser",
-      "text": "Unterstützung für Krankenhäuser, um Patientinnen und Patienten sowie die Teams, die sie pflegen, zu begleiten."
+      "text": "Unterstützung für Krankenhäuser, um Patientinnen und Patienten sowie medizinisches Personal zu begleiten."
     },
     "orphelinats": {
       "title": "Waisenhäuser",
-      "text": "Ein Engagement für Waisenhäuser, um die Kinder und diejenigen zu begleiten, die sich um sie kümmern."
+      "text": "Engagement für Waisenhäuser, um Kinder und die Menschen, die sich um sie kümmern, zu unterstützen."
     },
     "sociales": {
-      "title": "Soziale Aktionen in der Region",
-      "text": "Aktionen in der Region, ganz nah bei Familien und Gemeinschaften."
+      "title": "Soziale Projekte in verschiedenen Regionen",
+      "text": "Initiativen in verschiedenen Regionen, direkt bei Familien und Gemeinschaften."
     }
   },
-   "Initiative": {
+  "Initiative": {
     "kicker": "Die Initiative",
-    "transition": "Eine konkrete Initiative, die ein echtes Lebensprojekt unterstützen soll.",
+    "transition": "Eine konkrete Initiative zur Unterstützung eines bedeutenden Lebensprojekts.",
     "title": "Die Initiative entdecken",
     "more": "Mehr erfahren",
     "back": "Zurück zur Startseite",
     "presentation": {
       "title": "Vorstellung",
       "subtitle": "Die Initiative von Elisabeth Grimm verstehen",
-      "excerpt": "Eine persönliche Spendeninitiative, die aus einem Versprechen entstand und ein echtes Lebensprojekt unterstützen soll.",
-      "lead": "Ich möchte meinem Engagement eine neue Dimension geben, indem ich eine Spendeninitiative ins Leben rufe, die eine natürliche oder juristische Person unterstützen soll, die ein echtes Lebensprojekt hat und den Willen, es zu verwirklichen.",
+      "excerpt": "Eine persönliche Spendeninitiative, die aus einem Versprechen entstanden ist und ein konkretes Lebensprojekt unterstützen soll.",
+      "lead": "Ich möchte meinem Engagement eine neue Dimension verleihen. Deshalb trage ich eine Spendeninitiative, die eine natürliche oder juristische Person unterstützen soll, die ein konkretes Lebensprojekt verfolgt und den Willen hat, es zu verwirklichen.",
       "points": [
-        { "title": "Eine persönliche Initiative", "text": "Sie entstand aus meinem Lebensweg, meinen Überzeugungen und dem, was ich mit meinem Mann geteilt habe." },
-        { "title": "Für wen?", "text": "Für eine natürliche oder juristische Person, die ein echtes Lebensprojekt verfolgt und den Willen hat, es zu verwirklichen." },
-        { "title": "Warum?", "text": "Um die Werte meines Mannes lebendig zu halten und ein Versprechen zu erfüllen, das mir am Herzen liegt." }
+        {
+          "title": "Eine persönliche Initiative",
+          "text": "Sie ist aus meinem Lebensweg, meinen Überzeugungen und dem entstanden, was ich mit meinem Ehemann geteilt habe."
+        },
+        {
+          "title": "Für wen?",
+          "text": "Für eine natürliche oder juristische Person, die ein konkretes Lebensprojekt verfolgt und den Willen hat, es zu verwirklichen."
+        },
+        {
+          "title": "Warum?",
+          "text": "Um die Werte meines Ehemannes weiterleben zu lassen und ein Versprechen einzulösen, das mir sehr am Herzen liegt."
+        }
       ]
     },
-  "how": {
+    "how": {
       "title": "Ablauf",
-      "subtitle": "Vom Antrag bis zur Auswahl, Schritt für Schritt",
-      "excerpt": "Die einzelnen Schritte, von der Einreichung Ihres Antrags bis zur Auswahl.",
+      "subtitle": "Von der Antragstellung bis zur Auswahl – Schritt für Schritt",
+      "excerpt": "Die einzelnen Schritte von der Einreichung Ihres Antrags bis zur Auswahl.",
       "steps": [
-        { "title": "Ich reiche meinen Antrag ein", "text": "Ich stelle mein Projekt im Formular vor. Mein Antrag wird vorbereitet und dann per E-Mail gesendet." },
-        { "title": "Prüfung des Antrags", "text": "Jeder Antrag wird sorgfältig gelesen." },
-        { "title": "Auswahl", "text": "Ausgewählt werden Projekte, die ein echtes Lebensprojekt und den Willen zur Verwirklichung zeigen." },
-        { "title": "Nach der Auswahl", "text": "[À compléter : modalités du don et suivi.]" }
+        {
+          "title": "Ich reiche meinen Antrag ein",
+          "text": "Ich stelle mein Projekt über das Formular vor. Mein Antrag wird direkt per E-Mail übermittelt."
+        },
+        {
+          "title": "Prüfung des Antrags",
+          "text": "Jeder Antrag wird sorgfältig gelesen und geprüft."
+        },
+        {
+          "title": "Auswahl",
+          "text": "Ausgewählt werden Projekte, die ein konkretes Lebensvorhaben und den ernsthaften Willen zu dessen Verwirklichung erkennen lassen."
+        },
+        {
+          "title": "Nach der Auswahl",
+          "text": "Sie werden umgehend kontaktiert, um über die weiteren Schritte informiert zu werden."
+        }
       ],
-      "noteTitle": "Wissenswert",
-      "note": "[À compléter : informations de transparence.]"
+      "noteTitle": "Wichtiger Hinweis",
+      "note": "Diese Initiative soll Hoffnung geben und ein Projekt sowie eine persönliche Vision unterstützen. Zögern Sie daher nicht, sich zu bewerben. Denken Sie bitte nicht, dass Ihr Projekt zu klein oder unbedeutend ist: Die Initiative macht keine Unterschiede. Unabhängig von der Art des vorgestellten Projekts wird jeder Antrag geprüft."
     },
     "form": {
-      "title": "Formular",
+      "title": "Antragsformular",
       "subtitle": "Meinen Antrag einreichen",
-      "excerpt": "Stellen Sie Ihr Projekt in wenigen Zeilen vor: Ihr Antrag wird per E-Mail gesendet."
+      "excerpt": "Beschreiben Sie Ihr Projekt in wenigen Zeilen. Ihr Antrag wird direkt per E-Mail übermittelt."
     }
   },
   "Form": {
-    "intro": "Stellen Sie Ihr Projekt in wenigen Zeilen vor. Ihr Antrag wird hier vorbereitet, dann senden Sie ihn selbst über WhatsApp.",
+    "intro": "Beschreiben Sie Ihr Projekt in wenigen Zeilen. Ihr Antrag wird direkt per E-Mail an die Initiative übermittelt.",
     "type": "Sie sind",
     "typePerson": "Eine natürliche Person",
     "typeOrg": "Eine juristische Person (Unternehmen, Verein)",
     "name": "Vor- und Nachname (oder Name der Organisation)",
     "country": "Land",
-    "contact": "Telefon oder E-Mail",
-    "project": "Ihr Lebensprojekt und was Sie verwirklichen möchten",
-    "consent": "Ich bin damit einverstanden, dass diese Angaben zur Prüfung meines Antrags über WhatsApp übermittelt werden.",
-    "submit": "Meinen Antrag über WhatsApp senden",
-    "sent": "WhatsApp wurde mit Ihrer Nachricht geöffnet. Sie müssen sie nur noch absenden.",
-    "privacy": "Auf dieser Website wird nichts gespeichert: Die Nachricht wird hier vorbereitet und dann von Ihnen gesendet. Senden Sie in dieser ersten Nachricht niemals einen Ausweis oder Bankdaten.",
-    "wa": { "intro": "Guten Tag, ich reiche meinen Antrag für die Initiative von Elisabeth Grimm ein." }
+    "contact": "Telefonnummer oder E-Mail-Adresse",
+    "project": "Ihr Lebensprojekt und das, was Sie verwirklichen möchten",
+    "consent": "Ich bin damit einverstanden, dass diese Informationen über einen Formulardienst per E-Mail zur Prüfung meines Antrags übermittelt werden.",
+    "submit": "Meinen Antrag senden",
+    "sending": "Wird gesendet…",
+    "error": "Die Übermittlung war nicht erfolgreich. Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut oder schreiben Sie direkt an die unten angegebene E-Mail-Adresse.",
+    "errorMail": "Schreiben an",
+    "privacy": "Ihr Antrag wird per E-Mail an die Initiative übermittelt und nicht auf dieser Website gespeichert. Senden Sie in dieser ersten Nachricht niemals Ausweisdokumente oder Bankdaten.",
+    "mail": {
+      "subject": "Antrag – Initiative von Elisabeth Grimm",
+      "intro": "Guten Tag, hiermit reiche ich meinen Antrag für die Initiative von Elisabeth Grimm ein."
+    }
   },
   "Faq": {
-    "title": "Häufige Fragen",
+    "title": "Häufig gestellte Fragen",
     "subtitle": "Das Wichtigste, um die Initiative zu verstehen und Ihren Antrag vorzubereiten",
     "back": "Zurück zur Startseite",
-    "ctaTitle": "Haben Sie keine Antwort gefunden?",
-    "ctaText": "Lesen Sie, wie die Initiative funktioniert, oder reichen Sie Ihren Antrag direkt ein.",
+    "ctaTitle": "Sie haben keine Antwort auf Ihre Frage gefunden?",
+    "ctaText": "Informieren Sie sich über den Ablauf der Initiative oder reichen Sie direkt Ihren Antrag ein.",
     "ctaHow": "Ablauf ansehen",
     "ctaForm": "Meinen Antrag einreichen",
     "items": [
       {
         "cat": "Über Elisabeth Grimm",
         "q": "Wer ist Elisabeth Grimm?",
-        "a": "Elisabeth Grimm ist die Initiatorin dieser Initiative. Ihre Geschichte handelt von einer Begegnung, einem gemeinsam aufgebauten Leben und der Gründung von Kaory’s, einem Unternehmen für Schmuck, Halsketten und Luxusartikel. Sie erzählt sie ausführlich auf der Seite Meine Geschichte."
+        "a": "Elisabeth Grimm ist die Initiatorin dieser Initiative. Ihre Geschichte handelt von einer Begegnung, einem gemeinsam aufgebauten Leben und der Gründung von Kaory’s, einem Unternehmen für Schmuck, Halsketten und Luxusartikel. Ihre Geschichte erzählt sie ausführlich auf der Seite „Meine Geschichte“."
       },
       {
         "cat": "Ihre Daten",
         "q": "Werden meine Daten vertraulich behandelt?",
-        "a": "Die im Formular eingegebenen Angaben werden auf dieser Website nicht gespeichert: Die Nachricht wird auf Ihrem Gerät vorbereitet, und Sie senden sie selbst über WhatsApp, dessen Unterhaltungen Ende-zu-Ende-verschlüsselt sind. Die Angaben dienen ausschließlich der Prüfung Ihres Antrags. Senden Sie vorsichtshalber in dieser ersten Nachricht niemals einen Ausweis oder Bankdaten. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+        "a": "Die in das Formular eingegebenen Informationen werden nicht auf dieser Website gespeichert. Sie werden beim Absenden über einen Formulardienst per E-Mail an die Initiative übermittelt. Eine E-Mail ist standardmäßig nicht Ende-zu-Ende-verschlüsselt. Übermitteln Sie daher nur die ausdrücklich angeforderten Informationen und senden Sie niemals Ausweisdokumente oder Bankdaten. Die Angaben dienen ausschließlich der Prüfung Ihres Antrags."
       },
       {
         "cat": "Bewerbungsvoraussetzungen",
         "q": "Wer kann sich bewerben?",
-        "a": "Jede natürliche oder juristische Person (Unternehmen, Verein), die ein echtes Lebensprojekt verfolgt und den Willen hat, es zu verwirklichen. [À compléter : conditions éventuelles.]"
+        "a": "Jede natürliche oder juristische Person (Unternehmen oder Verein), die ein konkretes Lebensprojekt verfolgt und dieses verwirklichen möchte."
       },
       {
         "cat": "Auswahlverfahren",
-        "q": "Wie reiche ich meinen Antrag ein?",
-        "a": "Gehen Sie auf die Seite Formular, füllen Sie die Felder aus und bestätigen Sie. WhatsApp öffnet sich mit Ihrer fertigen Nachricht: Sie müssen sie nur noch senden. Auf dieser Website wird nichts gespeichert."
+        "q": "Wie kann ich meinen Antrag einreichen?",
+        "a": "Rufen Sie die Seite „Antragsformular“ auf, füllen Sie die Felder aus und senden Sie das Formular ab. Ihr Antrag wird direkt per E-Mail übermittelt. Anschließend bestätigt Ihnen eine Seite den erfolgreichen Versand."
       },
       {
         "cat": "Nach der Auswahl",
-        "q": "Wie erfahre ich das Ergebnis?",
-        "a": "[À compléter : mode de réponse et délai.]"
+        "q": "Wie werde ich über das Ergebnis informiert?",
+        "a": "Sie werden per E-Mail kontaktiert. Bitte überprüfen Sie daher regelmäßig Ihren Posteingang."
       }
     ]
   },
@@ -191,55 +218,78 @@
   },
   "Legal": {
     "title": "Impressum",
-    "subtitle": "Wer hinter der Initiative und der Website steht",
+    "subtitle": "Wer hinter der Initiative und dieser Website steht",
     "back": "Zurück zur Startseite",
     "sections": [
       {
         "title": "Die Initiative",
-        "p": ["Diese Website stellt die persönliche Spendeninitiative von Elisabeth Grimm vor."]
+        "p": [
+          "Diese Website stellt die persönliche Spendeninitiative von Elisabeth Grimm vor."
+        ]
       },
       {
         "title": "Koordination der Initiative",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": [
+          "Paul Alois, 92300 Levallois-Perret, Frankreich."
+        ]
       },
       {
-        "title": "Verantwortlich für die Website",
-        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+        "title": "Verantwortliche Person für die Website",
+        "p": [
+          "Elisabeth Grimm. Kontakt: smartprime638@gmail.com."
+        ]
       },
       {
         "title": "Hosting",
-        "p": ["Die Website wird von Vercel Inc. gehostet. [À compléter : adresse de l’hébergeur.]"]
+        "p": [
+          "Die Website wird von Vercel Inc. gehostet."
+        ]
       }
     ]
   },
   "Privacy": {
     "title": "Datenschutz",
-    "subtitle": "Die Sicherheit Ihrer Daten",
+    "subtitle": "Der Schutz Ihrer Daten",
     "back": "Zurück zur Startseite",
     "sections": [
       {
         "title": "Ihr Antrag",
-        "p": ["Die im Formular eingegebenen Angaben werden auf dieser Website nicht gespeichert. Die Nachricht wird auf Ihrem Gerät vorbereitet, und Sie senden sie selbst über WhatsApp."]
+        "p": [
+          "Die in das Formular eingegebenen Informationen werden nicht auf dieser Website gespeichert. Sie werden beim Absenden per E-Mail an die Initiative übermittelt."
+        ]
       },
       {
-        "title": "Sicherheit der Kommunikation",
+        "title": "Sicherheit der Datenübertragung",
         "p": [
-          "WhatsApp-Unterhaltungen sind Ende-zu-Ende-verschlüsselt: Nur Sie und Ihr Gegenüber können sie lesen.",
-          "Senden Sie vorsichtshalber in dieser ersten Nachricht niemals einen Ausweis oder Bankdaten."
+          "Zur Übermittlung Ihres Antrags verwendet die Website ein Formular. Die Verbindung zwischen Ihrem Browser und diesem Dienst ist verschlüsselt (HTTPS). Anschließend wird der Antrag per E-Mail an das Postfach der Initiative gesendet.",
+          "Eine E-Mail ist standardmäßig nicht Ende-zu-Ende-verschlüsselt. Senden Sie in dieser ersten Nachricht daher niemals Ausweisdokumente oder Bankdaten."
         ]
       },
       {
         "title": "Cookies und technische Daten",
-        "p": ["Die Website verwendet nur ein technisches Cookie, das die gewählte Sprache speichert. Sie setzt weder Werbe-Cookies noch Tracking-Tools ein. Wie jede Website kann ihr Hosting-Anbieter aus Sicherheitsgründen technische Protokolle (IP-Adresse, Besuchsdatum) speichern."]
+        "p": [
+          "Die Website verwendet ausschließlich ein technisches Cookie, das die gewählte Sprache speichert. Es werden weder Werbe-Cookies noch Tracking-Tools eingesetzt. Wie bei jeder Website kann der Hosting-Anbieter technische Protokolldaten (IP-Adresse, Besuchsdatum) zu Sicherheitszwecken speichern."
+        ]
       },
       {
         "title": "Verwendung und Speicherung",
-        "p": ["Die übermittelten Angaben dienen ausschließlich der Prüfung Ihres Antrags. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "p": [
+          "Die übermittelten Informationen dienen ausschließlich der Prüfung Ihres Antrags. Die bei der Initiative eingehende E-Mail enthält außerdem die IP-Adresse, von der aus der Antrag gesendet wurde. Der Versanddienst kann eine Kopie für einen begrenzten Zeitraum aufbewahren."
+        ]
       },
       {
         "title": "Ihre Rechte",
-        "p": ["Sie können Auskunft, Berichtigung oder Löschung der von Ihnen übermittelten Angaben verlangen, indem Sie schreiben an [À compléter : adresse e-mail de contact]."]
+        "p": [
+          "Sie können die Auskunft, Berichtigung oder Löschung der von Ihnen übermittelten Informationen beantragen, indem Sie eine E-Mail an smartprime638@gmail.com senden."
+        ]
       }
     ]
+  },
+  "Thanks": {
+    "title": "Antrag erfolgreich gesendet",
+    "subtitle": "Vielen Dank für Ihr Vertrauen",
+    "text": "Ihr Antrag wurde erfolgreich übermittelt. Er wird sorgfältig geprüft.",
+    "home": "Zurück zur Startseite",
+    "faq": "Häufig gestellte Fragen ansehen"
   }
 }

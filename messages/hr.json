@@ -4,9 +4,9 @@
     "story": "Moja priča",
     "initiative": "Inicijativa",
     "faq": "Česta pitanja",
-    "submit": "Pošalji moj zahtjev",
+    "submit": "Pošaljite svoju prijavu",
     "presentation": "Predstavljanje",
-    "how": "Način rada",
+    "how": "Kako funkcionira",
     "form": "Obrazac"
   },
   "Countries": {
@@ -22,116 +22,137 @@
     "pl": "Poljska"
   },
   "Hero": {
-    "title": "Ispružena ruka, budućnost koju gradimo.",
-    "subtitle": "Inicijativa nastala iz obećanja: pomoći onima kojima je pomoć najpotrebnija.",
+    "title": "Pružena ruka pomoći, budućnost koju treba izgraditi.",
+    "subtitle": "Inicijativa rođena iz obećanja: pomoći onima kojima je pomoć najpotrebnija.",
     "storyBtn": "Otkrijte moju priču",
     "initiativeBtn": "Otkrijte inicijativu"
   },
   "Transition": {
-    "title": "Svaka inicijativa nosi priču.",
-    "text": "Iza svakog djela velikodušnosti krije se priča, vrijednosti i obećanje. Dopustite mi da vam ispričam svoju.",
+    "title": "Svaka inicijativa nosi svoju priču.",
+    "text": "Iza svakog velikodušnog čina kriju se priča, vrijednosti i obećanje. Dopustite mi da vam ispričam svoju.",
     "link": "Pročitajte moju priču"
   },
   "Story": {
-    "p1": "Dok sam još bila studentica, upoznala sam onoga koji će postati moj suprug. Zajedno smo svoje ambicije pretvorili u konkretne projekte, sve do osnivanja tvrtke Kaory’s, specijalizirane za nakit, ogrlice i luksuzne artikle.",
-    "p2": "Smrt mog supruga iz temelja mi je promijenila život. Ipak, neke vrijednosti ostaju, a ja sam ih odlučila održati na životu kroz solidarne akcije u bolnicama, sirotištima i humanitarnim organizacijama.",
-    "p3": "Danas ispunjavam obećanje dano svom suprugu: da naš uspjeh može služiti i pomaganju drugim ljudima.",
+    "p1": "Dok sam još bila studentica, upoznala sam čovjeka koji će postati moj suprug. Zajedno smo svoje ambicije pretvorili u konkretne projekte, sve do osnivanja Kaory’sa, naše tvrtke za nakit, ogrlice i luksuzne proizvode.",
+    "p2": "Odlazak mog supruga duboko je promijenio moj život. Ipak, neke vrijednosti ostaju, a ja sam odlučila održavati ih živima kroz humanitarne aktivnosti u bolnicama, sirotištima i humanitarnim organizacijama.",
+    "p3": "Danas želim održati obećanje koje sam dala svom suprugu: da naš zajednički uspjeh može poslužiti i za pomaganje drugim ljudima.",
     "link": "Pročitajte cijelu moju priču"
   },
   "StoryPage": {
     "title": "Moja priča",
     "subtitle": "Priča o životu, ljubavi i prenošenju vrijednosti",
-    "back": "Povratak na početnu",
+    "back": "Povratak na početnu stranicu",
     "intro": [
-      "Zovem se Elisabeth Grimm. Moja je priča prije svega priča o susretu, o životu izgrađenom udvoje i o predanosti koja i dalje daje smisao mom putu.",
-      "Dok sam još bila studentica, upoznala sam onoga koji će postati moj suprug. U to smo vrijeme imali pred sobom cijeli život za izgradnju, ambicije za ostvariti i mnoge snove za podijeliti.",
-      "S vremenom se naš odnos izgradio oko zajedničkih vrijednosti: rada, upornosti, poštovanja i želje da uvijek idemo dalje. Moj je suprug nastavio svojim putem sve dok nije postao veliki odvjetnik. Zajedno smo naučili svoje ambicije pretvarati u konkretne projekte."
+      "Zovem se Elisabeth Grimm. Moja je priča prije svega priča o jednom susretu, životu izgrađenom udvoje i predanosti koja i dalje daje smisao mom životnom putu.",
+      "Dok sam još bila studentica, upoznala sam čovjeka koji će postati moj suprug. U to smo vrijeme pred sobom imali cijeli život koji je trebalo izgraditi, ambicije koje je trebalo ostvariti i brojne snove koje smo željeli dijeliti.",
+      "S vremenom se naš odnos izgradio na zajedničkim vrijednostima: radu, odlučnosti, poštovanju i želji za stalnim napretkom. Moj suprug nastavio je svoj profesionalni put sve dok nije postao ugledan odvjetnik. Zajedno smo naučili svoje ambicije pretvarati u konkretne projekte."
     ],
     "s1": {
-      "title": "Izgraditi nešto što nam sliči",
+      "title": "Izgraditi nešto što nas predstavlja",
       "p": [
-        "U toj je dinamici nastala tvrtka Kaory’s, specijalizirana za nakit, ogrlice i luksuzne artikle.",
-        "Ta je pustolovina bila mnogo više od poslovne djelatnosti. Simbolizirala je godine rada, žrtava, odluka i međusobnog povjerenja. Tu smo tvrtku izgradili zajedno, sa željom da stvorimo nešto trajno.",
-        "Ali život ne slijedi uvijek put koji zamišljamo."
+        "U tom je zajedničkom putovanju nastao Kaory’s, naša tvrtka specijalizirana za nakit, ogrlice i luksuzne proizvode.",
+        "Ta je poslovna avantura predstavljala mnogo više od profesionalne djelatnosti. Simbolizirala je godine rada, odricanja, odluka i međusobnog povjerenja. Zajedno smo izgradili tu tvrtku, s namjerom da stvorimo nešto trajno.",
+        "No život ne slijedi uvijek put koji zamišljamo."
       ]
     },
     "s2": {
       "title": "Odsutnost, ali vrijednosti koje ostaju",
       "p": [
-        "Smrt mog supruga iz temelja mi je promijenila život. Gubitak osobe s kojom ste dijelili toliko projekata i godina života ostavlja prazninu koju je teško opisati.",
-        "Ipak, neke vrijednosti ostaju. Određene obveze i dalje nas prate, čak i kad oni s kojima smo ih dijelili više nisu uz nas.",
-        "Tijekom godina odlučila sam tu volju za solidarnošću održati na životu kroz različite akcije. Posebno sam podržala nevladine i humanitarne organizacije, bolnice i sirotišta. Pridonijela sam i inicijativama vezanima uz darivanje krvi.",
-        "Ta su me iskustva podsjetila da jedna gesta može imati golem značaj u životu neke osobe, obitelji ili zajednice."
+        "Odlazak mog supruga duboko je promijenio moj život. Gubitak osobe s kojom ste dijelili toliko planova i godina života ostavlja prazninu koju je teško opisati.",
+        "Ipak, neke vrijednosti ostaju. Neke nas obveze nastavljaju pratiti čak i kada ljudi s kojima smo ih dijelili više nisu uz nas.",
+        "Tijekom godina odlučila sam održavati tu želju za solidarnošću živom kroz različite aktivnosti. Posebno sam pružala podršku nevladinim organizacijama i humanitarnim udrugama, bolnicama i sirotištima. Također sam sudjelovala u inicijativama vezanima uz darivanje krvi.",
+        "Ta su me iskustva podsjetila da jedan čin može imati iznimno velik značaj u životu pojedinca, obitelji ili zajednice."
       ]
     },
     "s3": {
-      "title": "Obećanje koje želim ispuniti",
+      "title": "Obećanje koje želim održati",
       "p": [
-        "Danas želim toj predanosti dati novu dimenziju pokretanjem inicijative darovanja namijenjene potpori fizičkoj ili pravnoj osobi koja ima istinski životni projekt i volju da ga ostvari.",
-        "Ta je inicijativa osobna. Nastala je iz mog puta, mojih uvjerenja i onoga što sam dijelila sa suprugom.",
-        "Prije odlaska prenio mi je duboku želju: da naš uspjeh može služiti i pomaganju drugim ljudima. Ta je želja ostala urezana u meni.",
-        "Zato ovu inicijativu smatram mnogo većom od darovanja. To je način da njegove vrijednosti žive dalje, da nastavim ono što smo zajedno izgradili i, prije svega, da ispunim obećanje koje mi je drago."
+        "Danas želim dati novu dimenziju toj predanosti pokretanjem donatorske inicijative namijenjene pružanju podrške fizičkoj ili pravnoj osobi koja ima istinski životni projekt i želi ga ostvariti.",
+        "Ova je inicijativa osobna. Proizašla je iz mog životnog puta, mojih uvjerenja i svega što sam dijelila sa svojim suprugom.",
+        "Prije svog odlaska prenio mi je duboku želju: da naš zajednički uspjeh može poslužiti i za pomaganje drugim ljudima. Ta je želja ostala duboko urezana u mom srcu.",
+        "Zato ovu inicijativu smatram mnogo više od obične donacije. Ona je način da očuvam njegove vrijednosti, nastavim ono što smo zajedno izgradili i, prije svega, održim obećanje koje mi je posebno važno."
       ]
     },
-    "closing": "Danas, kroz ovu inicijativu, ispunjavam to obećanje svom suprugu. I nadam se da ova gesta može postati početak lijepe priče za nekog drugog.",
+    "closing": "Danas ovom inicijativom održavam obećanje koje sam dala svom suprugu. Nadam se da će ovaj čin nekome drugome postati početak jedne lijepe životne priče.",
     "btnInitiative": "Otkrijte inicijativu",
-    "btnActions": "Otkrijte moje solidarne akcije"
+    "btnActions": "Otkrijte moje humanitarne aktivnosti"
   },
   "Actions": {
-    "title": "Solidarne akcije",
-    "intro": "Konkretne geste, uz one kojima su potrebne.",
-    "more": "Otkrijte akciju",
+    "title": "Humanitarne aktivnosti",
+    "intro": "Konkretna djela pomoći, usmjerena prema onima kojima je najpotrebnija.",
+    "more": "Otkrijte aktivnost",
     "hopitaux": {
       "title": "Bolnice",
-      "text": "Potpora bolnicama, kako bi se pratili bolesnici i timovi koji se brinu o njima."
+      "text": "Podrška bolnicama kako bi se pomoglo pacijentima i zdravstvenom osoblju."
     },
     "orphelinats": {
       "title": "Sirotišta",
-      "text": "Angažman za sirotišta, kako bi se podržala djeca i oni koji se o njima brinu."
+      "text": "Predanost podršci sirotištima, djeci i osobama koje se o njima brinu."
     },
     "sociales": {
-      "title": "Društvene akcije u regiji",
-      "text": "Akcije u regiji, blizu obitelji i zajednica."
+      "title": "Socijalne aktivnosti u regijama",
+      "text": "Aktivnosti koje se provode u regijama, u neposrednoj blizini obitelji i zajednica."
     }
   },
   "Initiative": {
     "kicker": "Inicijativa",
-    "transition": "Konkretna inicijativa, namijenjena potpori istinskom životnom projektu.",
+    "transition": "Konkretna inicijativa osmišljena za podršku istinskom životnom projektu.",
     "title": "Otkrijte inicijativu",
     "more": "Saznajte više",
-    "back": "Povratak na početnu",
+    "back": "Povratak na početnu stranicu",
     "presentation": {
       "title": "Predstavljanje",
-      "subtitle": "Razumjeti inicijativu Elisabeth Grimm",
-      "excerpt": "Osobna inicijativa darovanja, nastala iz obećanja i namijenjena potpori istinskom životnom projektu.",
-      "lead": "Želim svojoj predanosti dati novu dimenziju pokretanjem inicijative darovanja namijenjene potpori fizičkoj ili pravnoj osobi koja ima istinski životni projekt i volju da ga ostvari.",
+      "subtitle": "Upoznajte inicijativu Elisabeth Grimm",
+      "excerpt": "Osobna donatorska inicijativa, nastala iz obećanja i namijenjena podršci istinskom životnom projektu.",
+      "lead": "Želim dati novu dimenziju svojoj predanosti pokretanjem donatorske inicijative namijenjene pružanju podrške fizičkoj ili pravnoj osobi koja ima istinski životni projekt i želi ga ostvariti.",
       "points": [
-        { "title": "Osobna inicijativa", "text": "Nastala je iz mog puta, mojih uvjerenja i onoga što sam dijelila sa suprugom." },
-        { "title": "Za koga?", "text": "Za fizičku ili pravnu osobu koja ima istinski životni projekt i volju da ga ostvari." },
-        { "title": "Zašto?", "text": "Kako bi vrijednosti koje mi je prenio suprug živjele dalje i kako bih ispunila obećanje koje mi je drago." }
+        {
+          "title": "Osobna inicijativa",
+          "text": "Proizašla je iz mog životnog puta, mojih uvjerenja i svega što sam dijelila sa svojim suprugom."
+        },
+        {
+          "title": "Za koga?",
+          "text": "Za fizičku ili pravnu osobu koja ima istinski životni projekt i odlučnost da ga ostvari."
+        },
+        {
+          "title": "Zašto?",
+          "text": "Kako bi vrijednosti koje mi je prenio moj suprug ostale žive i kako bih održala obećanje koje mi je posebno važno."
+        }
       ]
     },
     "how": {
-      "title": "Način rada",
-      "subtitle": "Od zahtjeva do odabira, korak po korak",
-      "excerpt": "Koraci koje treba slijediti, od slanja zahtjeva do odabira.",
+      "title": "Kako funkcionira",
+      "subtitle": "Od prijave do odabira, korak po korak",
+      "excerpt": "Koraci koje je potrebno slijediti, od podnošenja prijave do odabira.",
       "steps": [
-        { "title": "Šaljem svoj zahtjev", "text": "Svoj projekt predstavljam u obrascu. Moj se zahtjev priprema, a zatim šalje e-poštom." },
-        { "title": "Razmatranje zahtjeva", "text": "Svaki se zahtjev pažljivo čita." },
-        { "title": "Odabir", "text": "Odabrani projekti pokazuju istinski životni projekt i volju da se on ostvari." },
-        { "title": "Nakon odabira", "text": "[À compléter : modalités du don et suivi.]" }
+        {
+          "title": "Podnosim svoju prijavu",
+          "text": "Predstavljam svoj projekt putem obrasca. Moja se prijava šalje izravno e-poštom."
+        },
+        {
+          "title": "Razmatranje prijave",
+          "text": "Svaka se prijava pažljivo razmatra."
+        },
+        {
+          "title": "Odabir",
+          "text": "Odabrani projekti pokazuju postojanje istinskog životnog projekta i želju da se on ostvari."
+        },
+        {
+          "title": "Nakon odabira",
+          "text": "Odmah ćete biti kontaktirani radi nastavka postupka."
+        }
       ],
-      "noteTitle": "Dobro je znati",
-      "note": "[À compléter : informations de transparence.]"
+      "noteTitle": "Važno je znati",
+      "note": "Ova inicijativa donosi nadu i ima za cilj podržati projekt i viziju. Stoga se nemojte ustručavati prijaviti. Nikako nemojte misliti da je vaš projekt previše skroman: inicijativa ne diskriminira. Bez obzira na vrstu predstavljenog projekta, vaša će prijava biti razmotrena."
     },
     "form": {
       "title": "Obrazac",
-      "subtitle": "Pošalji moj zahtjev",
-      "excerpt": "Predstavite svoj projekt u nekoliko redaka: vaš se zahtjev šalje e-poštom."
+      "subtitle": "Pošaljite svoju prijavu",
+      "excerpt": "Predstavite svoj projekt u nekoliko redaka: vaša se prijava šalje izravno e-poštom."
     }
   },
   "Form": {
-    "intro": "Predstavite svoj projekt u nekoliko redaka. Zahtjev se priprema ovdje, a zatim ga sami šaljete putem WhatsAppa.",
+    "intro": "Predstavite svoj projekt u nekoliko redaka. Vaša se prijava šalje izravno e-poštom inicijativi.",
     "type": "Vi ste",
     "typePerson": "Fizička osoba",
     "typeOrg": "Pravna osoba (tvrtka, udruga)",
@@ -139,45 +160,50 @@
     "country": "Država",
     "contact": "Telefon ili e-pošta",
     "project": "Vaš životni projekt i ono što želite ostvariti",
-    "consent": "Prihvaćam da se ove informacije prenesu putem WhatsAppa radi razmatranja mog zahtjeva.",
-    "submit": "Pošalji moj zahtjev putem WhatsAppa",
-    "sent": "WhatsApp se otvorio s vašom porukom. Preostaje je samo poslati.",
-    "privacy": "Na ovoj se web-stranici ništa ne sprema: poruka se priprema ovdje, a zatim je šaljete vi. U ovoj prvoj poruci nikada ne šaljite osobnu iskaznicu ni bankovne podatke.",
-    "wa": { "intro": "Dobar dan, šaljem svoj zahtjev za inicijativu Elisabeth Grimm." }
+    "consent": "Prihvaćam da se ovi podaci šalju e-poštom putem usluge za slanje obrazaca radi razmatranja moje prijave.",
+    "submit": "Pošaljite moju prijavu",
+    "sending": "Slanje u tijeku…",
+    "error": "Slanje nije uspjelo. Provjerite internetsku vezu i pokušajte ponovno ili izravno pišite na adresu navedenu u nastavku.",
+    "errorMail": "Pišite na",
+    "privacy": "Vaša se prijava šalje e-poštom inicijativi i ne pohranjuje se na ovoj internetskoj stranici. Nikada nemojte slati osobnu iskaznicu ni bankovne podatke u prvoj poruci.",
+    "mail": {
+      "subject": "Prijava – inicijativa Elisabeth Grimm",
+      "intro": "Poštovani, podnosim svoju prijavu za inicijativu Elisabeth Grimm."
+    }
   },
   "Faq": {
     "title": "Česta pitanja",
-    "subtitle": "Ono bitno za razumijevanje inicijative i pripremu vašeg zahtjeva",
-    "back": "Povratak na početnu",
-    "ctaTitle": "Niste pronašli odgovor?",
-    "ctaText": "Pogledajte kako inicijativa funkcionira ili odmah pošaljite svoj zahtjev.",
-    "ctaHow": "Pogledajte način rada",
-    "ctaForm": "Pošalji moj zahtjev",
+    "subtitle": "Sve što trebate znati kako biste razumjeli inicijativu i pripremili svoju prijavu",
+    "back": "Povratak na početnu stranicu",
+    "ctaTitle": "Niste pronašli odgovor na svoje pitanje?",
+    "ctaText": "Pogledajte kako inicijativa funkcionira ili izravno pošaljite svoju prijavu.",
+    "ctaHow": "Pogledajte kako funkcionira",
+    "ctaForm": "Pošaljite svoju prijavu",
     "items": [
       {
         "cat": "O Elisabeth Grimm",
         "q": "Tko je Elisabeth Grimm?",
-        "a": "Elisabeth Grimm je pokretačica ove inicijative. Njezina je priča priča o susretu, o životu izgrađenom udvoje i o osnivanju tvrtke Kaory’s, specijalizirane za nakit, ogrlice i luksuzne artikle. Detaljno je ispričala na stranici Moja priča."
+        "a": "Elisabeth Grimm pokretačica je ove inicijative. Njezina je priča priča o jednom susretu, zajednički izgrađenom životu i osnivanju tvrtke Kaory’s, koja se bavi nakitom, ogrlicama i luksuznim proizvodima. Svoju priču detaljno pripovijeda na stranici Moja priča."
       },
       {
         "cat": "Vaši podaci",
-        "q": "Hoće li moji podaci biti povjerljivi?",
-        "a": "Informacije upisane u obrazac ne spremaju se na ovoj web-stranici: poruka se priprema na vašem uređaju, a zatim je sami šaljete putem WhatsAppa, čiji su razgovori šifrirani od kraja do kraja. Služe isključivo za razmatranje vašeg zahtjeva. Iz opreza u ovoj prvoj poruci nikada ne šaljite osobnu iskaznicu ni bankovne podatke. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+        "q": "Hoće li moji podaci ostati povjerljivi?",
+        "a": "Podaci uneseni u obrazac ne pohranjuju se na ovoj internetskoj stranici: u trenutku potvrde šalju se e-poštom inicijativi putem usluge za slanje obrazaca. E-pošta prema zadanim postavkama nije šifrirana od kraja do kraja. Stoga nemojte navoditi ništa više od traženih podataka i nikada nemojte slati osobnu iskaznicu ni bankovne podatke. Podaci se koriste isključivo za razmatranje vaše prijave."
       },
       {
         "cat": "Uvjeti prijave",
         "q": "Tko se može prijaviti?",
-        "a": "Svaka fizička ili pravna osoba (tvrtka, udruga) koja ima istinski životni projekt i volju da ga ostvari. [À compléter : conditions éventuelles.]"
+        "a": "Svaka fizička ili pravna osoba (tvrtka ili udruga) koja ima istinski životni projekt i želi ga ostvariti."
       },
       {
         "cat": "Postupak odabira",
-        "q": "Kako poslati zahtjev?",
-        "a": "Idite na stranicu Obrazac, ispunite polja i potvrdite. WhatsApp se otvara s već pripremljenom porukom: dovoljno je poslati je. Na ovoj se web-stranici ništa ne sprema."
+        "q": "Kako mogu poslati svoju prijavu?",
+        "a": "Posjetite stranicu Obrazac, ispunite polja i potvrdite slanje. Vaša se prijava šalje izravno e-poštom, a stranica će potvrditi uspješno slanje."
       },
       {
         "cat": "Nakon odabira",
-        "q": "Kako ću saznati ishod?",
-        "a": "[À compléter : mode de réponse et délai.]"
+        "q": "Kako ću saznati rezultate?",
+        "a": "Bit ćete kontaktirani putem e-pošte. Stoga redovito provjeravajte svoju pristiglu poštu."
       }
     ]
   },
@@ -185,61 +211,84 @@
     "discover": "Otkrijte",
     "initiative": "Inicijativa",
     "info": "Informacije",
-    "legalNotice": "Pravne informacije",
+    "legalNotice": "Pravne napomene",
     "privacy": "Privatnost",
     "rights": "Sva prava pridržana."
   },
   "Legal": {
-    "title": "Pravne informacije",
-    "subtitle": "Tko stoji iza inicijative i web-stranice",
-    "back": "Povratak na početnu",
+    "title": "Pravne napomene",
+    "subtitle": "Tko stoji iza inicijative i internetske stranice",
+    "back": "Povratak na početnu stranicu",
     "sections": [
       {
         "title": "Inicijativa",
-        "p": ["Ova web-stranica predstavlja osobnu inicijativu darovanja koju provodi Elisabeth Grimm."]
+        "p": [
+          "Ova internetska stranica predstavlja osobnu donatorsku inicijativu koju vodi Elisabeth Grimm."
+        ]
       },
       {
         "title": "Koordinacija inicijative",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": [
+          "Paul Alois, 92300 Levallois-Perret, France."
+        ]
       },
       {
-        "title": "Odgovorna osoba za web-stranicu",
-        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+        "title": "Osoba odgovorna za internetsku stranicu",
+        "p": [
+          "Elisabeth Grimm. Kontakt: smartprime638@gmail.com."
+        ]
       },
       {
         "title": "Hosting",
-        "p": ["Web-stranicu hostira Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+        "p": [
+          "Internetsku stranicu hostira Vercel Inc."
+        ]
       }
     ]
   },
   "Privacy": {
     "title": "Privatnost",
     "subtitle": "Sigurnost vaših podataka",
-    "back": "Povratak na početnu",
+    "back": "Povratak na početnu stranicu",
     "sections": [
       {
-        "title": "Vaš zahtjev",
-        "p": ["Informacije upisane u obrazac ne spremaju se na ovoj web-stranici. Poruka se priprema na vašem uređaju, a zatim je sami šaljete putem WhatsAppa."]
+        "title": "Vaša prijava",
+        "p": [
+          "Podaci uneseni u obrazac ne pohranjuju se na ovoj internetskoj stranici: šalju se e-poštom inicijativi u trenutku kada potvrdite slanje."
+        ]
       },
       {
         "title": "Sigurnost komunikacije",
         "p": [
-          "Razgovori na WhatsAppu šifrirani su od kraja do kraja: čitati ih možete samo vi i vaš sugovornik.",
-          "Iz opreza u ovoj prvoj poruci nikada ne šaljite osobnu iskaznicu ni bankovne podatke."
+          "Za prosljeđivanje vaše prijave internetska stranica koristi obrazac. Veza između vašeg preglednika i ove usluge šifrirana je (HTTPS), nakon čega prijava stiže e-poštom u poštanski sandučić inicijative.",
+          "E-pošta prema zadanim postavkama nije šifrirana od kraja do kraja. Nikada nemojte slati osobnu iskaznicu ni bankovne podatke u prvoj poruci."
         ]
       },
       {
         "title": "Kolačići i tehnički podaci",
-        "p": ["Web-stranica koristi samo tehnički kolačić koji pamti odabrani jezik. Ne postavlja reklamne kolačiće ni alate za praćenje. Kao i svaka web-stranica, njezin pružatelj hostinga može iz sigurnosnih razloga čuvati tehničke zapise (IP adresa, datum posjeta)."]
+        "p": [
+          "Internetska stranica koristi samo tehnički kolačić koji pamti odabrani jezik. Ne koristi oglašivačke kolačiće ni alate za praćenje. Kao i svaka internetska stranica, njezin pružatelj usluge hostinga može čuvati tehničke zapise (IP adresu, datum posjeta) u sigurnosne svrhe."
+        ]
       },
       {
-        "title": "Upotreba i čuvanje",
-        "p": ["Prenesene informacije služe isključivo za razmatranje vašeg zahtjeva. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "title": "Korištenje i čuvanje podataka",
+        "p": [
+          "Poslani podaci koriste se isključivo za razmatranje vaše prijave. E-poruka koju primi inicijativa sadrži i IP adresu s koje je prijava poslana. Usluga za slanje obrazaca može čuvati njezinu kopiju ograničeno vrijeme."
+        ]
       },
       {
         "title": "Vaša prava",
-        "p": ["Možete zatražiti pristup informacijama koje ste poslali, njihov ispravak ili brisanje, pišući na [À compléter : adresse e-mail de contact]."]
+        "p": [
+          "Možete zatražiti pristup, ispravak ili brisanje podataka koje ste poslali tako da pišete na smartprime638@gmail.com."
+        ]
       }
     ]
+  },
+  "Thanks": {
+    "title": "Prijava je poslana",
+    "subtitle": "Hvala vam na povjerenju",
+    "text": "Vaša je prijava uspješno poslana. Bit će pažljivo razmotrena.",
+    "home": "Povratak na početnu stranicu",
+    "faq": "Pogledajte česta pitanja"
   }
 }

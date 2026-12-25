@@ -1,10 +1,11 @@
+
 {
   "Nav": {
     "home": "Inicio",
     "story": "Mi historia",
     "initiative": "La iniciativa",
     "faq": "Preguntas frecuentes",
-    "submit": "Enviar mi solicitud",
+    "submit": "Presentar mi solicitud",
     "presentation": "Presentación",
     "how": "Funcionamiento",
     "form": "Formulario"
@@ -24,160 +25,186 @@
   "Hero": {
     "title": "Una mano tendida, un futuro por construir.",
     "subtitle": "Una iniciativa nacida de una promesa: ayudar a quienes más lo necesitan.",
-    "storyBtn": "Descubre mi historia",
-    "initiativeBtn": "Descubre la iniciativa"
+    "storyBtn": "Descubrir mi historia",
+    "initiativeBtn": "Descubrir la iniciativa"
   },
   "Transition": {
-    "title": "Toda iniciativa lleva consigo una historia.",
-    "text": "Detrás de cada gesto de generosidad se esconde una historia, unos valores y una promesa. Permítanme contarles la mía.",
+    "title": "Toda iniciativa tiene una historia.",
+    "text": "Detrás de cada gesto de generosidad hay una historia, unos valores y una promesa. Permítanme contarles la mía.",
     "link": "Leer mi historia"
   },
   "Story": {
-    "p1": "Cuando todavía era estudiante, conocí a quien sería mi esposo. Juntos transformamos nuestras ambiciones en proyectos concretos, hasta el nacimiento de Kaory’s, nuestra empresa de joyas, collares y artículos de lujo.",
-    "p2": "La desaparición de mi esposo trastocó profundamente mi vida. Sin embargo, ciertos valores permanecen, y decidí darles vida a través de acciones solidarias en hospitales, orfanatos y organizaciones humanitarias.",
-    "p3": "Hoy cumplo la promesa que le hice a mi esposo: que nuestro éxito también pueda servir para ayudar a otras personas.",
+    "p1": "Cuando todavía era estudiante, conocí al hombre que se convertiría en mi esposo. Juntos transformamos nuestras ambiciones en proyectos concretos, hasta crear Kaory’s, nuestra empresa de joyería, collares y artículos de lujo.",
+    "p2": "La pérdida de mi esposo cambió profundamente mi vida. Sin embargo, algunos valores permanecen. He decidido mantenerlos vivos mediante acciones solidarias en favor de hospitales, orfanatos y organizaciones humanitarias.",
+    "p3": "Hoy deseo cumplir la promesa que le hice a mi esposo: que nuestro éxito también pueda servir para ayudar a otras personas.",
     "link": "Leer mi historia completa"
   },
   "StoryPage": {
     "title": "Mi historia",
-    "subtitle": "Una historia de vida, de amor y de transmisión",
+    "subtitle": "Una historia de vida, amor y legado",
     "back": "Volver al inicio",
     "intro": [
-      "Me llamo Elisabeth Grimm. Mi historia es ante todo la de un encuentro, la de una vida construida a dos y la de un compromiso que sigue dando sentido a mi camino.",
-      "Cuando todavía era estudiante, conocí a quien sería mi esposo. En aquella época teníamos por delante toda una vida por construir, ambiciones por cumplir y muchos sueños por compartir.",
-      "Con el tiempo, nuestra relación se construyó en torno a valores comunes: el trabajo, la determinación, el respeto y la voluntad de ir siempre más lejos. Mi esposo continuó su trayectoria hasta convertirse en un gran abogado. Juntos aprendimos a transformar nuestras ambiciones en proyectos concretos."
+      "Me llamo Elisabeth Grimm. Mi historia es, ante todo, la de un encuentro, una vida construida en pareja y un compromiso que sigue dando sentido a mi trayectoria.",
+      "Cuando todavía era estudiante, conocí al hombre que se convertiría en mi esposo. En aquel momento teníamos toda una vida por delante, objetivos que alcanzar y muchos sueños que compartir.",
+      "Con el paso del tiempo, nuestra relación se construyó sobre valores comunes: el trabajo, la determinación, el respeto y el deseo de seguir avanzando. Mi esposo continuó su trayectoria profesional hasta convertirse en un reconocido abogado. Juntos aprendimos a transformar nuestras ambiciones en proyectos concretos."
     ],
     "s1": {
-      "title": "Construir algo que se parezca a nosotros",
+      "title": "Construir algo que nos representara",
       "p": [
-        "En esa dinámica nació Kaory’s, nuestra empresa especializada en joyas, collares y artículos de lujo.",
-        "Esta aventura representaba mucho más que una actividad profesional. Simbolizaba años de trabajo, de sacrificios, de decisiones y de confianza mutua. Construimos esta empresa juntos, con la voluntad de levantar algo duradero.",
-        "Pero la vida no siempre sigue el camino que uno imagina."
+        "En este contexto nació Kaory’s, nuestra empresa especializada en joyería, collares y artículos de lujo.",
+        "Esta aventura representaba mucho más que una actividad profesional. Simbolizaba años de trabajo, sacrificios, decisiones y confianza mutua. Construimos esta empresa juntos, con el deseo de crear algo duradero.",
+        "Pero la vida no siempre sigue el camino que imaginamos."
       ]
     },
     "s2": {
       "title": "Una ausencia, pero unos valores que permanecen",
       "p": [
-        "La desaparición de mi esposo trastocó profundamente mi vida. Perder a la persona con la que se compartieron tantos proyectos y años de vida deja una ausencia difícil de describir.",
-        "Sin embargo, algunos valores permanecen. Ciertos compromisos siguen acompañándonos, incluso cuando aquellos con quienes los compartimos ya no están a nuestro lado.",
-        "Con los años, decidí dar vida a esta voluntad de solidaridad a través de distintas acciones. He apoyado, entre otros, a ONG y organizaciones humanitarias, a hospitales y a orfanatos. También he contribuido a iniciativas en torno a la donación de sangre.",
-        "Estas experiencias me recordaron que un gesto puede tener un alcance enorme en la vida de una persona, de una familia o de una comunidad."
+        "La pérdida de mi esposo cambió profundamente mi vida. Perder a la persona con quien se han compartido tantos proyectos y años de vida deja un vacío difícil de describir.",
+        "Sin embargo, algunos valores permanecen. Ciertos compromisos siguen acompañándonos, incluso cuando las personas con quienes los compartimos ya no están a nuestro lado.",
+        "A lo largo de los años, he decidido mantener vivo este espíritu de solidaridad mediante diferentes acciones. He apoyado, entre otros, a ONG y organizaciones humanitarias, hospitales y orfanatos. También he contribuido a iniciativas relacionadas con la donación de sangre.",
+        "Estas experiencias me han recordado que un gesto puede tener un impacto considerable en la vida de una persona, una familia o una comunidad."
       ]
     },
     "s3": {
-      "title": "Una promesa que quiero cumplir",
+      "title": "Una promesa que deseo cumplir",
       "p": [
-        "Hoy deseo dar una nueva dimensión a este compromiso llevando adelante una iniciativa de donación destinada a apoyar a una persona física o jurídica que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad.",
-        "Esta iniciativa es personal. Nació de mi trayectoria, de mis convicciones y de lo que compartí con mi esposo.",
-        "Antes de su partida, me transmitió una voluntad profunda: que nuestro éxito pudiera servir también para ayudar a otras personas. Esa voluntad quedó grabada en mí.",
-        "Por eso considero esta iniciativa mucho más que una donación. Es una manera de dar vida a sus valores, de prolongar lo que construimos juntos y, sobre todo, de respetar una promesa que me es muy querida."
+        "Hoy deseo dar una nueva dimensión a este compromiso impulsando una iniciativa de donación destinada a apoyar a una persona física o jurídica que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad.",
+        "Esta iniciativa es personal. Nace de mi trayectoria, de mis convicciones y de todo lo que compartí con mi esposo.",
+        "Antes de partir, me transmitió un deseo profundo: que nuestro éxito también pudiera servir para ayudar a otras personas. Ese deseo ha permanecido grabado en mi corazón.",
+        "Por eso considero que esta iniciativa es mucho más que una donación. Es una manera de mantener vivos sus valores, dar continuidad a lo que construimos juntos y, sobre todo, cumplir una promesa que significa mucho para mí."
       ]
     },
-    "closing": "Hoy, a través de esta iniciativa, cumplo esta promesa hecha a mi esposo. Y espero que este gesto pueda convertirse en el punto de partida de una hermosa historia para otra persona.",
-    "btnInitiative": "Descubre la iniciativa",
-    "btnActions": "Descubre mis acciones solidarias"
+    "closing": "Hoy, a través de esta iniciativa, cumplo la promesa que le hice a mi esposo. Espero que este gesto pueda convertirse en el comienzo de una bonita historia para otra persona.",
+    "btnInitiative": "Descubrir la iniciativa",
+    "btnActions": "Descubrir mis acciones solidarias"
   },
   "Actions": {
-    "title": "Las acciones solidarias",
-    "intro": "Gestos concretos, al lado de quienes más lo necesitan.",
+    "title": "Acciones solidarias",
+    "intro": "Acciones concretas, cerca de quienes necesitan apoyo.",
     "more": "Descubrir la acción",
     "hopitaux": {
       "title": "Hospitales",
-      "text": "Un apoyo a los hospitales, para acompañar a los pacientes y a los equipos que los cuidan."
+      "text": "Apoyo a los hospitales para acompañar a los pacientes y al personal sanitario."
     },
     "orphelinats": {
       "title": "Orfanatos",
-      "text": "Un compromiso con los orfanatos, para acompañar a los niños y a quienes cuidan de ellos."
+      "text": "Un compromiso con los orfanatos para apoyar a los niños y a las personas que cuidan de ellos."
     },
     "sociales": {
-      "title": "Acciones sociales en la región",
-      "text": "Acciones realizadas en la región, cerca de las familias y de las comunidades."
+      "title": "Acciones sociales en las regiones",
+      "text": "Acciones desarrolladas en distintas regiones, cerca de las familias y las comunidades."
     }
   },
-   "Initiative": {
+  "Initiative": {
     "kicker": "La iniciativa",
-    "transition": "Una iniciativa concreta, pensada para apoyar un verdadero proyecto de vida.",
-    "title": "Descubre la iniciativa",
+    "transition": "Una iniciativa concreta pensada para apoyar un verdadero proyecto de vida.",
+    "title": "Descubrir la iniciativa",
     "more": "Ver más",
     "back": "Volver al inicio",
     "presentation": {
       "title": "Presentación",
-      "subtitle": "Comprender la iniciativa de Elisabeth Grimm",
-      "excerpt": "Una iniciativa de donación personal, nacida de una promesa y destinada a apoyar un verdadero proyecto de vida.",
-      "lead": "Deseo dar una nueva dimensión a mi compromiso llevando adelante una iniciativa de donación destinada a apoyar a una persona física o jurídica que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad.",
+      "subtitle": "Conocer la iniciativa de Elisabeth Grimm",
+      "excerpt": "Una iniciativa personal de donación, nacida de una promesa y destinada a apoyar un verdadero proyecto de vida.",
+      "lead": "Deseo dar una nueva dimensión a mi compromiso impulsando una iniciativa de donación destinada a apoyar a una persona física o jurídica que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad.",
       "points": [
-        { "title": "Una iniciativa personal", "text": "Nació de mi trayectoria, de mis convicciones y de lo que compartí con mi esposo." },
-        { "title": "¿Para quién?", "text": "Para una persona física o jurídica que lleve adelante un verdadero proyecto de vida y tenga la voluntad de hacerlo realidad." },
-        { "title": "¿Por qué?", "text": "Para dar vida a los valores que me transmitió mi esposo y cumplir una promesa que me es muy querida." }
+        {
+          "title": "Una iniciativa personal",
+          "text": "Nace de mi trayectoria, de mis convicciones y de todo lo que compartí con mi esposo."
+        },
+        {
+          "title": "¿A quién va dirigida?",
+          "text": "A una persona física o jurídica que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad."
+        },
+        {
+          "title": "¿Por qué?",
+          "text": "Para mantener vivos los valores transmitidos por mi esposo y cumplir una promesa que significa mucho para mí."
+        }
       ]
     },
     "how": {
       "title": "Funcionamiento",
-      "subtitle": "De la solicitud a la selección, paso a paso",
-      "excerpt": "Los pasos a seguir, desde el envío de su solicitud hasta la selección.",
+      "subtitle": "Desde la presentación de la solicitud hasta la selección, paso a paso",
+      "excerpt": "Los pasos que deben seguirse desde el envío de la solicitud hasta la selección.",
       "steps": [
-        { "title": "Envío mi solicitud", "text": "Presento mi proyecto en el formulario. Mi solicitud se prepara y luego se envía por correo electrónico." },
-        { "title": "Estudio de la solicitud", "text": "Cada solicitud se lee con atención." },
-        { "title": "Selección", "text": "Los proyectos elegidos muestran un verdadero proyecto de vida y la voluntad de hacerlo realidad." },
-        { "title": "Después de la selección", "text": "[À compléter : modalités du don et suivi.]" }
+        {
+          "title": "Presento mi solicitud",
+          "text": "Presento mi proyecto a través del formulario. Mi solicitud se envía directamente por correo electrónico."
+        },
+        {
+          "title": "Estudio de la solicitud",
+          "text": "Cada solicitud se lee y se examina detenidamente."
+        },
+        {
+          "title": "Selección",
+          "text": "Se tienen en cuenta los proyectos que demuestran un verdadero proyecto de vida y la voluntad de hacerlo realidad."
+        },
+        {
+          "title": "Después de la selección",
+          "text": "Se pondrán en contacto con usted lo antes posible para informarle de los siguientes pasos."
+        }
       ],
-      "noteTitle": "Conviene saber",
-      "note": "[À compléter : informations de transparence.]"
+      "noteTitle": "Información importante",
+      "note": "Esta iniciativa busca ofrecer esperanza y apoyar un proyecto, una visión. Por eso, no dude en presentar su solicitud. No piense que su proyecto es demasiado modesto: la iniciativa no establece ninguna discriminación. Sea cual sea el tipo de proyecto presentado, su solicitud será examinada."
     },
     "form": {
       "title": "Formulario",
-      "subtitle": "Enviar mi solicitud",
-      "excerpt": "Presente su proyecto en unas pocas líneas: su solicitud se envía por correo electrónico."
+      "subtitle": "Presentar mi solicitud",
+      "excerpt": "Presente su proyecto en unas pocas líneas: su solicitud se enviará directamente por correo electrónico."
     }
   },
   "Form": {
-    "intro": "Presente su proyecto en unas pocas líneas. Su solicitud se prepara aquí y luego es usted quien la envía por WhatsApp.",
+    "intro": "Presente su proyecto en unas pocas líneas. Su solicitud se enviará directamente por correo electrónico a la iniciativa.",
     "type": "Usted es",
     "typePerson": "Una persona física",
     "typeOrg": "Una persona jurídica (empresa, asociación)",
-    "name": "Nombre y apellidos (o nombre de la entidad)",
+    "name": "Nombre y apellidos (o nombre de la organización)",
     "country": "País",
     "contact": "Teléfono o correo electrónico",
     "project": "Su proyecto de vida y lo que desea hacer realidad",
-    "consent": "Acepto que esta información se transmita por WhatsApp para el estudio de mi solicitud.",
-    "submit": "Enviar mi solicitud por WhatsApp",
-    "sent": "WhatsApp se ha abierto con su mensaje. Solo le queda enviarlo.",
-    "privacy": "En este sitio no se guarda nada: el mensaje se prepara aquí y luego lo envía usted. No envíe nunca un documento de identidad ni datos bancarios en este primer mensaje.",
-    "wa": { "intro": "Buenos días, envío mi solicitud para la iniciativa de Elisabeth Grimm." }
+    "consent": "Acepto que esta información se envíe por correo electrónico, a través de un servicio de envío de formularios, para estudiar mi solicitud.",
+    "submit": "Enviar mi solicitud",
+    "sending": "Enviando…",
+    "error": "No se ha podido enviar la solicitud. Compruebe su conexión e inténtelo de nuevo, o escriba directamente a la dirección de correo electrónico indicada a continuación.",
+    "errorMail": "Escribir a",
+    "privacy": "Su solicitud se envía por correo electrónico a la iniciativa y no se almacena en este sitio web. Nunca envíe documentos de identidad ni datos bancarios en este primer mensaje.",
+    "mail": {
+      "subject": "Solicitud – Iniciativa de Elisabeth Grimm",
+      "intro": "Buenos días, presento mi solicitud para la iniciativa de Elisabeth Grimm."
+    }
   },
   "Faq": {
     "title": "Preguntas frecuentes",
     "subtitle": "Lo esencial para comprender la iniciativa y preparar su solicitud",
     "back": "Volver al inicio",
-    "ctaTitle": "¿No ha encontrado su respuesta?",
-    "ctaText": "Consulte el funcionamiento de la iniciativa o envíe directamente su solicitud.",
-    "ctaHow": "Ver el funcionamiento",
-    "ctaForm": "Enviar mi solicitud",
+    "ctaTitle": "¿No ha encontrado la respuesta que buscaba?",
+    "ctaText": "Consulte el funcionamiento de la iniciativa o presente directamente su solicitud.",
+    "ctaHow": "Ver cómo funciona",
+    "ctaForm": "Presentar mi solicitud",
     "items": [
       {
         "cat": "Sobre Elisabeth Grimm",
         "q": "¿Quién es Elisabeth Grimm?",
-        "a": "Elisabeth Grimm es la impulsora de esta iniciativa. Su historia es la de un encuentro, una vida construida a dos y la creación de Kaory’s, una empresa de joyas, collares y artículos de lujo. Ella la cuenta con detalle en la página Mi historia."
+        "a": "Elisabeth Grimm es la promotora de esta iniciativa. Su historia es la de un encuentro, una vida construida en pareja y la creación de Kaory’s, una empresa especializada en joyería, collares y artículos de lujo. Cuenta su historia en detalle en la página Mi historia."
       },
       {
         "cat": "Sus datos",
-        "q": "¿Mis datos serán confidenciales?",
-        "a": "La información introducida en el formulario no se guarda en este sitio: el mensaje se prepara en su dispositivo y luego es usted quien lo envía por WhatsApp, cuyas conversaciones están cifradas de extremo a extremo. Solo sirve para estudiar su solicitud. Por prudencia, no envíe nunca un documento de identidad ni datos bancarios en este primer mensaje. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+        "q": "¿Se tratarán mis datos de forma confidencial?",
+        "a": "La información introducida en el formulario no se almacena en este sitio web: cuando se envía, se transmite por correo electrónico a la iniciativa mediante un servicio de envío de formularios. Por defecto, el correo electrónico no está cifrado de extremo a extremo. Por ello, incluya únicamente la información solicitada y nunca envíe documentos de identidad ni datos bancarios. La información se utiliza exclusivamente para estudiar su solicitud."
       },
       {
-        "cat": "Condiciones de candidatura",
-        "q": "¿Quién puede presentarse?",
-        "a": "Toda persona física o jurídica (empresa, asociación) que tenga un verdadero proyecto de vida y la voluntad de hacerlo realidad. [À compléter : conditions éventuelles.]"
+        "cat": "Condiciones para presentar una solicitud",
+        "q": "¿Quién puede presentar una solicitud?",
+        "a": "Cualquier persona física o jurídica (empresa o asociación) que tenga un verdadero proyecto de vida y desee hacerlo realidad."
       },
       {
         "cat": "Proceso de selección",
-        "q": "¿Cómo envío mi solicitud?",
-        "a": "Vaya a la página Formulario, rellene los campos y valide. WhatsApp se abre con su mensaje ya preparado: solo tiene que enviarlo. No se guarda nada en este sitio."
+        "q": "¿Cómo puedo presentar mi solicitud?",
+        "a": "Acceda a la página Formulario, complete los campos y envíe la solicitud. Esta se transmite directamente por correo electrónico y una página le confirmará que el envío se ha realizado correctamente."
       },
       {
         "cat": "Después de la selección",
-        "q": "¿Cómo se me informará del resultado?",
-        "a": "[À compléter : mode de réponse et délai.]"
+        "q": "¿Cómo conoceré el resultado?",
+        "a": "Se pondrán en contacto con usted por correo electrónico. Por ello, le recomendamos que consulte su bandeja de entrada con regularidad."
       }
     ]
   },
@@ -191,55 +218,78 @@
   },
   "Legal": {
     "title": "Aviso legal",
-    "subtitle": "Quién está detrás de la iniciativa y del sitio",
+    "subtitle": "Quién está detrás de la iniciativa y del sitio web",
     "back": "Volver al inicio",
     "sections": [
       {
         "title": "La iniciativa",
-        "p": ["Este sitio presenta la iniciativa de donación personal impulsada por Elisabeth Grimm."]
+        "p": [
+          "Este sitio web presenta la iniciativa personal de donación impulsada por Elisabeth Grimm."
+        ]
       },
       {
         "title": "Coordinación de la iniciativa",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": [
+          "Paul Alois, 92300 Levallois-Perret, Francia."
+        ]
       },
       {
-        "title": "Responsable del sitio",
-        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+        "title": "Responsable del sitio web",
+        "p": [
+          "Elisabeth Grimm. Contacto: smartprime638@gmail.com."
+        ]
       },
       {
-        "title": "Alojamiento",
-        "p": ["El sitio está alojado por Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+        "title": "Alojamiento web",
+        "p": [
+          "El sitio web está alojado por Vercel Inc."
+        ]
       }
     ]
   },
   "Privacy": {
     "title": "Privacidad",
-    "subtitle": "La seguridad de sus datos",
+    "subtitle": "La protección de sus datos",
     "back": "Volver al inicio",
     "sections": [
       {
         "title": "Su solicitud",
-        "p": ["La información introducida en el formulario no se guarda en este sitio. El mensaje se prepara en su dispositivo y luego es usted quien lo envía por WhatsApp."]
+        "p": [
+          "La información introducida en el formulario no se almacena en este sitio web: se envía por correo electrónico a la iniciativa cuando usted confirma el envío."
+        ]
       },
       {
         "title": "Seguridad de las comunicaciones",
         "p": [
-          "Las conversaciones de WhatsApp están cifradas de extremo a extremo: solo usted y su interlocutor pueden leerlas.",
-          "Por prudencia, no envíe nunca un documento de identidad ni datos bancarios en este primer mensaje."
+          "Para transmitir su solicitud, el sitio web utiliza un formulario. La conexión entre su navegador y este servicio está cifrada (HTTPS). Posteriormente, la solicitud llega por correo electrónico al buzón de la iniciativa.",
+          "Por defecto, el correo electrónico no está cifrado de extremo a extremo. Nunca envíe documentos de identidad ni datos bancarios en este primer mensaje."
         ]
       },
       {
         "title": "Cookies y datos técnicos",
-        "p": ["El sitio solo utiliza una cookie técnica que recuerda el idioma elegido. No instala cookies publicitarias ni herramientas de seguimiento. Como cualquier sitio, su proveedor de alojamiento puede conservar registros técnicos (dirección IP, fecha de la visita) por motivos de seguridad."]
+        "p": [
+          "El sitio web utiliza únicamente una cookie técnica que recuerda el idioma seleccionado. No instala cookies publicitarias ni utiliza herramientas de seguimiento. Como cualquier sitio web, su proveedor de alojamiento puede conservar registros técnicos (dirección IP, fecha de visita) por motivos de seguridad."
+        ]
       },
       {
         "title": "Uso y conservación",
-        "p": ["La información transmitida sirve únicamente para estudiar su solicitud. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "p": [
+          "La información transmitida se utiliza exclusivamente para estudiar su solicitud. El correo electrónico recibido por la iniciativa también incluye la dirección IP desde la que se envió la solicitud. El servicio de envío puede conservar una copia durante un período limitado."
+        ]
       },
       {
         "title": "Sus derechos",
-        "p": ["Puede solicitar el acceso, la rectificación o la supresión de la información que haya transmitido, escribiendo a [À compléter : adresse e-mail de contact]."]
+        "p": [
+          "Puede solicitar el acceso, la rectificación o la eliminación de la información que haya enviado escribiendo a smartprime638@gmail.com."
+        ]
       }
     ]
+  },
+  "Thanks": {
+    "title": "Solicitud enviada",
+    "subtitle": "Gracias por su confianza",
+    "text": "Su solicitud se ha enviado correctamente. Será examinada detenidamente.",
+    "home": "Volver al inicio",
+    "faq": "Consultar las preguntas frecuentes"
   }
 }

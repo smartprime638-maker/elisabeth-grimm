@@ -67,7 +67,7 @@
     "s3": {
       "title": "Une promesse que je veux tenir",
       "p": [
-        "Aujourd’hui, je souhaite donner une nouvelle dimension à cet engagement en portant une initiative de don destinée à soutenir une personne physique ou morale ayant un véritable projet de vie et la volonté de le concrétiser.",
+        "Aujourd’hui, je souhaite donner une nouvelle dimension à cet engagement en portant une initiative de don destinée à soutenir une personne physique ou morale qui porte un véritable projet de vie et souhaite le concrétiser.",
         "Cette initiative est personnelle. Elle est née de mon parcours, de mes convictions et de ce que j’ai partagé avec mon époux.",
         "Avant son départ, il m’avait transmis une volonté profonde : que notre réussite puisse également servir à aider d’autres personnes. Cette volonté est restée gravée en moi.",
         "C’est pourquoi je considère cette initiative comme bien plus qu’un don. C’est une manière de faire vivre ses valeurs, de prolonger ce que nous avons construit ensemble et, surtout, de respecter une promesse qui m’est chère."
@@ -83,7 +83,7 @@
     "more": "Découvrir l’action",
     "hopitaux": {
       "title": "Hôpitaux",
-      "text": "Un soutien apporté aux hôpitaux, pour accompagner les patients et les équipes qui les soignent."
+      "text": "Un soutien apporté aux hôpitaux afin d’accompagner les patients et les équipes soignantes."
     },
     "orphelinats": {
       "title": "Orphelinats",
@@ -103,12 +103,21 @@
     "presentation": {
       "title": "Présentation",
       "subtitle": "Comprendre l’initiative d’Elisabeth Grimm",
-      "excerpt": "Une initiative de don personnelle, née d’une promesse et destinée à soutenir un véritable projet de vie.",
-      "lead": "Je souhaite donner une nouvelle dimension à mon engagement en portant une initiative de don destinée à soutenir une personne physique ou morale ayant un véritable projet de vie et la volonté de le concrétiser.",
+      "excerpt": "Une initiative personnelle de don, née d’une promesse et destinée à soutenir un véritable projet de vie.",
+      "lead": "Je souhaite donner une nouvelle dimension à mon engagement en portant une initiative de don destinée à soutenir une personne physique ou morale qui porte un véritable projet de vie et souhaite le concrétiser.",
       "points": [
-        { "title": "Une initiative personnelle", "text": "Elle est née de mon parcours, de mes convictions et de ce que j’ai partagé avec mon époux." },
-        { "title": "Pour qui ?", "text": "Une personne physique ou morale qui porte un véritable projet de vie et la volonté de le concrétiser." },
-        { "title": "Pourquoi ?", "text": "Pour faire vivre les valeurs transmises par mon époux et respecter une promesse qui m’est chère." }
+        {
+          "title": "Une initiative personnelle",
+          "text": "Elle est née de mon parcours, de mes convictions et de ce que j’ai partagé avec mon époux."
+        },
+        {
+          "title": "Pour qui ?",
+          "text": "Une personne physique ou morale qui porte un véritable projet de vie et la volonté de le concrétiser."
+        },
+        {
+          "title": "Pourquoi ?",
+          "text": "Pour faire vivre les valeurs transmises par mon époux et respecter une promesse qui m’est chère."
+        }
       ]
     },
     "how": {
@@ -116,13 +125,25 @@
       "subtitle": "De la demande à la sélection, étape par étape",
       "excerpt": "Les étapes à suivre, de la soumission de votre demande jusqu’à la sélection.",
       "steps": [
-        { "title": "Je soumets ma demande", "text": "Je présente mon projet dans le formulaire. Ma demande est envoyée directement par e-mail." },
-        { "title": "Étude de la demande", "text": "Chaque demande est lue avec attention." },
-        { "title": "Sélection", "text": "Les projets retenus montrent un véritable projet de vie et la volonté de le concrétiser." },
-        { "title": "Après la sélection", "text": "[À compléter : modalités du don et suivi.]" }
+        {
+          "title": "Je soumets ma demande",
+          "text": "Je présente mon projet dans le formulaire. Ma demande est envoyée directement par e-mail."
+        },
+        {
+          "title": "Étude de la demande",
+          "text": "Chaque demande est lue avec attention."
+        },
+        {
+          "title": "Sélection",
+          "text": "Les projets retenus montrent un véritable projet de vie et la volonté de le concrétiser."
+        },
+        {
+          "title": "Après la sélection",
+          "text": "Vous serez immédiatement contacté(e) pour la suite du processus."
+        }
       ],
       "noteTitle": "À savoir",
-      "note": "[À compléter : informations de transparence.]"
+      "note": "Cette initiative est porteuse d’espoir et vise à accompagner un projet, une vision. N’hésitez donc pas à postuler. Ne pensez surtout pas que votre projet est trop modeste : l’initiative ne fait aucune discrimination. Quel que soit le type de projet présenté, votre demande sera étudiée."
     },
     "form": {
       "title": "Formulaire",
@@ -167,12 +188,12 @@
       {
         "cat": "Vos données",
         "q": "Mes données seront-elles confidentielles ?",
-        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez, via un service d’envoi de formulaires. Un e-mail n’est pas chiffré de bout en bout par défaut : n’y mettez donc rien de plus que ce qui est demandé, et n’envoyez jamais de pièce d’identité ni de coordonnées bancaires. Les informations servent uniquement à étudier votre demande. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+        "a": "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez, via un service d’envoi de formulaires. Un e-mail n’est pas chiffré de bout en bout par défaut : n’y mettez donc rien de plus que ce qui est demandé, et n’envoyez jamais de pièce d’identité ni de coordonnées bancaires. Les informations servent uniquement à étudier votre demande."
       },
       {
         "cat": "Conditions de candidature",
         "q": "Qui peut candidater ?",
-        "a": "Toute personne physique ou morale (entreprise, association) qui porte un véritable projet de vie et la volonté de le concrétiser. [À compléter : conditions éventuelles.]"
+        "a": "Toute personne physique ou morale (entreprise ou association) qui porte un véritable projet de vie et souhaite le concrétiser."
       },
       {
         "cat": "Processus de sélection",
@@ -182,7 +203,7 @@
       {
         "cat": "Après la sélection",
         "q": "Comment serai-je informé(e) du résultat ?",
-        "a": "[À compléter : mode de réponse et délai.]"
+        "a": "Vous serez contacté(e) par e-mail. Veillez donc à consulter régulièrement votre boîte de réception."
       }
     ]
   },
@@ -201,19 +222,27 @@
     "sections": [
       {
         "title": "L’initiative",
-        "p": ["Ce site présente l’initiative de don personnelle portée par Elisabeth Grimm."]
+        "p": [
+          "Ce site présente l’initiative de don personnelle portée par Elisabeth Grimm."
+        ]
       },
       {
         "title": "Coordination de l’initiative",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": [
+          "Paul Alois, 92300 Levallois-Perret, France."
+        ]
       },
       {
         "title": "Responsable du site",
-        "p": ["[À compléter : nom et pays du responsable.] Contact : smartprime638@gmail.com"]
+        "p": [
+          "Elisabeth Grimm. Contact : smartprime638@gmail.com."
+        ]
       },
       {
         "title": "Hébergement",
-        "p": ["Le site est hébergé par Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+        "p": [
+          "Le site est hébergé par Vercel Inc."
+        ]
       }
     ]
   },
@@ -224,33 +253,41 @@
     "sections": [
       {
         "title": "Votre demande",
-        "p": ["Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez."]
+        "p": [
+          "Les informations saisies dans le formulaire ne sont pas enregistrées sur ce site : elles sont envoyées par e-mail à l’initiative au moment où vous validez."
+        ]
       },
       {
         "title": "Sécurité des échanges",
         "p": [
-          "Pour acheminer votre demande, le site utilise le service d’envoi de formulaires Web3Forms. La liaison entre votre navigateur et ce service est chiffrée (HTTPS), puis la demande arrive par e-mail dans la boîte de l’initiative.",
+          "Pour acheminer votre demande, le site utilise un formulaire. La liaison entre votre navigateur et ce service est chiffrée (HTTPS), puis la demande arrive par e-mail dans la boîte de l’initiative.",
           "Un e-mail n’est pas chiffré de bout en bout par défaut. N’envoyez jamais de pièce d’identité ni de coordonnées bancaires dans ce premier message."
         ]
       },
       {
         "title": "Cookies et données techniques",
-        "p": ["Le site utilise uniquement un cookie technique qui mémorise la langue choisie. Il ne dépose ni cookie publicitaire ni outil de suivi. Comme tout site, son hébergeur peut conserver des journaux techniques (adresse IP, date de visite) à des fins de sécurité."]
+        "p": [
+          "Le site utilise uniquement un cookie technique qui mémorise la langue choisie. Il ne dépose ni cookie publicitaire ni outil de suivi. Comme tout site, son hébergeur peut conserver des journaux techniques (adresse IP, date de visite) à des fins de sécurité."
+        ]
       },
       {
         "title": "Utilisation et conservation",
-        "p": ["Les informations transmises servent uniquement à étudier votre demande. Le service d’envoi peut en conserver une copie pendant une durée limitée. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "p": [
+          "Les informations transmises servent uniquement à étudier votre demande. L’e-mail reçu par l’initiative mentionne aussi l’adresse IP depuis laquelle la demande a été envoyée. Le service d’envoi peut en conserver une copie pendant une durée limitée."
+        ]
       },
       {
         "title": "Vos droits",
-        "p": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à smartprime638@gmail.com."]
+        "p": [
+          "Vous pouvez demander l’accès, la rectification ou la suppression des informations que vous avez transmises, en écrivant à smartprime638@gmail.com."
+        ]
       }
     ]
   },
   "Thanks": {
     "title": "Demande envoyée",
     "subtitle": "Merci pour votre confiance",
-    "text": "Votre demande a bien été envoyée. Elle sera lue avec attention. [À compléter : délai et mode de réponse.]",
+    "text": "Votre demande a bien été envoyée. Elle sera lue avec attention.",
     "home": "Retour à l’accueil",
     "faq": "Voir les questions fréquentes"
   }

@@ -6,8 +6,8 @@
     "faq": "UKK",
     "submit": "Lähetä hakemukseni",
     "presentation": "Esittely",
-    "how": "Toimintatapa",
-    "form": "Lomake"
+    "how": "Miten se toimii",
+    "form": "Hakemuslomake"
   },
   "Countries": {
     "fr": "Ranska",
@@ -22,79 +22,79 @@
     "pl": "Puola"
   },
   "Hero": {
-    "title": "Ojennettu käsi, rakennettava tulevaisuus.",
-    "subtitle": "Lupauksesta syntynyt aloite: auttaa niitä, jotka sitä eniten tarvitsevat.",
+    "title": "Ojennettu auttava käsi, tulevaisuus rakennettavana.",
+    "subtitle": "Aloite, joka syntyi lupauksesta auttaa niitä, jotka sitä eniten tarvitsevat.",
     "storyBtn": "Tutustu tarinaani",
     "initiativeBtn": "Tutustu aloitteeseen"
   },
   "Transition": {
     "title": "Jokaisella aloitteella on oma tarinansa.",
-    "text": "Jokaisen anteliaan teon takana on tarina, arvoja ja lupaus. Sallikaa minun kertoa teille omani.",
+    "text": "Jokaisen anteliaan teon takana on tarina, arvoja ja lupaus. Haluan kertoa teille omani.",
     "link": "Lue tarinani"
   },
   "Story": {
-    "p1": "Kun olin vielä opiskelija, tapasin miehen, josta tuli aviomieheni. Yhdessä muutimme kunnianhimomme konkreettisiksi hankkeiksi aina Kaory’s-yrityksen perustamiseen asti. Se on koruihin, kaulakoruihin ja luksustuotteisiin erikoistunut yrityksemme.",
-    "p2": "Mieheni kuolema järkytti elämääni syvästi. Silti tietyt arvot jäävät, ja päätin pitää ne elossa solidaarisilla teoilla sairaaloiden, lastenkotien ja humanitaaristen järjestöjen hyväksi.",
-    "p3": "Tänään pidän lupauksen, jonka annoin miehelleni: että menestyksemme saisi palvella myös muiden auttamista.",
+    "p1": "Ollessani vielä opiskelija tapasin miehen, josta tuli myöhemmin aviomieheni. Yhdessä muutimme tavoitteemme konkreettisiksi hankkeiksi, joiden tuloksena syntyi Kaory’s, koruja, kaulakoruja ja ylellisyystuotteita myyvä yrityksemme.",
+    "p2": "Aviomieheni poismeno muutti elämäni syvästi. Jotkin arvot kuitenkin säilyvät, ja olen päättänyt pitää ne elossa tukemalla sairaaloita, orpokoteja ja humanitaarisia järjestöjä.",
+    "p3": "Tänään haluan pitää aviomiehelleni antamani lupauksen: että yhteinen menestyksemme voisi auttaa myös muita ihmisiä.",
     "link": "Lue koko tarinani"
   },
   "StoryPage": {
     "title": "Tarinani",
-    "subtitle": "Tarina elämästä, rakkaudesta ja perinnön välittämisestä",
+    "subtitle": "Tarina elämästä, rakkaudesta ja perinnön jatkamisesta",
     "back": "Takaisin etusivulle",
     "intro": [
-      "Nimeni on Elisabeth Grimm. Tarinani on ennen kaikkea tarina kohtaamisesta, yhdessä rakennetusta elämästä ja sitoutumisesta, joka antaa edelleen merkityksen kulkemalleni tielle.",
-      "Kun olin vielä opiskelija, tapasin miehen, josta tuli aviomieheni. Silloin edessämme oli kokonainen elämä rakennettavaksi, toteutettavia tavoitteita ja monia jaettavia unelmia.",
-      "Ajan myötä suhteemme rakentui yhteisten arvojen ympärille: työ, päättäväisyys, kunnioitus ja halu pyrkiä aina pidemmälle. Mieheni jatkoi uraansa, kunnes hänestä tuli arvostettu asianajaja. Yhdessä opimme muuttamaan kunnianhimomme konkreettisiksi hankkeiksi."
+      "Nimeni on Elisabeth Grimm. Tarinani kertoo ennen kaikkea kohtaamisesta, yhdessä rakennetusta elämästä ja sitoumuksesta, joka antaa edelleen merkityksen elämänpolulleni.",
+      "Ollessani vielä opiskelija tapasin miehen, josta tuli myöhemmin aviomieheni. Tuolloin meillä oli edessämme kokonainen elämä rakennettavana, tavoitteita saavutettavana ja monia unelmia jaettavana.",
+      "Ajan myötä suhteemme rakentui yhteisten arvojen ympärille: työn, päättäväisyyden, kunnioituksen ja halun mennä aina eteenpäin. Aviomieheni eteni urallaan ja hänestä tuli arvostettu asianajaja. Yhdessä opimme muuttamaan tavoitteemme konkreettisiksi hankkeiksi."
     ],
     "s1": {
-      "title": "Rakentaa jotain, joka muistuttaa meitä",
+      "title": "Rakentaa jotakin, joka kuvastaa meitä",
       "p": [
-        "Tässä hengessä syntyi Kaory’s, koruihin, kaulakoruihin ja luksustuotteisiin erikoistunut yrityksemme.",
-        "Tämä seikkailu oli paljon enemmän kuin ammatillinen toiminta. Se symboloi vuosien työtä, uhrauksia, päätöksiä ja keskinäistä luottamusta. Rakensimme yrityksen yhdessä halusta luoda jotain kestävää.",
-        "Mutta elämä ei aina kulje sitä tietä, jota kuvittelemme."
+        "Tämän yhteisen matkan tuloksena syntyi Kaory’s, koruihin, kaulakoruihin ja ylellisyystuotteisiin erikoistunut yrityksemme.",
+        "Tämä yritys merkitsi paljon enemmän kuin pelkkää ammatillista toimintaa. Se symboloi vuosien työtä, uhrauksia, päätöksiä ja keskinäistä luottamusta. Rakensimme yrityksen yhdessä tavoitteenamme luoda jotakin kestävää.",
+        "Elämä ei kuitenkaan aina kulje sitä polkua, jonka kuvittelemme."
       ]
     },
     "s2": {
-      "title": "Poissaolo, mutta arvot jäävät",
+      "title": "Poissaolo, mutta arvot säilyvät",
       "p": [
-        "Mieheni kuolema järkytti elämääni syvästi. Sen ihmisen menettäminen, jonka kanssa on jakanut niin monta hanketta ja elämänvuotta, jättää poissaolon, jota on vaikea kuvailla.",
-        "Silti tietyt arvot jäävät. Tietyt sitoumukset kulkevat edelleen mukanamme, vaikka ne, joiden kanssa ne jaoimme, eivät enää ole rinnallamme.",
-        "Vuosien mittaan olen päättänyt pitää tämän solidaarisuuden tahdon elossa erilaisilla teoilla. Olen tukenut muun muassa kansalaisjärjestöjä ja humanitaarisia järjestöjä, sairaaloita ja lastenkoteja. Olen myös osallistunut verenluovutukseen liittyviin hankkeisiin.",
-        "Nämä kokemukset muistuttivat minua siitä, että yksi teko voi olla valtavan merkityksellinen ihmisen, perheen tai yhteisön elämässä."
+        "Aviomieheni poismeno muutti elämäni syvästi. Ihmisen menettäminen, jonka kanssa on jakanut niin monia suunnitelmia ja elämänvuosia, jättää jälkeensä poissaolon, jota on vaikea kuvailla.",
+        "Jotkin arvot kuitenkin säilyvät. Tietyt sitoumukset kulkevat mukanamme, vaikka ne ihmiset, joiden kanssa olemme ne jakaneet, eivät enää olisikaan rinnallamme.",
+        "Vuosien mittaan olen päättänyt pitää tämän solidaarisuuden ajatuksen elossa erilaisten toimien kautta. Olen muun muassa tukenut kansalaisjärjestöjä ja humanitaarisia järjestöjä, sairaaloita ja orpokoteja. Olen osallistunut myös verenluovutukseen liittyviin hankkeisiin.",
+        "Nämä kokemukset ovat muistuttaneet minua siitä, että yhdellä teolla voi olla valtava merkitys yksittäisen ihmisen, perheen tai yhteisön elämässä."
       ]
     },
     "s3": {
       "title": "Lupaus, jonka haluan pitää",
       "p": [
-        "Tänään haluan antaa tälle sitoumukselle uuden ulottuvuuden kantamalla lahjoitusaloitetta, jonka tarkoituksena on tukea luonnollista henkilöä tai oikeushenkilöä, jolla on todellinen elämänhanke ja tahto toteuttaa se.",
-        "Tämä aloite on henkilökohtainen. Se syntyi omasta polustani, vakaumuksistani ja siitä, mitä jaoin miehelleni.",
-        "Ennen poismenoaan hän välitti minulle syvän toiveen: että menestyksemme saisi palvella myös muiden auttamista. Tuo toive on jäänyt syvälle minuun.",
-        "Siksi pidän tätä aloitetta paljon enempänä kuin lahjoituksena. Se on tapa pitää hänen arvonsa elossa, jatkaa sitä, mitä yhdessä rakensimme, ja ennen kaikkea pitää lupaus, joka on minulle rakas."
+        "Tänään haluan antaa tälle sitoumukselle uuden ulottuvuuden käynnistämällä lahjoitusaloitteen, jonka tarkoituksena on tukea yksityishenkilöä tai oikeushenkilöä, jolla on todellinen elämänhanke ja halu toteuttaa se.",
+        "Tämä aloite on henkilökohtainen. Se on syntynyt elämäni kokemuksista, vakaumuksistani ja siitä, mitä olen jakanut aviomieheni kanssa.",
+        "Ennen poismenoaan hän välitti minulle syvän toiveen: että yhteinen menestyksemme voisi auttaa myös muita ihmisiä. Tämä toive on jäänyt pysyvästi sydämeeni.",
+        "Siksi pidän tätä aloitetta paljon muuna kuin pelkkänä lahjoituksena. Se on tapa pitää hänen arvonsa elossa, jatkaa sitä, mitä rakensimme yhdessä, ja ennen kaikkea kunnioittaa minulle rakasta lupausta."
       ]
     },
-    "closing": "Tänään tämän aloitteen kautta pidän tämän lupauksen miehelleni. Ja toivon, että tämä teko voi tulla kauniin tarinan alkupisteeksi jollekulle toiselle.",
+    "closing": "Tänään tämän aloitteen kautta pidän aviomiehelleni antamani lupauksen. Toivon, että tästä teosta voi tulla uuden, kauniin tarinan alku jollekin toiselle.",
     "btnInitiative": "Tutustu aloitteeseen",
-    "btnActions": "Tutustu solidaarisiin tekoihini"
+    "btnActions": "Tutustu solidaarisuustekoihini"
   },
   "Actions": {
-    "title": "Solidaariset teot",
-    "intro": "Konkreettisia tekoja, lähellä niitä, jotka niitä tarvitsevat.",
-    "more": "Tutustu tekoon",
+    "title": "Solidaarisuusteot",
+    "intro": "Konkreettisia tekoja niiden hyväksi, jotka tarvitsevat apua.",
+    "more": "Tutustu toimintaan",
     "hopitaux": {
       "title": "Sairaalat",
-      "text": "Tukea sairaaloille, jotta potilaita ja heistä huolehtivia tiimejä voidaan auttaa."
+      "text": "Sairaaloille annettua tukea potilaiden ja hoitohenkilökunnan auttamiseksi."
     },
     "orphelinats": {
-      "title": "Lastenkodit",
-      "text": "Sitoutuminen lastenkoteihin, jotta lapsia ja heistä huolehtivia voidaan tukea."
+      "title": "Orpokodit",
+      "text": "Sitoutumista orpokotien tukemiseen sekä lasten ja heistä huolehtivien auttamiseen."
     },
     "sociales": {
-      "title": "Sosiaaliset teot alueella",
-      "text": "Alueella toteutettavia tekoja lähellä perheitä ja yhteisöjä."
+      "title": "Sosiaaliset toimet alueilla",
+      "text": "Alueilla toteutettavia toimia perheiden ja yhteisöjen tukemiseksi."
     }
   },
-   "Initiative": {
+  "Initiative": {
     "kicker": "Aloite",
     "transition": "Konkreettinen aloite, jonka tarkoituksena on tukea todellista elämänhanketta.",
     "title": "Tutustu aloitteeseen",
@@ -102,113 +102,147 @@
     "back": "Takaisin etusivulle",
     "presentation": {
       "title": "Esittely",
-      "subtitle": "Elisabeth Grimmin aloitteen ymmärtäminen",
+      "subtitle": "Tutustu Elisabeth Grimmin aloitteeseen",
       "excerpt": "Henkilökohtainen lahjoitusaloite, joka syntyi lupauksesta ja jonka tarkoituksena on tukea todellista elämänhanketta.",
-      "lead": "Haluan antaa sitoumukselleni uuden ulottuvuuden kantamalla lahjoitusaloitetta, jonka tarkoituksena on tukea luonnollista henkilöä tai oikeushenkilöä, jolla on todellinen elämänhanke ja tahto toteuttaa se.",
+      "lead": "Haluan antaa sitoumukselleni uuden ulottuvuuden käynnistämällä lahjoitusaloitteen, jonka tarkoituksena on tukea yksityishenkilöä tai oikeushenkilöä, jolla on todellinen elämänhanke ja halu toteuttaa se.",
       "points": [
-        { "title": "Henkilökohtainen aloite", "text": "Se syntyi omasta polustani, vakaumuksistani ja siitä, mitä jaoin miehelleni." },
-        { "title": "Kenelle?", "text": "Luonnolliselle henkilölle tai oikeushenkilölle, jolla on todellinen elämänhanke ja tahto toteuttaa se." },
-        { "title": "Miksi?", "text": "Jotta mieheni välittämät arvot pysyisivät elossa ja jotta voisin pitää lupauksen, joka on minulle rakas." }
+        {
+          "title": "Henkilökohtainen aloite",
+          "text": "Se on syntynyt elämäni kokemuksista, vakaumuksistani ja siitä, mitä olen jakanut aviomieheni kanssa."
+        },
+        {
+          "title": "Kenelle?",
+          "text": "Yksityishenkilölle tai oikeushenkilölle, jolla on todellinen elämänhanke ja vahva tahto toteuttaa se."
+        },
+        {
+          "title": "Miksi?",
+          "text": "Jotta aviomieheni välittämät arvot säilyisivät elävinä ja voisin pitää minulle rakkaan lupauksen."
+        }
       ]
     },
     "how": {
-      "title": "Toimintatapa",
-      "subtitle": "Hakemuksesta valintaan, vaihe vaiheelta",
-      "excerpt": "Vaiheet hakemuksen lähettämisestä valintaan.",
+      "title": "Miten se toimii",
+      "subtitle": "Hakemuksesta valintaan vaihe vaiheelta",
+      "excerpt": "Seuraa näitä vaiheita hakemuksen lähettämisestä valintaan asti.",
       "steps": [
-        { "title": "Lähetän hakemukseni", "text": "Esittelen hankkeeni lomakkeessa. Hakemukseni valmistellaan ja lähetetään sitten sähköpostitse." },
-        { "title": "Hakemuksen käsittely", "text": "Jokainen hakemus luetaan huolellisesti." },
-        { "title": "Valinta", "text": "Valitut hankkeet osoittavat todellisen elämänhankkeen ja tahdon toteuttaa se." },
-        { "title": "Valinnan jälkeen", "text": "[À compléter : modalités du don et suivi.]" }
+        {
+          "title": "Lähetän hakemukseni",
+          "text": "Esittelen hankkeeni lomakkeella. Hakemukseni lähetetään suoraan sähköpostitse."
+        },
+        {
+          "title": "Hakemuksen käsittely",
+          "text": "Jokainen hakemus luetaan huolellisesti."
+        },
+        {
+          "title": "Valinta",
+          "text": "Valitut hankkeet osoittavat, että kyseessä on todellinen elämänhanke ja että hakijalla on halu toteuttaa se."
+        },
+        {
+          "title": "Valinnan jälkeen",
+          "text": "Teihin otetaan välittömästi yhteyttä prosessin jatkoa varten."
+        }
       ],
       "noteTitle": "Hyvä tietää",
-      "note": "[À compléter : informations de transparence.]"
+      "note": "Tämä aloite tuo toivoa ja pyrkii tukemaan hanketta ja visiota. Älä siis epäröi hakea. Älä missään tapauksessa ajattele, että hankkeesi olisi liian vaatimaton: aloite ei syrji ketään. Hakemuksesi tutkitaan riippumatta siitä, millainen hanke on kyseessä."
     },
     "form": {
-      "title": "Lomake",
+      "title": "Hakemuslomake",
       "subtitle": "Lähetä hakemukseni",
-      "excerpt": "Esittele hankkeesi muutamalla rivillä: hakemuksesi lähetetään sähköpostitse."
+      "excerpt": "Esittele hankkeesi muutamalla rivillä: hakemuksesi lähetetään suoraan sähköpostitse."
     }
   },
   "Form": {
-    "intro": "Esittele hankkeesi muutamalla rivillä. Hakemuksesi valmistellaan tässä, ja sinä lähetät sen itse WhatsAppilla.",
-    "type": "Olet",
-    "typePerson": "Luonnollinen henkilö",
+    "intro": "Esittele hankkeesi muutamalla rivillä. Hakemuksesi lähetetään suoraan sähköpostitse aloitteen vastuuhenkilölle.",
+    "type": "Oletko",
+    "typePerson": "Yksityishenkilö",
     "typeOrg": "Oikeushenkilö (yritys, yhdistys)",
     "name": "Etu- ja sukunimi (tai organisaation nimi)",
     "country": "Maa",
-    "contact": "Puhelinnumero tai sähköposti",
-    "project": "Elämänhankkeesi ja se, mitä haluat toteuttaa",
-    "consent": "Hyväksyn, että nämä tiedot välitetään WhatsAppilla hakemukseni käsittelyä varten.",
-    "submit": "Lähetä hakemukseni WhatsAppilla",
-    "sent": "WhatsApp avautui viestisi kanssa. Sinun tarvitsee enää lähettää se.",
-    "privacy": "Tälle sivustolle ei tallenneta mitään: viesti valmistellaan tässä ja sinä lähetät sen itse. Älä koskaan lähetä henkilöllisyystodistusta tai pankkitietoja tässä ensimmäisessä viestissä.",
-    "wa": { "intro": "Hei, lähetän hakemukseni Elisabeth Grimmin aloitteeseen." }
+    "contact": "Puhelinnumero tai sähköpostiosoite",
+    "project": "Elämänhankkeesi ja mitä haluat toteuttaa",
+    "consent": "Hyväksyn, että nämä tiedot lähetetään sähköpostitse lomakkeiden lähetyspalvelun kautta hakemukseni käsittelyä varten.",
+    "submit": "Lähetä hakemukseni",
+    "sending": "Lähetetään…",
+    "error": "Lähetys epäonnistui. Tarkista internetyhteytesi ja yritä uudelleen tai kirjoita suoraan alla olevaan osoitteeseen.",
+    "errorMail": "Kirjoita osoitteeseen",
+    "privacy": "Hakemuksesi lähetetään sähköpostitse aloitteen vastuuhenkilölle, eikä sitä tallenneta tälle verkkosivustolle. Älä koskaan lähetä ensimmäisessä viestissä henkilöllisyystodistusta tai pankkitietoja.",
+    "mail": {
+      "subject": "Hakemus – Elisabeth Grimmin aloite",
+      "intro": "Hei, lähetän hakemukseni Elisabeth Grimmin aloitteeseen."
+    }
   },
   "Faq": {
     "title": "Usein kysytyt kysymykset",
-    "subtitle": "Olennaisimmat tiedot aloitteen ymmärtämiseen ja hakemuksen valmisteluun",
+    "subtitle": "Tärkeimmät tiedot aloitteen ymmärtämiseksi ja hakemuksen valmistelemiseksi",
     "back": "Takaisin etusivulle",
-    "ctaTitle": "Etkö löytänyt vastausta?",
-    "ctaText": "Tutustu aloitteen toimintaan tai lähetä hakemuksesi suoraan.",
-    "ctaHow": "Katso toimintatapa",
+    "ctaTitle": "Etkö löytänyt vastausta kysymykseesi?",
+    "ctaText": "Tutustu aloitteen toimintatapaan tai lähetä hakemuksesi suoraan.",
+    "ctaHow": "Tutustu toimintatapaan",
     "ctaForm": "Lähetä hakemukseni",
     "items": [
       {
-        "cat": "Elisabeth Grimmistä",
-        "q": "Kuka Elisabeth Grimm on?",
-        "a": "Elisabeth Grimm on tämän aloitteen kantaja. Hänen tarinansa on tarina kohtaamisesta, yhdessä rakennetusta elämästä ja Kaory’s-yrityksen perustamisesta, joka on erikoistunut koruihin, kaulakoruihin ja luksustuotteisiin. Hän kertoo sen yksityiskohtaisesti Tarinani-sivulla."
+        "cat": "Tietoa Elisabeth Grimmistä",
+        "q": "Kuka on Elisabeth Grimm?",
+        "a": "Elisabeth Grimm on tämän aloitteen käynnistäjä. Hänen tarinansa kertoo kohtaamisesta, yhdessä rakennetusta elämästä ja Kaory’s-yrityksen perustamisesta. Yritys on erikoistunut koruihin, kaulakoruihin ja ylellisyystuotteisiin. Hän kertoo tarinansa yksityiskohtaisesti Tarinani-sivulla."
       },
       {
         "cat": "Tietosi",
-        "q": "Pysyvätkö tietoni luottamuksellisina?",
-        "a": "Lomakkeeseen kirjoitettuja tietoja ei tallenneta tälle sivustolle: viesti valmistellaan laitteellasi ja sinä lähetät sen itse WhatsAppilla, jonka keskustelut on salattu päästä päähän. Tietoja käytetään vain hakemuksesi käsittelyyn. Varmuuden vuoksi älä koskaan lähetä henkilöllisyystodistusta tai pankkitietoja tässä ensimmäisessä viestissä. [À confirmer par Elisabeth Grimm : durée de conservation et personnes ayant accès aux demandes.]"
+        "q": "Pidetäänkö tietoni luottamuksellisina?",
+        "a": "Lomakkeeseen syöttämiäsi tietoja ei tallenneta tälle verkkosivustolle: ne lähetetään sähköpostitse aloitteen vastuuhenkilölle, kun vahvistat lähetyksen lomakkeiden lähetyspalvelun kautta. Sähköposti ei oletusarvoisesti ole päästä päähän salattu. Älä siis sisällytä viestiin muita kuin pyydettyjä tietoja äläkä koskaan lähetä henkilöllisyystodistusta tai pankkitietoja. Tietoja käytetään ainoastaan hakemuksesi käsittelyyn."
       },
       {
-        "cat": "Hakuehdot",
+        "cat": "Hakemisen ehdot",
         "q": "Kuka voi hakea?",
-        "a": "Kuka tahansa luonnollinen henkilö tai oikeushenkilö (yritys, yhdistys), jolla on todellinen elämänhanke ja tahto toteuttaa se. [À compléter : conditions éventuelles.]"
+        "a": "Kuka tahansa yksityishenkilö tai oikeushenkilö (yritys tai yhdistys), jolla on todellinen elämänhanke ja halu toteuttaa se."
       },
       {
         "cat": "Valintaprosessi",
-        "q": "Miten lähetän hakemukseni?",
-        "a": "Siirry Lomake-sivulle, täytä kentät ja vahvista. WhatsApp avautuu valmiiksi kirjoitetun viestisi kanssa: sinun tarvitsee vain lähettää se. Tälle sivustolle ei tallenneta mitään."
+        "q": "Miten voin lähettää hakemukseni?",
+        "a": "Siirry Hakemuslomake-sivulle, täytä kentät ja vahvista lähetys. Hakemuksesi lähetetään suoraan sähköpostitse, ja sivu vahvistaa lähetyksen onnistumisen."
       },
       {
         "cat": "Valinnan jälkeen",
         "q": "Miten saan tiedon tuloksesta?",
-        "a": "[À compléter : mode de réponse et délai.]"
+        "a": "Teihin otetaan yhteyttä sähköpostitse. Tarkistathan siis saapuneet viestisi säännöllisesti."
       }
     ]
   },
   "Footer": {
     "discover": "Tutustu",
     "initiative": "Aloite",
-    "info": "Tietoa",
+    "info": "Tiedot",
     "legalNotice": "Oikeudelliset tiedot",
     "privacy": "Tietosuoja",
     "rights": "Kaikki oikeudet pidätetään."
   },
   "Legal": {
     "title": "Oikeudelliset tiedot",
-    "subtitle": "Kuka on aloitteen ja sivuston takana",
+    "subtitle": "Kuka on aloitteen ja verkkosivuston takana",
     "back": "Takaisin etusivulle",
     "sections": [
       {
         "title": "Aloite",
-        "p": ["Tämä sivusto esittelee Elisabeth Grimmin kantaman henkilökohtaisen lahjoitusaloitteen."]
+        "p": [
+          "Tämä verkkosivusto esittelee Elisabeth Grimmin henkilökohtaisen lahjoitusaloitteen."
+        ]
       },
       {
         "title": "Aloitteen koordinointi",
-        "p": ["[À compléter : nom de l’étude notariale, adresse, pays, numéro d’inscription professionnelle et moyen de contact. À publier uniquement si les notaires ont confirmé leur rôle et accepté d’être nommés.]"]
+        "p": [
+          "Paul Alois, 92300 Levallois-Perret, France."
+        ]
       },
       {
-        "title": "Sivuston vastuuhenkilö",
-        "p": ["[À compléter : nom, pays et adresse e-mail de contact.]"]
+        "title": "Verkkosivustosta vastaava henkilö",
+        "p": [
+          "Elisabeth Grimm. Yhteystiedot: smartprime638@gmail.com."
+        ]
       },
       {
-        "title": "Isännöinti",
-        "p": ["Sivustoa isännöi Vercel Inc. [À compléter : adresse de l’hébergeur.]"]
+        "title": "Verkkosivuston hosting",
+        "p": [
+          "Verkkosivuston palveluntarjoaja on Vercel Inc."
+        ]
       }
     ]
   },
@@ -219,27 +253,42 @@
     "sections": [
       {
         "title": "Hakemuksesi",
-        "p": ["Lomakkeeseen kirjoitettuja tietoja ei tallenneta tälle sivustolle. Viesti valmistellaan laitteellasi ja sinä lähetät sen itse WhatsAppilla."]
+        "p": [
+          "Lomakkeeseen syöttämiäsi tietoja ei tallenneta tälle verkkosivustolle: ne lähetetään sähköpostitse aloitteen vastuuhenkilölle, kun vahvistat lähetyksen."
+        ]
       },
       {
         "title": "Viestinnän turvallisuus",
         "p": [
-          "WhatsApp-keskustelut on salattu päästä päähän: vain sinä ja keskustelukumppanisi voitte lukea ne.",
-          "Varmuuden vuoksi älä koskaan lähetä henkilöllisyystodistusta tai pankkitietoja tässä ensimmäisessä viestissä."
+          "Hakemuksesi välittämiseen verkkosivusto käyttää lomaketta. Yhteys selaimesi ja tämän palvelun välillä on salattu (HTTPS), minkä jälkeen hakemus saapuu sähköpostitse aloitteen vastuuhenkilön postilaatikkoon.",
+          "Sähköposti ei oletusarvoisesti ole päästä päähän salattu. Älä koskaan lähetä ensimmäisessä viestissä henkilöllisyystodistusta tai pankkitietoja."
         ]
       },
       {
         "title": "Evästeet ja tekniset tiedot",
-        "p": ["Sivusto käyttää vain teknistä evästettä, joka muistaa valitsemasi kielen. Se ei aseta mainosevästeitä eikä seurantatyökaluja. Kuten kaikilla sivustoilla, sen isännöintipalvelu voi turvallisuussyistä säilyttää teknisiä lokitietoja (IP-osoite, käyntipäivä)."]
+        "p": [
+          "Verkkosivusto käyttää ainoastaan teknistä evästettä, joka muistaa valitsemasi kielen. Se ei käytä mainosevästeitä eikä seurantatyökaluja. Kuten mikä tahansa verkkosivusto, myös sen palveluntarjoaja voi säilyttää teknisiä lokitietoja (IP-osoite, vierailupäivä) turvallisuussyistä."
+        ]
       },
       {
-        "title": "Käyttö ja säilytys",
-        "p": ["Välitettyjä tietoja käytetään vain hakemuksesi käsittelyyn. [À compléter : durée de conservation et personnes ayant accès aux demandes.]"]
+        "title": "Tietojen käyttö ja säilyttäminen",
+        "p": [
+          "Lähetettyjä tietoja käytetään ainoastaan hakemuksesi käsittelyyn. Aloitteen vastuuhenkilölle saapuvassa sähköpostissa näkyy myös IP-osoite, josta hakemus lähetettiin. Lomakkeiden lähetyspalvelu voi säilyttää siitä kopion rajoitetun ajan."
+        ]
       },
       {
         "title": "Oikeutesi",
-        "p": ["Voit pyytää pääsyä lähettämiisi tietoihin, niiden oikaisua tai poistamista kirjoittamalla osoitteeseen [À compléter : adresse e-mail de contact]."]
+        "p": [
+          "Voit pyytää lähettämiesi tietojen tarkastamista, oikaisemista tai poistamista kirjoittamalla osoitteeseen smartprime638@gmail.com."
+        ]
       }
     ]
+  },
+  "Thanks": {
+    "title": "Hakemus lähetetty",
+    "subtitle": "Kiitos luottamuksestasi",
+    "text": "Hakemuksesi on lähetetty onnistuneesti. Se käsitellään huolellisesti.",
+    "home": "Takaisin etusivulle",
+    "faq": "Katso usein kysytyt kysymykset"
   }
 }
