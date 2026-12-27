@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import portrait from "@/Assets/elisa.png";
+import portrait from "@/Assets/histoire.jpeg";
 import hero from "@/Assets/hero.png";
 
 export default async function HistoirePage({
